@@ -4,8 +4,6 @@
 此文档是API接口说明定义文档，目前仅支持商户和代理商应用的APP服务。将来将会有更多模块加入. 所有API都是基于 https://api.zjzshsc.com
 
 
-
-
 ==1. HTTP 状态回执码 ==
 
 HTTP_200_OK
@@ -24,15 +22,17 @@ HTTP_404_NOT_FOUND
 
 HTTP_500_INTERNAL_SERVER_ERROR  
 
-==2. Retrieve all courses==
-GET   /api/mobile/v0.5/course_info/course_list    
+==2. 用户登录==
+请求：
 
+POST   /login
 Content-Type: application/json  
 
-Response  
+
+回复：  
  Please refer to "7. Course Enrollments"
 
-==3. User register==  
+==3. 商户-业绩查询==  
 POST  /api/mobile/v0.5/auth/register  
 
 Content-Type: application/json  
@@ -68,7 +68,7 @@ HTTP_201_CREATED
    "scope":                // "read", by defeault
 }  
 
-==4. User Log in==
+==4. 商户-线下订单提交==
 POST  /api/mobile/v0.5/auth/login  
 
 Content-Type: application/json  
@@ -102,7 +102,7 @@ HTTP 202 ACCEPTED
 'Authorization: bearer  {token}'  
 
 
-==5. User Log out==
+==5. 代理商-新商户提交==
 
 POST    /api/mobile/v0.5/auth/logout  
 
@@ -128,7 +128,7 @@ HTTP 200 OK
    "expires_in":        // datetime like "2014-10-23 11:23:44"   
 }  
 
-==6. User detail==
+==6. 代理商-商户列表==
 GET  /api/mobile/v0.5/users/{username}  
 
 Content-Type: application/json  
@@ -156,7 +156,7 @@ e.g.
   "course_enrollments": "http://mycourseshop.com/api/mobile/v0.5/users/LeoWu/course_enrollments/"  
 }  
   
-==7. User Course Enrollment List==
+==7. 代理商-业绩订单查询==
 GET /api/mobile/v0.5/users/{username}/course_enrollments/  
 
 Content-Type: application/json  
@@ -191,75 +191,5 @@ A collection of the below courses
      }  
 }  
 
-==8. Course About==
-GET /api/mobile/v0.5/course_info/{organization}/{course_name}/{course_run}/about  
-
-Content-Type: application/json  
-
-Authorization: Bear {token}  
-
-Response  
-
-HTTP 200 OK  
-
-{  
-  "overview":   // The content of course about
-}
-
-==9. Course Video==
-GET /api/mobile/v0.5/video_outlines/courses/{organization}/{course_name}/{course_run}
-
-Content-Type: application/json
-
-Authorization: Bear {token}
-
-Response  
-
-HTTP 200 OK  
-
-A collection of below videos  
-
-{  
-  "section_url":   // The URL to the first page of the section   
-  "path":          // An array of categories with videos in the hierarcy.   
-  "unit_url":      // The URL to the unit contains the video in LMS
-  "named_path":    // An array consisting of the displaying names of the courseware
-  "summary": {     // An array of data about the video
-    "category":    // The type of component, in this case always "video" 
-    "video_thumbnail_url":  // The URL to the thumbnail image for the video
-    "language":    // The language code for the video.
-    "name":        // The display name of the video.
-    "video_url":   // Use this value to access the video.
-    "duration":    // The length of the video, if available
-    "transcripts": // Use the URL value to access a transcript
-    "id":          // The unique identifier for the video
-    "size":        // The size of the video file
-   }  
-}
-
-
-==10. User Course Enroll==
-POST /api/mobile/v0.5/auth/enroll_course
-
-Content-Type: application/json  
-
-Authorization: Bear {token}  
-
-{  
-  "email":  
-  "course_id":      # a string stands for course ID in openEdx 
-}
-
-Response  
-
-HTTP_201_CREATED   
-
-{  
-  "status":  {
-    "code":       # 0 if succeed, 1 if already enrolled, -1 if failed, 
-    "state":      # "enrolled successfully", "already enrolled" , "failed to enroll"
-  }
-  "created":      # a string stands for date time to create 
-} 
 
 
