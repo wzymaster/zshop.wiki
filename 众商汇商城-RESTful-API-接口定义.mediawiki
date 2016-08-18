@@ -1,7 +1,7 @@
 *作 者:  Leo Wu
 *创建日期: 2016年8月
 
-此文档是API接口说明定义文档，目前仅支持商户和代理商应用的APP服务。将来将会有更多模块加入. 所有API都是基于 https://api.zjzshsc.com
+此文档是众商汇商城应用服务器API接口说明文档，目前仅支持商户和代理商应用的手机APP服务。将来将会有更多模块加入. 所有API都是基于 https://api.zjzshsc.com
 
 
 ==1. HTTP 状态回执码 ==
@@ -24,13 +24,35 @@ HTTP_500_INTERNAL_SERVER_ERROR
 
 ==2. 用户登录==
 请求：
+请求：
 
-POST   /login
-Content-Type: application/json  
+POST   /login    
+Content-Type: application/json
 
+{
+  "username":      // 会员号
+  "password":      // 登录密码
+  "mobile": {     
+              "app_ver":    // APP版本号          
+              "os_ver":     // iOS 或者 android版本号
+              "location":   // 登录时候的经纬度
+              "local_time":   // 登录时的本地时间
+            }
+}
 
-回复：  
- Please refer to "7. Course Enrollments"
+HTTP_202_ACCEPTED  
+
+{  
+  "status":  {
+    "code":       # 如果成功，返回 0，否则返回 -1 
+    "state":      # "success", "failure"
+    "message":    # "用户名或密码不正确，登录失败！请重试！"
+                    "用户登录成功！"
+  }
+
+  "created_time": # 请求处理时间
+} 
+
 
 ==3. 商户-业绩查询==  
 POST  /api/mobile/v0.5/auth/register  
