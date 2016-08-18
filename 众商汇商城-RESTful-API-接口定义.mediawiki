@@ -24,7 +24,6 @@ HTTP_500_INTERNAL_SERVER_ERROR
 
 ==2. 用户登录==
 请求：
-请求：
 
 POST   /login    
 Content-Type: application/json
@@ -39,6 +38,8 @@ Content-Type: application/json
               "local_time":   // 登录时的本地时间
             }
 }
+
+回执：
 
 HTTP_202_ACCEPTED  
 
@@ -55,40 +56,28 @@ HTTP_202_ACCEPTED
 
 
 ==3. 商户-业绩查询==  
-POST  /api/mobile/v0.5/auth/register  
+请求：
 
-Content-Type: application/json  
+GET  /merchants/:id/orders
 
-{  
-    "email":                     //  required,  string,  email to activate  
-    "username":                  //  required,  string,  no space allowed  
-    "password":                  //  required,  string,  8~20 characters  
-    "first_name":                //  optional  
-    "last_name":                 //  optional  
-    "education":                 //  optional  
-    "gender":   		 //  optional  
-    "year_birth":                //  optional   
-    "maill_address":             //  optional  
-    "language":                  //  optional   
-    "memo":                      //  optional   
-    "location":                  //  optional, string, 'longtitude,altitude'  
-    "mobile_device":             //  optional  
-    "mobile_os":                 //  optional  
-}  
+回执：
 
-Response  
+HTTP_202_ACCEPTED  
 
-HTTP_201_CREATED  
+{ 
+  "merchant_id":        // 商户号
+  "orders": [
+        { 
+           "user_id":   // 会员号
+           "order_sn":  // 订单编号
+           "add_time":  // 下单时间
+           "product_name":   // 商品名称
+           "order_sum":      // 订单总额
+           "payment_method": // 支付方式
+           “status":         // 订单状态
+         }
+}
 
-{  
-  "username":              // user name to log in openEdx  
-   "access_token":  
-   "client_id":            // assigned client_id from oauth2
-   "client_secret":        // assigned client_secret from oauth2
-   "token_type":           // "Bearer", by default  
-   "expires_in":           //  datetime like '2014-10-22 11:45:22'
-   "scope":                // "read", by defeault
-}  
 
 ==4. 商户-线下订单提交==
 POST  /api/mobile/v0.5/auth/login  
