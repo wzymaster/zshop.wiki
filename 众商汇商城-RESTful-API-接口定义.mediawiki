@@ -35,7 +35,7 @@ Content-Type: application/json
   "mobile": {     
               "app_ver":    // APP版本号          
               "os_ver":     // iOS 或者 android版本号
-              "location":   // 登录时候的经纬度
+              "location":   // 登录时的经纬度， 比如 "90.091, -120.123"
               "local_time":   // 登录时的本地时间
             }
 }
