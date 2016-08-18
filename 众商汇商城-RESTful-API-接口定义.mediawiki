@@ -50,7 +50,6 @@ HTTP_202_ACCEPTED
     "message":    # "用户名或密码不正确，登录失败！请重试！"
                     "用户登录成功！"
   }
-
   "created_time": # 请求处理时间
 } 
 
