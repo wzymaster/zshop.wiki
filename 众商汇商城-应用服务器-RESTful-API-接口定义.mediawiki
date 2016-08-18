@@ -1,0 +1,265 @@
+*作 者:  Leo Wu
+*创建日期: 2016年8月
+
+此文档是API接口说明定义文档，目前仅支持商户和代理商应用的APP服务。将来将会有更多模块加入. 所有API都是基于 https://api.zjzshsc.com
+
+
+
+
+==1. HTTP 状态回执码 ==
+
+HTTP_200_OK
+
+HTTP_201_CREATED
+
+HTTP_202_ACCEPTED  
+
+HTTP_400_BAD_REQUEST  
+
+HTTP_401_UNAUTHORIZED  
+
+HTTP_403_FORBIDDEN  
+
+HTTP_404_NOT_FOUND
+
+HTTP_500_INTERNAL_SERVER_ERROR  
+
+==2. Retrieve all courses==
+GET   /api/mobile/v0.5/course_info/course_list    
+
+Content-Type: application/json  
+
+Response  
+ Please refer to "7. Course Enrollments"
+
+==3. User register==  
+POST  /api/mobile/v0.5/auth/register  
+
+Content-Type: application/json  
+
+{  
+    "email":                     //  required,  string,  email to activate  
+    "username":                  //  required,  string,  no space allowed  
+    "password":                  //  required,  string,  8~20 characters  
+    "first_name":                //  optional  
+    "last_name":                 //  optional  
+    "education":                 //  optional  
+    "gender":   		 //  optional  
+    "year_birth":                //  optional   
+    "maill_address":             //  optional  
+    "language":                  //  optional   
+    "memo":                      //  optional   
+    "location":                  //  optional, string, 'longtitude,altitude'  
+    "mobile_device":             //  optional  
+    "mobile_os":                 //  optional  
+}  
+
+Response  
+
+HTTP_201_CREATED  
+
+{  
+  "username":              // user name to log in openEdx  
+   "access_token":  
+   "client_id":            // assigned client_id from oauth2
+   "client_secret":        // assigned client_secret from oauth2
+   "token_type":           // "Bearer", by default  
+   "expires_in":           //  datetime like '2014-10-22 11:45:22'
+   "scope":                // "read", by defeault
+}  
+
+==4. User Log in==
+POST  /api/mobile/v0.5/auth/login  
+
+Content-Type: application/json  
+
+{  
+    "email":                           // email address to activate  
+    "password":                     
+    "location":                        // optional   
+    "mobile_device":                   // optional   
+    "mobile_os":                       // optional   
+}  
+
+Response  
+
+HTTP 202 ACCEPTED  
+
+{  
+  "username":             // username to log in openEdx  
+  "access_token":         // access token generated from oauth2
+  "client_id":            // assigned client_id from oauth2
+  "client_secret":        // assigned client_secret from oauth2
+  "token_type":           // by default "Bearer"  
+  "expires_in":           /  datetime like '2014-10-22 11:45:22'
+  "scope":                // by defeault, "read"  
+}  
+
+'''All the below requests must happen after acquire __access_token__, and it must provided in HTTP Header like the following : '''
+
+'Content-Type: application/json'   
+
+'Authorization: bearer  {token}'  
+
+
+==5. User Log out==
+
+POST    /api/mobile/v0.5/auth/logout  
+
+Content-Type: application/json  
+
+Authorization: Bear {token}  
+
+{  
+    "email":   
+    "client_id":               // optional  
+    "client_secret":           // optional  
+    "location":                // optional  
+    "mobile_device":           // optional  
+    "mobile_os":               // optional  
+}  
+
+Response  
+
+HTTP 200 OK  
+
+{  
+   "token_type":        // By default, "Bearer"   
+   "expires_in":        // datetime like "2014-10-23 11:23:44"   
+}  
+
+==6. User detail==
+GET  /api/mobile/v0.5/users/{username}  
+
+Content-Type: application/json  
+
+Authorization: Bear {token}  
+
+Response  
+
+HTTP 200 OK  
+
+{  
+  "id":            //  The ID of the user  
+  "username":      //  The username of the currently logged in user.  
+  "email":         //  The email address of the currently logged in user.  
+  "name":          //  The full name of the currently logged in user.  
+  "course_enrollments":   //  The URI to list the courses
+}  
+
+e.g.  
+{  
+  "id": 5,  
+  "username": "LeoWu",  
+  "email": "wzymaster@gmail.com",  
+  "name": "Leo WU",  
+  "course_enrollments": "http://mycourseshop.com/api/mobile/v0.5/users/LeoWu/course_enrollments/"  
+}  
+  
+==7. User Course Enrollment List==
+GET /api/mobile/v0.5/users/{username}/course_enrollments/  
+
+Content-Type: application/json  
+
+Authorization: Bear {token}  
+
+Response  
+
+HTTP 200 OK  
+
+A collection of the below courses
+
+{  
+  "created":     // The date the course was created.
+  "mode":        // The type of certificate : honor or certified.
+  "is_active":        // Whether the course is active; true or false
+  "course": {         // A collection of data about the course:
+     "course_about":   // The URI to get the data for About page
+     "course_updates": // The URI to get data for updates.
+     "number":         // The course number.
+     "org":               // The organization that created the course.
+     "video_outline":     // The URI to get the list of all videos
+     "id":                // The unique ID of the course.
+     "latest_updates": {  // Reserved for future use. 
+       "video": null
+      },
+     "end":              // The end date of the course.
+     "name":             // The name of the course.
+     "course_handouts":  // The URI to get data for course handouts.
+     "start":            // The data and time the course starts.
+     "course_image":     // The path to the course image.
+     }  
+}  
+
+==8. Course About==
+GET /api/mobile/v0.5/course_info/{organization}/{course_name}/{course_run}/about  
+
+Content-Type: application/json  
+
+Authorization: Bear {token}  
+
+Response  
+
+HTTP 200 OK  
+
+{  
+  "overview":   // The content of course about
+}
+
+==9. Course Video==
+GET /api/mobile/v0.5/video_outlines/courses/{organization}/{course_name}/{course_run}
+
+Content-Type: application/json
+
+Authorization: Bear {token}
+
+Response  
+
+HTTP 200 OK  
+
+A collection of below videos  
+
+{  
+  "section_url":   // The URL to the first page of the section   
+  "path":          // An array of categories with videos in the hierarcy.   
+  "unit_url":      // The URL to the unit contains the video in LMS
+  "named_path":    // An array consisting of the displaying names of the courseware
+  "summary": {     // An array of data about the video
+    "category":    // The type of component, in this case always "video" 
+    "video_thumbnail_url":  // The URL to the thumbnail image for the video
+    "language":    // The language code for the video.
+    "name":        // The display name of the video.
+    "video_url":   // Use this value to access the video.
+    "duration":    // The length of the video, if available
+    "transcripts": // Use the URL value to access a transcript
+    "id":          // The unique identifier for the video
+    "size":        // The size of the video file
+   }  
+}
+
+
+==10. User Course Enroll==
+POST /api/mobile/v0.5/auth/enroll_course
+
+Content-Type: application/json  
+
+Authorization: Bear {token}  
+
+{  
+  "email":  
+  "course_id":      # a string stands for course ID in openEdx 
+}
+
+Response  
+
+HTTP_201_CREATED   
+
+{  
+  "status":  {
+    "code":       # 0 if succeed, 1 if already enrolled, -1 if failed, 
+    "state":      # "enrolled successfully", "already enrolled" , "failed to enroll"
+  }
+  "created":      # a string stands for date time to create 
+} 
+
+
