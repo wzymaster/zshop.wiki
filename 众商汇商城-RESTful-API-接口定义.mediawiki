@@ -58,7 +58,7 @@ HTTP_202_ACCEPTED
 ==3. 商户-业绩查询==  
 请求：
 
-GET  /merchants/:id/orders
+GET  /shops/:id/orders
 
 回执：
 
@@ -84,7 +84,7 @@ HTTP_202_ACCEPTED
 ==4. 商户-线下订单提交==
 请求：
 
-POST  /merchants/:id/orders
+POST  /shops/:id/orders
 
 Content-Type: application/json  
 
@@ -100,6 +100,7 @@ Content-Type: application/json
            }
            ...
      ]
+     "validation_code":    // 手机验证码
      "pay_method":         // 支付方式
                            // "cash" - 现金
                            // "points" - 积分
@@ -122,60 +123,27 @@ HTTP 202 ACCEPTED
   "created_time":  // 请求处理时间
 } 
 
-==5. 代理商-新商户提交==
+==5. 代理商-商户列表==
+请求：
 
-POST    /api/mobile/v0.5/auth/logout  
+GET  /agencies/:id/shops 
 
-Content-Type: application/json  
-
-Authorization: Bear {token}  
-
+回执：
 {  
-    "email":   
-    "client_id":               // optional  
-    "client_secret":           // optional  
-    "location":                // optional  
-    "mobile_device":           // optional  
-    "mobile_os":               // optional  
+   "agency_id":       // 代理商号
+   "shops":  [
+        {
+            "user_id":         // 会员号
+            "shop_name":       // 商户名称 
+            "apply_datetime":  // 申请时间
+            "audit_datetime":  // 审核时间
+            "audit_status":    // 审核状态
+         }
+         ...
+    ]
 }  
 
-Response  
 
-HTTP 200 OK  
-
-{  
-   "token_type":        // By default, "Bearer"   
-   "expires_in":        // datetime like "2014-10-23 11:23:44"   
-}  
-
-==6. 代理商-商户列表==
-GET  /api/mobile/v0.5/users/{username}  
-
-Content-Type: application/json  
-
-Authorization: Bear {token}  
-
-Response  
-
-HTTP 200 OK  
-
-{  
-  "id":            //  The ID of the user  
-  "username":      //  The username of the currently logged in user.  
-  "email":         //  The email address of the currently logged in user.  
-  "name":          //  The full name of the currently logged in user.  
-  "course_enrollments":   //  The URI to list the courses
-}  
-
-e.g.  
-{  
-  "id": 5,  
-  "username": "LeoWu",  
-  "email": "wzymaster@gmail.com",  
-  "name": "Leo WU",  
-  "course_enrollments": "http://mycourseshop.com/api/mobile/v0.5/users/LeoWu/course_enrollments/"  
-}  
-  
 ==7. 代理商-业绩订单查询==
 GET /api/mobile/v0.5/users/{username}/course_enrollments/  
 
