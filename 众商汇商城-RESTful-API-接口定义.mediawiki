@@ -80,19 +80,30 @@ HTTP_202_ACCEPTED
 
 
 ==4. 商户-线下订单提交==
-POST  /api/mobile/v0.5/auth/login  
+请求：
+
+POST  /merchants/:id/orders
 
 Content-Type: application/json  
 
 {  
-    "email":                           // email address to activate  
-    "password":                     
-    "location":                        // optional   
-    "mobile_device":                   // optional   
-    "mobile_os":                       // optional   
+    "user_id":       // 会员号
+    "shop_id":       // 商户号
+    "products": [    // 商品详细清单
+           {
+              "name":      // 商品名称
+              "price":     // 商品单价
+              "quantity":  // 商品数量
+              "memo":      // 商品备注
+           }
+     "pay_method":         // 支付方式
+                           // "cash" - 现金
+                           // "points" - 积分
+                           // "balance" - 余额
+     "pay_amount":         // 支付额      
 }  
 
-Response  
+回执：  
 
 HTTP 202 ACCEPTED  
 
