@@ -108,21 +108,15 @@ Content-Type: application/json
 HTTP 202 ACCEPTED  
 
 {  
-  "username":             // username to log in openEdx  
-  "access_token":         // access token generated from oauth2
-  "client_id":            // assigned client_id from oauth2
-  "client_secret":        // assigned client_secret from oauth2
-  "token_type":           // by default "Bearer"  
-  "expires_in":           /  datetime like '2014-10-22 11:45:22'
-  "scope":                // by defeault, "read"  
-}  
-
-'''All the below requests must happen after acquire __access_token__, and it must provided in HTTP Header like the following : '''
-
-'Content-Type: application/json'   
-
-'Authorization: bearer  {token}'  
-
+  "status":  {
+    "code":        // 如果成功，返回 0，否则返回 -1 
+    "state":       // "success"
+                   // "failure"
+    "message":     // "余额不足，请充值后重试！" 或者
+                      "提交成功！"
+  }
+  "created_time":  // 请求处理时间
+} 
 
 ==5. 代理商-新商户提交==
 
