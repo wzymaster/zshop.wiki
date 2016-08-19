@@ -144,7 +144,7 @@ GET  /agencies/:id/shops
 }  
 
 
-==7. 代理商-业绩订单查询==
+==6. 代理商-业绩订单查询==
 请求：
 
 GET  /agencies/:id/orders 
