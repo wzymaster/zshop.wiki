@@ -96,6 +96,8 @@ Content-Type: application/json
               "quantity":  // 商品数量
               "memo":      // 商品备注
            }
+           ...
+     ]
      "pay_method":         // 支付方式
                            // "cash" - 现金
                            // "points" - 积分
