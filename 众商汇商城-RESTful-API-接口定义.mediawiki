@@ -46,12 +46,12 @@ HTTP_202_ACCEPTED
 
 {  
   "status":  {
-    "code":       # 如果成功，返回 0，否则返回 -1 
-    "state":      # "success", "failure"
-    "message":    # "用户名或密码不正确，登录失败！请重试！" 或者
-                    "用户登录成功！"
+    "code":       // 如果成功，返回 0，否则返回 -1 
+    "state":      // "success", "failure"
+    "message":    // "用户名或密码不正确，登录失败！请重试！" 或者
+                  // "用户登录成功！"
   }
-  "created_time": # 请求处理时间
+  "created_time": // 请求处理时间
 } 
 
 
@@ -76,6 +76,8 @@ HTTP_202_ACCEPTED
            "payment_method": // 支付方式
            “status":         // 订单状态
          }
+         ...
+   ]
 }
 
 
