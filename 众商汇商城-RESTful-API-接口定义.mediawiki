@@ -204,8 +204,9 @@ GET  /agencies/:id/shops
 
 GET  /agencies/:id/orders 
 
-回执：
-{  
+回执:
+
+{ 
    "status":  {
        "code":        // 如果成功，返回 0，否则返回 -1 
        "state":       // "success"
