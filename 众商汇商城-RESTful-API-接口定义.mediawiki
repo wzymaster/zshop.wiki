@@ -32,12 +32,12 @@ POST   /login
 Content-Type: application/json
 
 {
-  "username":      // 会员号
-  "password":      // 登录密码
+  "username":              // 会员号
+  "encoded_password":      // 登录密码一次加密密文
   "mobile": {     
-              "app_ver":    // APP版本号          
-              "os_ver":     // iOS 或者 android版本号
-              "location":   // 登录时的经纬度， 比如 "90.091, -120.123"
+              "app_ver":      // APP版本号          
+              "os_ver":       // iOS 或者 android版本号
+              "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
               "local_time":   // 登录时的本地时间
             }
 }
