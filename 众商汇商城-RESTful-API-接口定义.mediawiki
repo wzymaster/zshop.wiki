@@ -54,7 +54,9 @@ HTTP_202_ACCEPTED
       "message":    // "用户名或密码不正确，登录失败，请重试！" 或者
                     // "用户登录成功！" 或者
                     // "目前此APP仅支持商户或代理商登录，普通用户请使用微信公众号服务！"
-      "data": {
+      "created_time": // 请求处理时间
+    }
+    "data": {
            "profile": {
                "basic": {     // 基本信息
                            "legal_name":       // 真实姓名
@@ -78,7 +80,6 @@ HTTP_202_ACCEPTED
                  }
            }
       }
-      "created_time": // 请求处理时间
 } 
 
 ==3. 会员查询==
@@ -104,8 +105,10 @@ HTTP_202_ACCEPTED
                    // "failure"
     "message":     // "余额不足，请充值后重试！" 或者
                       "提交成功！"
+    "created_time":  // 请求处理时间
+    }
     "data": {
-         "merchant_id": {       // 商户号
+             "merchant_id":      // 商户号
              "orders": [
                  { 
                     "user_id":   // 会员号
@@ -118,9 +121,7 @@ HTTP_202_ACCEPTED
                   }
                ...
              ]
-          }
-   }
-   "created_time":  // 请求处理时间
+      }
 }
 
 
@@ -173,18 +174,27 @@ GET  /agencies/:id/shops
 
 回执：
 {  
-   "agency_id":       // 代理商号
-   "shops":  [
-        {
-            "user_id":         // 会员号
-            "shop_name":       // 商户名称 
-            "apply_datetime":  // 申请时间
-            "audit_datetime":  // 审核时间
-            "audit_status":    // 审核状态
-         }
-         ...
-    ]
-}  
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "state":       // "success"
+                      // "failure"
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    }
+    "data": { 
+            "agency_id":       // 代理商号
+            "shops":  [
+                {
+                    "user_id":         // 会员号
+                    "shop_name":       // 商户名称 
+                    "apply_datetime":  // 申请时间
+                    "audit_datetime":  // 审核时间
+                    "audit_status":    // 审核状态
+                }
+                ...
+             ]
+     }  
+}
 
 
 ==7. 代理商-业绩订单查询==
