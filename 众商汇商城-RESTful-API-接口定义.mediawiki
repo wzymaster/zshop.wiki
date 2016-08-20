@@ -87,7 +87,26 @@ HTTP_202_ACCEPTED
 
 GET  /users?username=
 
+回执：
 
+HTTP_202_ACCEPTED  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "state":       // "success"
+                      // "failure"
+       "message":     // "会员未发现！" 或者
+                      // "找到会员！"
+       "created_time":  // 请求处理时间
+    }，
+    "data": {
+             "nick_name":      // 会员昵称
+             "legal_name":     // 真实姓名
+             "acct_balance":   // 账户余额
+             "acct_points":    // 账户积分
+      }
+}
 
 ==4. 商户-业绩查询==  
 请求：
@@ -100,13 +119,13 @@ HTTP_202_ACCEPTED
 
 { 
    "status":  {
-    "code":        // 如果成功，返回 0，否则返回 -1 
-    "state":       // "success"
-                   // "failure"
-    "message":     // "余额不足，请充值后重试！" 或者
-                      "提交成功！"
-    "created_time":  // 请求处理时间
-    }
+        "code":        // 如果成功，返回 0，否则返回 -1 
+        "state":       // "success"
+                       // "failure"
+        "message":     // "余额不足，请充值后重试！" 或者
+                       // "提交成功！"
+        "created_time":  // 请求处理时间
+    },
     "data": {
              "merchant_id":      // 商户号
              "orders": [
@@ -158,14 +177,14 @@ HTTP 202 ACCEPTED
 
 {  
   "status":  {
-    "code":        // 如果成功，返回 0，否则返回 -1 
-    "state":       // "success"
-                   // "failure"
-    "message":     // "余额不足，请充值后重试！" 或者
-                      "提交成功！"
-    "created_time":  // 请求处理时间
-  }
-  
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "state":       // "success"
+                     // "failure"
+      "message":     // "余额不足，请充值后重试！" 或者
+                        "提交成功！"
+      "created_time":  // 请求处理时间
+    },
+    "data": {}
 } 
 
 ==6. 代理商-商户列表查询==
