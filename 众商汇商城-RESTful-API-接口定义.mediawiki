@@ -85,7 +85,7 @@ HTTP_202_ACCEPTED
 ==3. 会员查询==
 请求：
 
-GET  /users?username=
+GET  /shops/:id/users
 
 回执：
 
