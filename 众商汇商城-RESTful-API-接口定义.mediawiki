@@ -163,8 +163,9 @@ HTTP 202 ACCEPTED
                    // "failure"
     "message":     // "余额不足，请充值后重试！" 或者
                       "提交成功！"
+    "created_time":  // 请求处理时间
   }
-  "created_time":  // 请求处理时间
+  
 } 
 
 ==6. 代理商-商户列表查询==
@@ -180,7 +181,8 @@ GET  /agencies/:id/shops
                       // "failure"
        "message":     // "查询失败，请稍后重试！" 或者
                       // "查询成功！"
-    }
+       "created_time":  // 请求处理时间
+    },
     "data": { 
             "agency_id":       // 代理商号
             "shops":  [
@@ -204,17 +206,27 @@ GET  /agencies/:id/orders
 
 回执：
 {  
-   "agency_id":       // 代理商号
-   "orders":  [
-        {
-            "order_sn":          // 订单号
-            "order_datetime":    // 商户名称 
-            "order_sum":         // 申请时间
-            "order_status":      // 订单状态
-            "pay_method":        // 支付方式
-            "shop_name":         // 商户名称
-         }
-         ...
-    ]
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "state":       // "success"
+                      // "failure"
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+       "created_time":  // 请求处理时间
+    },
+    "data": {
+        "agency_id":       // 代理商号
+        "orders":  [
+            {
+                "order_sn":          // 订单号
+                "order_datetime":    // 商户名称 
+                "order_sum":         // 申请时间
+                "order_status":      // 订单状态
+                "pay_method":        // 支付方式
+                "shop_name":         // 商户名称
+            }
+            ...
+         ]
+    }
 }  
 
