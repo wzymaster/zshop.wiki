@@ -82,7 +82,7 @@ HTTP_202_ACCEPTED
       }
 } 
 
-==3. 会员查询==
+==3. 商户-会员查询==
 请求：
 
 GET  /shops/:id/users
