@@ -87,6 +87,9 @@ HTTP_202_ACCEPTED
 ==3. 商户-会员查询==
 请求：
 
+HTTP HEADER   
+session_key: "xxxxxx"
+
 GET  /shops/:id/users
 
 回执：
@@ -113,6 +116,8 @@ HTTP_202_ACCEPTED
 ==4. 商户-业绩查询==  
 请求：
 
+HTTP HEADER   
+session_key: "xxxxxx"
 GET  /shops/:id/orders
 
 回执：
@@ -149,6 +154,8 @@ HTTP_202_ACCEPTED
 ==5. 商户-线下订单提交==
 请求：
 
+HTTP HEADER   
+session_key: "xxxxxx"
 POST  /shops/:id/orders
 
 Content-Type: application/json  
@@ -192,6 +199,8 @@ HTTP 202 ACCEPTED
 ==6. 代理商-商户列表查询==
 请求：
 
+HTTP HEADER   
+session_key: "xxxxxx"
 GET  /agencies/:id/shops 
 
 回执：
@@ -226,6 +235,8 @@ HTTP 202 ACCEPTED
 ==7. 代理商-业绩订单查询==
 请求：
 
+HTTP HEADER   
+session_key: "xxxxxx"
 GET  /agencies/:id/orders 
 
 回执:
