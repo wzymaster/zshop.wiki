@@ -118,6 +118,7 @@ HTTP_202_ACCEPTED
 
 HTTP HEADER   
 session_key: "xxxxxx"
+
 GET  /shops/:id/orders
 
 回执：
@@ -156,6 +157,7 @@ HTTP_202_ACCEPTED
 
 HTTP HEADER   
 session_key: "xxxxxx"
+
 POST  /shops/:id/orders
 
 Content-Type: application/json  
@@ -201,6 +203,7 @@ HTTP 202 ACCEPTED
 
 HTTP HEADER   
 session_key: "xxxxxx"
+
 GET  /agencies/:id/shops 
 
 回执：
@@ -237,6 +240,7 @@ HTTP 202 ACCEPTED
 
 HTTP HEADER   
 session_key: "xxxxxx"
+
 GET  /agencies/:id/orders 
 
 回执:
