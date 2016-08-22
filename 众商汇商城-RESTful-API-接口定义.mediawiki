@@ -57,6 +57,7 @@ HTTP_202_ACCEPTED
       "created_time": // 请求处理时间
     }
     "data": {
+           "seesion_key":     // session key
            "profile": {
                "user_id":     // 会员号
                "basic": {     // 基本信息
