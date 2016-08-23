@@ -104,7 +104,9 @@ HTTP_202_ACCEPTED
 
 { 
    "status":  {
-       "code":        // 如果成功，返回 0，否则返回 -1 
+       "code":        // 如果成功，返回 0，
+                      // 否则返回 -1, 未找到会员
+                      //         -2， 会员权限不够 
        "state":       // "success"
                       // "failure"
        "message":     // "会员未发现！" 或者
