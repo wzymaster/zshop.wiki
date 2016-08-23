@@ -139,8 +139,8 @@ HTTP_202_ACCEPTED
         "code":        // 如果成功，返回 0，否则返回 -1 
         "state":       // "success"
                        // "failure"
-        "message":     // "余额不足，请充值后重试！" 或者
-                       // "提交成功！"
+        "message":     // "提交失败" 或者
+                       // "提交成功！" 或者 其他信息
         "created_time":  // 请求处理时间
     },
     "data": {
