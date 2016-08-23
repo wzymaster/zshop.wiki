@@ -27,7 +27,7 @@ HTTP_500_INTERNAL_SERVER_ERROR
 ==2. 用户登录==
 请求：
 
-POST   /login
+POST   /admin/login
 
 Content-Type: application/json
 
@@ -91,7 +91,7 @@ HTTP_202_ACCEPTED
 HTTP HEADER   
 session_key: "xxxxxx"
 
-GET  /shops/:id/users
+GET  /admin?user_name=xxxx
 
 回执：
 
