@@ -91,7 +91,11 @@ HTTP_202_ACCEPTED
 HTTP HEADER   
 session_key: "xxxxxx"
 
-GET  /admin?user_name=xxxx
+POST  /admin/user
+
+{
+    "user_name":    // 查询会员号
+}
 
 回执：
 
