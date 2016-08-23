@@ -246,7 +246,7 @@ HTTP 202 ACCEPTED
 HTTP HEADER   
 session_key: "xxxxxx"
 
-GET  /agencies/:id/shops/orders 
+GET  /agencies/:id/orders 
 
 回执:
 
