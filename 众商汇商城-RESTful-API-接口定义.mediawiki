@@ -94,7 +94,8 @@ session_key: "xxxxxx"
 POST  /admin/user
 
 {
-    "user_name":    // 查询会员号
+   "request_by_user_id": // 发起查询的会员号
+    "user_name":         // 需要查询的会员号
 }
 
 回执：
@@ -107,7 +108,8 @@ HTTP_202_ACCEPTED
        "state":       // "success"
                       // "failure"
        "message":     // "会员未发现！" 或者
-                      // "找到会员！"
+                      // "找到会员！" 或者
+                      // "会员权限不够！"
        "created_time":  // 请求处理时间
     }，
     "data": {
