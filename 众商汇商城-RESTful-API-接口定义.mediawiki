@@ -50,11 +50,11 @@ HTTP_202_ACCEPTED
 {  
   
    "status":  {
-      "code":       // 如果成功，返回 0，否则返回 -1 
+      "code":       // 如果成功，返回 0，-1, -2, -3 
       "state":      // "success", "failure"
-      "message":    // "用户名或密码不正确，登录失败，请重试！" 或者
-                    // "用户登录成功！" 或者
-                    // "目前此APP仅支持商户或代理商登录，普通用户请使用微信公众号服务！"
+      "message":    // 如果返回 '-1', "用户名或密码不正确，登录失败，请重试！" 或者
+                    // 如果返回 '-2', "用户登录成功！" 或者
+                    // 如果返回 '-3', "目前此APP仅支持商户或代理商登录，普通用户请使用微信公众号服务！"
       "created_time": // 请求处理时间
     }
     "data": {
@@ -107,8 +107,6 @@ HTTP_202_ACCEPTED
        "code":        // 如果成功，返回 0，
                       // 否则返回 -1, 未找到会员
                       //         -2， 会员权限不够 
-       "state":       // "success"
-                      // "failure"
        "message":     // "会员未发现！" 或者
                       // "找到会员！" 或者
                       // "会员权限不够！"
@@ -137,8 +135,6 @@ HTTP_202_ACCEPTED
 { 
    "status":  {
         "code":        // 如果成功，返回 0，否则返回 -1 
-        "state":       // "success"
-                       // "failure"
         "message":     // "提交失败" 或者
                        // "提交成功！" 或者 其他信息
         "created_time":  // 请求处理时间
@@ -198,8 +194,6 @@ HTTP 202 ACCEPTED
 {  
   "status":  {
       "code":        // 如果成功，返回 0，否则返回 -1 
-      "state":       // "success"
-                     // "failure"
       "message":     // "余额不足，请充值后重试！" 或者
                         "提交成功！"
       "created_time":  // 请求处理时间
@@ -259,8 +253,6 @@ HTTP 202 ACCEPTED
 { 
    "status":  {
        "code":        // 如果成功，返回 0，否则返回 -1 
-       "state":       // "success"
-                      // "failure"
        "message":     // "查询失败，请稍后重试！" 或者
                       // "查询成功！"
        "created_time":  // 请求处理时间
