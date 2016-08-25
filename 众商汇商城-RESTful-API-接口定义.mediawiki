@@ -34,7 +34,7 @@ Content-Type: application/json
 {
   "username":              // 会员号
   "enc_password":              // 登录密码一次加密密文
-  "mobile": {     
+  "device": {     
               "app_ver":      // APP版本号
               "installation_id": // APP安装标识
               "os_ver":       // iOS 或者 android版本号
