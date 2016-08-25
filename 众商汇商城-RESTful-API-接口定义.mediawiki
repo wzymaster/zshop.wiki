@@ -39,7 +39,6 @@ Content-Type: application/json
               "installation_id": // APP安装标识
               "os_ver":       // iOS 或者 android版本号
               "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
-              "local_time":   // 登录时的本地时间
             }
 }
 
