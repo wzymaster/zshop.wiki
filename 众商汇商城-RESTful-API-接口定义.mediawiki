@@ -33,7 +33,7 @@ Content-Type: application/json
 
 {
   "username":              // 会员号
-  "encoded_password":      // 登录密码一次加密密文
+  "password":              // 登录密码一次加密密文
   "mobile": {     
               "app_ver":      // APP版本号
               "installation_id": // APP安装标识
