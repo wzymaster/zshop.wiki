@@ -117,10 +117,10 @@ HTTP_202_ACCEPTED
                       // 如果返回 '-2'， "会员权限不够！"
     }，
     "data": {
-             "nick_name":      // 会员昵称
-             "legal_name":     // 真实姓名
-             "acct_balance":   // 账户余额
-             "acct_points":    // 账户积分
+             "user_name":      // 会员昵称
+             "name":     // 真实姓名
+             "user_money":   // 账户余额
+             "pay_points":    // 账户积分
       }
 }
 
