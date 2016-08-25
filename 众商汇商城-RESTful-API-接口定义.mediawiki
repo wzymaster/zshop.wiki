@@ -130,7 +130,13 @@ HTTP_202_ACCEPTED
 HTTP HEADER   
 'Authorization: bearer {token}'
 
-GET  /shops/:id/orders
+POST  /shops/:id/orders
+
+{
+    "start_time":          //  查询起始时间
+    "end_time":            //  查询结束时间
+}
+
 
 回执：
 
