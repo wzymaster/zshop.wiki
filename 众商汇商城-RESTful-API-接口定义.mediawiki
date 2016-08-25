@@ -72,7 +72,7 @@ HTTP_202_ACCEPTED
                             },
                             "address":         // 详细地址
                             "mobile_no":       // 手机号码
-                            "referral":        // 分享人
+                            "parent_user_name":        // 分享人
                             'shop': {
                                  "contact_name":   // 联系人
                                  "region_id":      // 地区ID
