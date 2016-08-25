@@ -70,6 +70,14 @@ HTTP_202_ACCEPTED
                             "address":         // 详细地址
                             "mobile_no":       // 手机号码
                             "referral":        // 分享人
+                            'shop': {
+                                 "contact_name":   // 联系人
+                                 "region_id":      // 地区ID
+                                 "mobile_no":      // 商户联系方式
+                            },
+                            'agency':  {
+                                 "region_id":      // 地区ID
+                            }
                  }
                  "bank": {     // 银行信息
                       "bank_acct":             // 银行账号
