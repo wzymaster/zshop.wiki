@@ -61,7 +61,7 @@ HTTP_202_ACCEPTED
                "basic": {     // 基本信息
                            "legal_name":       // 真实姓名
                            "national_id":      // 身份证号
-                           "member_type":      // 会员类型
+                           "user_rank":        // 会员类型
                            "pay_points":       // 积分
                            "user_money":       // 余额
                            "sum_money":       // 积分点
@@ -71,10 +71,10 @@ HTTP_202_ACCEPTED
                                    "district": // 地区
                             },
                             "address":         // 详细地址
-                            "phone":           // 手机号码
-                            "parent_user_name":        // 分享人
+                            "mobile_phone":           // 手机号码
+                            "parent_user":        // 分享人
                             'shop': {
-                                 "contact_name":   // 联系人
+                                 "admin":   // 联系人
                                  "region_id":      // 地区ID
                                  "phone":          // 商户联系方式
                             },
@@ -85,7 +85,7 @@ HTTP_202_ACCEPTED
                  "bank": {     // 银行信息
                       "bank_acct":             // 银行账号
                       "bank_name":             // 开户银行 
-                      "bank_fullname":         // 开户银行全称
+                      "bank_branch":           // 开会分行银行全称
                  }
            }
       }
