@@ -64,7 +64,7 @@ HTTP_202_ACCEPTED
                            "member_type":      // 会员类型
                            "pay_points":       // 积分
                            "user_money":       // 余额
-                           "sum_points":       // 积分点
+                           "sum_money":       // 积分点
                            "region": {         // 所在区域
                                    "province": // 省份
                                    "city":     // 城市
