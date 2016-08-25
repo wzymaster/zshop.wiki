@@ -83,9 +83,9 @@ HTTP_202_ACCEPTED
                             }
                  }
                  "bank": {     // 银行信息
-                      "bank_acct":             // 银行账号
-                      "bank_name":             // 开户银行 
-                      "bank_branch":           // 开会分行银行全称
+                      "account":          // 银行账号
+                      "name":             // 开户银行 
+                      "branch":           // 开会分行银行全称
                  }
            }
       }
