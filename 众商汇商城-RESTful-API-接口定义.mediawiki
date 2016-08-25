@@ -55,7 +55,7 @@ HTTP_202_ACCEPTED
                     // 如果返回 '-2', "目前此APP仅支持商户或代理商登录，普通用户请使用微信公众号提供的各项服务！"
     }
     "data": {
-           "seesion_key":     // session key
+           "token":           // 临时授权码
            "profile": {
                "user_id":     // 会员号
                "basic": {     // 基本信息
@@ -95,7 +95,7 @@ HTTP_202_ACCEPTED
 请求：
 
 HTTP HEADER   
-session_key: "xxxxxx"
+'Authorization: bearer {token}'
 
 POST  /admin/user
 
@@ -128,7 +128,7 @@ HTTP_202_ACCEPTED
 请求：
 
 HTTP HEADER   
-session_key: "xxxxxx"
+'Authorization: bearer {token}'
 
 GET  /shops/:id/orders
 
@@ -164,7 +164,7 @@ HTTP_202_ACCEPTED
 请求：
 
 HTTP HEADER   
-session_key: "xxxxxx"
+'Authorization: bearer {token}'
 
 POST  /shops/:id/orders
 
@@ -207,7 +207,7 @@ HTTP 202 ACCEPTED
 请求：
 
 HTTP HEADER   
-session_key: "xxxxxx"
+'Authorization: bearer {token}'
 
 GET  /agencies/:id/shops 
 
@@ -241,8 +241,8 @@ HTTP 202 ACCEPTED
 ==7. 代理商-业绩订单查询==
 请求：
 
-HTTP HEADER   
-session_key: "xxxxxx"
+HTTP HEADER中包含   
+'Authorization: bearer {token}'
 
 GET  /agencies/:id/orders 
 
