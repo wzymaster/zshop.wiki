@@ -118,7 +118,7 @@ HTTP HEADER
 POST  /admin/user
 
 {
-   "request_by_user_id": // 发起查询的会员号
+   "request_user_id":    // 发起查询的会员号
     "user_name":         // 需要查询的会员号
 }
 
