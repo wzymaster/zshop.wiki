@@ -253,6 +253,7 @@ HTTP 202 ACCEPTED
     },
     "data": { 
             "agency_id":       // 代理商号
+            "shops_count":     // 商户总数
             "shops":  [
                 {
                     "user_id":         // 会员号
@@ -292,7 +293,8 @@ HTTP 202 ACCEPTED
                       // "查询成功！"
     },
     "data": {
-        "agency_id":       // 代理商号
+        "agency_id":        // 代理商号
+        "orders_count":     // 订单总数
         "orders":  [
             {
                 "series_no":          // 订单号
