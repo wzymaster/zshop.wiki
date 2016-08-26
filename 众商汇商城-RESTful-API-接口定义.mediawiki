@@ -112,8 +112,9 @@ HTTP_202_ACCEPTED
 ==3. 商户-会员查询==
 请求：
 
-HTTP HEADER   
-'AUTH_TOKEN: {token}'
+HTTP HEADER  
+  
+'AUTH-TOKEN: {token}'
 
 POST  /admin/user
 
@@ -146,7 +147,8 @@ HTTP_202_ACCEPTED
 请求：
 
 HTTP HEADER   
-'AUTH_TOKEN: {token}'
+
+'AUTH-TOKEN: {token}'
 
 POST  /shops/:id/orders
 
@@ -189,7 +191,8 @@ HTTP_202_ACCEPTED
 请求：
 
 HTTP HEADER   
-'AUTH_TOKEN: {token}'
+
+'AUTH-TOKEN: {token}'
 
 POST  /shops/:id/orders
 
@@ -232,7 +235,8 @@ HTTP 202 ACCEPTED
 请求：
 
 HTTP HEADER   
-'AUTH_TOKEN: {token}'
+
+'AUTH-TOKEN: {token}'
 
 POST  /agencies/:id/shops
 
@@ -273,7 +277,8 @@ HTTP 202 ACCEPTED
 请求：
 
 HTTP HEADER中包含   
-'AUTH_TOKEN: {token}'
+
+'AUTH-TOKEN: {token}'
 
 POST  /agencies/:id/orders 
 
