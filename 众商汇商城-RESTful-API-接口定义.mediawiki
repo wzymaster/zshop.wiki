@@ -253,7 +253,7 @@ HTTP 202 ACCEPTED
                     "shop_name":       // 商户名称 
                     "apply_datetime":  // 申请时间
                     "audit_datetime":  // 审核时间
-                    "audit_status":    // 审核状态
+                    "audit_state":     // 审核状态
                 }
                 ...
              ]
