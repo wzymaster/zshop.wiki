@@ -283,11 +283,11 @@ HTTP 202 ACCEPTED
         "agency_id":       // 代理商号
         "orders":  [
             {
-                "order_sn":          // 订单号
-                "order_sum":         // 订单时间
-                "order_sum":         // 订单金额
-                "shop_name":         // 店铺名称
-                "state":             // 订单状态
+                "series_no":          // 订单号
+                "time":               // 订单时间
+                "sum":                // 订单金额
+                "shop_name":          // 店铺名称
+                "state":              // 订单状态
             }
             ...
          ]
