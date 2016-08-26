@@ -168,15 +168,16 @@ HTTP_202_ACCEPTED
     },
     "data": {
              "merchant_id":      // 商户号
+             "orders_count":     // 订单数
+             "orders_sum":       // 订单总额
              "orders": [
                  { 
-                    "user_id":   // 会员号
-                    "order_sn":  // 订单编号
-                    "add_time":  // 下单时间
-                    "product_name":   // 商品名称
-                    "order_sum":      // 订单总额
-                    "payment_method": // 支付方式
-                    "status":         // 订单状态
+                    "user_id":    // 会员号
+                    "order_sn":   // 订单编号
+                    "add_time":   // 下单时间
+                    "sum":        // 订单总额
+                    "pay_method": // 支付方式
+                    "status":     // 订单状态
                   }
                ...
              ]
