@@ -284,11 +284,10 @@ HTTP 202 ACCEPTED
         "orders":  [
             {
                 "order_sn":          // 订单号
-                "order_datetime":    // 商户名称 
-                "order_sum":         // 申请时间
-                "order_status":      // 订单状态
-                "pay_method":        // 支付方式
-                "shop_name":         // 商户名称
+                "order_sum":         // 订单时间
+                "order_sum":         // 订单金额
+                "shop_name":         // 店铺名称
+                "state":             // 订单状态
             }
             ...
          ]
