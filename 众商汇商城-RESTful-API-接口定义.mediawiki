@@ -244,7 +244,6 @@ HTTP 202 ACCEPTED
        "code":        // 如果成功，返回 0，否则返回 -1 
        "message":     // "查询失败，请稍后重试！" 或者
                       // "查询成功！"
-       "created_time":  // 请求处理时间
     },
     "data": { 
             "agency_id":       // 代理商号
