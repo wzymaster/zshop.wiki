@@ -6,7 +6,7 @@
 此文档是众商汇商城应用服务器API接口说明文档，目前仅支持商户和代理商应用的手机APP服务。将来将会有更多模块加入. 所有API都是基于 https://api.zjzshsc.com
 
 
-==1. HTTP 状态回执码 ==
+==HTTP 状态回执码==
 
 HTTP_200_OK
 
@@ -24,7 +24,7 @@ HTTP_404_NOT_FOUND
 
 HTTP_500_INTERNAL_SERVER_ERROR  
 
-==2. 用户登录==
+==1. 用户登录==
 请求：
 
 POST   /admin/login
@@ -90,11 +90,30 @@ HTTP_202_ACCEPTED
       }
 } 
 
+
+==2. 用户退出==
+请求：
+
+POST   /admin/logout
+
+Content-Type: application/json
+
+{
+   "user_id":           // 会员号 
+   "location":          // 退出时的经纬度
+   "token":             // 临时授权码
+}
+
+回执：
+
+HTTP_202_ACCEPTED  
+
+
 ==3. 商户-会员查询==
 请求：
 
 HTTP HEADER   
-'Authorization: bearer {token}'
+'AUTH_TOKEN: {token}'
 
 POST  /admin/user
 
@@ -127,7 +146,7 @@ HTTP_202_ACCEPTED
 请求：
 
 HTTP HEADER   
-'Authorization: bearer {token}'
+'AUTH_TOKEN: {token}'
 
 POST  /shops/:id/orders
 
@@ -169,7 +188,7 @@ HTTP_202_ACCEPTED
 请求：
 
 HTTP HEADER   
-'Authorization: bearer {token}'
+'AUTH_TOKEN: {token}'
 
 POST  /shops/:id/orders
 
@@ -212,7 +231,7 @@ HTTP 202 ACCEPTED
 请求：
 
 HTTP HEADER   
-'Authorization: bearer {token}'
+'AUTH_TOKEN: {token}'
 
 GET  /agencies/:id/shops 
 
@@ -247,7 +266,7 @@ HTTP 202 ACCEPTED
 请求：
 
 HTTP HEADER中包含   
-'Authorization: bearer {token}'
+'AUTH_TOKEN: {token}'
 
 GET  /agencies/:id/orders 
 
