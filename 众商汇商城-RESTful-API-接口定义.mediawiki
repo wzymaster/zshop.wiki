@@ -295,6 +295,7 @@ HTTP 202 ACCEPTED
     "data": {
         "agency_id":        // 代理商号
         "orders_count":     // 订单总数
+        "orders_sum":       // 订单总额
         "orders":  [
             {
                 "series_no":          // 订单号
