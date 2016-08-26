@@ -151,8 +151,8 @@ HTTP HEADER
 POST  /shops/:id/orders
 
 {
-    "start_time":          //  查询起始时间
-    "end_time":            //  查询结束时间
+    "start_time":          //  查询起始时间 "YYYY-MM-DD"
+    "end_time":            //  查询结束时间 "YYYY-MM-DD"
 }
 
 
@@ -233,7 +233,13 @@ HTTP 202 ACCEPTED
 HTTP HEADER   
 'AUTH_TOKEN: {token}'
 
-GET  /agencies/:id/shops 
+POST  /agencies/:id/shops
+
+{
+    "start_time":          //  查询起始时间 "YYYY-MM-DD"
+    "end_time":            //  查询结束时间 "YYYY-MM-DD"
+}
+
 
 回执：
 
@@ -267,7 +273,13 @@ HTTP 202 ACCEPTED
 HTTP HEADER中包含   
 'AUTH_TOKEN: {token}'
 
-GET  /agencies/:id/orders 
+POST  /agencies/:id/orders 
+
+{
+    "start_time":          //  查询起始时间 "YYYY-MM-DD"
+    "end_time":            //  查询结束时间 "YYYY-MM-DD"
+}
+
 
 回执:
 
