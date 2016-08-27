@@ -100,7 +100,6 @@ Content-Type: application/json
 
 {
    "user_id":           // 会员号 
-   "location":          // 退出时的经纬度
    "token":             // 临时授权码
 }
 
