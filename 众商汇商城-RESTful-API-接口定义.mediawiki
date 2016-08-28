@@ -60,7 +60,7 @@ HTTP_202_ACCEPTED
                "basic": {     // 基本信息
                            "legal_name":       // 真实姓名
                            "national_id":      // 身份证号
-                           "user_rank":        // 会员类型
+                           "member_type":        // 会员类型
                            "pay_points":       // 积分
                            "user_money":       // 余额
                            "sum_money":       // 积分点
