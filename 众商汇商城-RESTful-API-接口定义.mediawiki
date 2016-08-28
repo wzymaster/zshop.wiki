@@ -168,7 +168,7 @@ HTTP_202_ACCEPTED
                        // "提交成功！" 或者 其他信息
     },
     "data": {
-             "merchant_id":      // 商户号
+             "shop_id":      // 商户号
              "orders_count":     // 订单数
              "orders_sum":       // 订单总额
              "orders": [
