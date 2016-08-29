@@ -287,7 +287,8 @@ HTTP 200 OK
                     "region_name":     // 地区名字
                     "region_type":     // 是否非国家地区类型
                                        // false if region_id = 1
-                                       // true if others 
+                                       // true if others
+                    "agency_id":       
                 }
                 ...
              ]
