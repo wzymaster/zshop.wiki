@@ -230,7 +230,37 @@ HTTP 202 ACCEPTED
     "data": {}
 } 
 
-==6. 代理商-商户列表查询==
+==6. 商家类型查询==
+请求：
+
+HTTP HEADER中包含   
+
+'AUTH-TOKEN: {token}'
+
+GET  /shops/categories 
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+            "categories":  [
+                {
+                    "id":         // 商家种类号
+                    "name":       // 商家种类名称 
+                }
+                ...
+             ]
+     }  
+}
+
+==7. 代理商-商户列表查询==
 请求：
 
 HTTP HEADER   
@@ -247,7 +277,7 @@ POST  /agencies/:id/shops
 
 回执：
 
-HTTP 202 ACCEPTED  
+HTTP 200 OK  
 
 { 
    "status":  {
@@ -272,7 +302,7 @@ HTTP 202 ACCEPTED
 }
 
 
-==7. 代理商-业绩订单查询==
+==8. 代理商-业绩订单查询==
 请求：
 
 HTTP HEADER中包含   
