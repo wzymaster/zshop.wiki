@@ -237,7 +237,7 @@ HTTP HEADER中包含
 
 'AUTH-TOKEN: {token}'
 
-GET  /shops/categories 
+GET  /metadata/categories
 
 回执：
 
@@ -260,7 +260,41 @@ HTTP 200 OK
      }  
 }
 
-==7. 代理商-商户列表查询==
+==7. 地域查询==
+请求：
+
+HTTP HEADER中包含   
+
+'AUTH-TOKEN: {token}'
+
+GET  /metadata/regions
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+            "regions":  [
+                {
+                    "region_id":       // 地区号
+                    "parent_id":       // 从属地区号
+                    "region_name":     // 地区名字
+                    "region_type":     // 是否非国家地区类型
+                                       // false if region_id = 1
+                                       // true if others 
+                }
+                ...
+             ]
+     }  
+}
+
+==8. 代理商-商户列表查询==
 请求：
 
 HTTP HEADER   
@@ -302,7 +336,7 @@ HTTP 200 OK
 }
 
 
-==8. 代理商-业绩订单查询==
+==9. 代理商-业绩订单查询==
 请求：
 
 HTTP HEADER中包含   
