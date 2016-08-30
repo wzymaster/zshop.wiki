@@ -379,3 +379,77 @@ HTTP 202 ACCEPTED
     }
 }  
 
+==10. 代理商-大订单查询==
+请求：
+
+HTTP HEADER中包含   
+
+'AUTH-TOKEN: {token}'
+
+POST  /agencies/:id/large_orders 
+
+{
+    "start_time":          //  查询起始时间 "YYYY-MM-DD"
+    "end_time":            //  查询结束时间 "YYYY-MM-DD"
+}
+
+
+回执:
+
+HTTP 200 ACCEPTED  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": {
+        "agency_id":        // 代理商号
+        "large_orders_count":     // 大订单总数
+        "large_orders_sum":       // 大订单总额
+        "large_orders":  [
+            {
+                "series_no":          // 订单号
+                "add_time":           // 订单时间
+                "sum":                // 订单金额
+                "shop_name":          // 店铺名称
+                "state":              // 订单状态
+            }
+            ...
+         ]
+    }
+}
+
+==10. 代理商-大订单审核==
+请求：
+
+HTTP HEADER中包含   
+
+'AUTH-TOKEN: {token}'
+
+POST  /agencies/:id/large_orders/audit 
+
+{
+    "large_orders":  [
+            {
+                "series_no":          // 订单号
+                "state":              // 订单状态
+            }
+            ...
+     ]
+}
+
+
+回执:
+
+HTTP 200 ACCEPTED  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {}
+}  
