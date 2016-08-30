@@ -428,7 +428,7 @@ HTTP HEADER中包含
 
 'AUTH-TOKEN: {token}'
 
-PUT  /agencies/:id/large_orders/audit 
+POST  /agencies/:id/large_orders/audit 
 
 {
     "large_orders":  [
