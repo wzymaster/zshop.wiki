@@ -428,16 +428,13 @@ HTTP HEADER中包含
 
 'AUTH-TOKEN: {token}'
 
-POST  /agencies/:id/large_orders/audit 
+POST  /agencies/:id/large_order/audit 
 
 {
-    "orders":  [
-            {
+    "order": {
                 "series_no":          // 订单号
                 "state":              // 订单状态
-            }
-            ...
-     ]
+    }
 }
 
 
