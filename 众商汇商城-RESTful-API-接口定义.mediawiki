@@ -5,6 +5,33 @@
 
 此文档是众商汇商城应用服务器API接口说明文档，目前仅支持商户和代理商应用的手机APP服务。将来将会有更多模块加入. 所有API都是基于 https://api.zjzshsc.com
 
+==手机验证码API==
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST
+Content-Type: application/json
+
+{
+   "user_name":          // 会员名
+}
+
+HTTP_200_ACCEPTED  
+
+{  
+   "status":  {
+      "code":       // 如果成功，返回 0，-1
+      "message":    // 
+    }
+    "data": {
+         "user_id": 
+         "code":
+         "send_time":
+      }
+}
 
 ==HTTP 状态回执码==
 
@@ -44,7 +71,7 @@ Content-Type: application/json
 
 回执：
 
-HTTP_202_ACCEPTED  
+HTTP_200_ACCEPTED  
 
 {  
   
