@@ -8,13 +8,16 @@
 ==H5登录接口==
 请求：
 
-POST  <url>
+POST  <url> 
+
 
 Content-Type: application/json 
  
 {
    "user_name":          // 会员名 
+
    "enc_password":       // 加密的密码 
+
 }
 
 
