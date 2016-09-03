@@ -5,6 +5,19 @@
 
 此文档是众商汇商城应用服务器API接口说明文档，目前仅支持商户和代理商应用的手机APP服务。将来将会有更多模块加入. 所有API都是基于 https://api.zjzshsc.com
 
+==H5登录接口==
+请求：
+
+POST  <url>
+
+Content-Type: application/json
+
+{
+   "user_name":          // 会员名
+   "enc_password":       // 加密的密码
+}
+
+
 ==手机验证码API==
 请求：
 
