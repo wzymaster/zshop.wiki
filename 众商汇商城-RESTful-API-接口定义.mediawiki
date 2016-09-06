@@ -11,12 +11,10 @@
 POST  
 
 Content-Type: application/json 
- 
 {  
    "user_name":          // 会员名   
    "enc_password":       // 加密的密码  
 }  
-
 
 ==手机验证码API==
 请求：
@@ -26,9 +24,8 @@ HTTP HEADER
 'AUTH-TOKEN: {token}'  
 
 POST   
+Content-Type: application/json 
 
-Content-Type: application/json
- 
 {  
    "user_name":          // 会员名   
 }  
