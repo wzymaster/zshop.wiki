@@ -24,15 +24,14 @@ Content-Type: application/json
 ==手机验证码API==
 请求：
 
-HTTP HEADER   
+HTTP HEADER 
 
 'AUTH-TOKEN: {token}'  
-
 
 POST   
 
 Content-Type: application/json
-  
+ 
 {  
 
    "user_name":          // 会员名   
@@ -47,12 +46,13 @@ HTTP_200_ACCEPTED
       "code":       // 如果成功，返回 0，-1
       "message":    // 
     }
-    "data": {
-         "user_id": 
-         "code":
+    "data": { 
+         "user_id":  
+         "code": 
          "send_time":
-      }
-}
+      }  
+}  
+
 
 ==HTTP 状态回执码==
 
