@@ -13,12 +13,12 @@ POST  <url>
 
 Content-Type: application/json 
  
-{ 
-   "user_name":          // 会员名 
+{  
+   "user_name":          // 会员名   
 
-   "enc_password":       // 加密的密码 
-
-}
+   "enc_password":       // 加密的密码  
+  
+}  
 
 
 ==手机验证码API==
@@ -26,15 +26,19 @@ Content-Type: application/json
 
 HTTP HEADER   
 
-'AUTH-TOKEN: {token}'
+'AUTH-TOKEN: {token}'  
 
-POST 
+
+POST   
 
 Content-Type: application/json
+  
+{  
 
-{
-   "user_name":          // 会员名
-}
+   "user_name":          // 会员名   
+
+}  
+
 
 HTTP_200_ACCEPTED  
 
