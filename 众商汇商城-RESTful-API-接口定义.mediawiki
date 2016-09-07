@@ -471,6 +471,7 @@ HTTP HEADER中包含
 POST  /agencies/:id/large_order/audit 
 
 {
+    "installation_id":          // APP安装唯一标识           
     "order": {
                 "series_no":          // 订单号
                 "state":              // 订单状态
