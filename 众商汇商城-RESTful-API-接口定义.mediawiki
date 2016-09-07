@@ -475,6 +475,8 @@ POST  /agencies/:id/large_order/audit
     "order": {
                 "series_no":          // 订单号
                 "state":              // 订单状态
+                                      // 0 - 交易取消， 1 - 交易成功
+                                      // 2 - 区域代理审核， 3 - 系统审核， 4 - 区域审核驳回， 5 - 系统审核驳回
     }
 }
 
