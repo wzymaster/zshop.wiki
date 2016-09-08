@@ -240,7 +240,7 @@ Content-Type: application/json
 {  
     "user_id":       // 会员号
     "shop_id":       // 商户号
-    "products": [    // 商品详细清单
+    "orders": [    // 商品详细清单
            {
               "name":      // 商品名称
               "price":     // 商品单价
@@ -249,12 +249,8 @@ Content-Type: application/json
            }
            ...
      ]
-     "validation_code":    // 手机验证码
-     "pay_method":         // 支付方式
-                           // "cash" - 现金
-                           // "points" - 积分
-                           // "balance" - 余额
-     "pay_amount":         // 支付额      
+     "pay_points":         // 积分支付
+     "user_money":         // 余额支付      
 }  
 
 回执：  
