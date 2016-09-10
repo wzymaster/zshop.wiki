@@ -251,7 +251,7 @@ Content-Type: application/json
      ]
      "pay_points":         // 积分支付
      "user_money":         // 余额支付 
-     "order_charge":       // 商户支付   
+     "order_sum":          // 交易总额  
 }  
 
 回执：  
