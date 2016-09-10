@@ -233,7 +233,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /shops/:id/order
+POST  /shops/:id/order/new
 
 Content-Type: application/json  
 
