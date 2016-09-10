@@ -239,7 +239,7 @@ Content-Type: application/json
 
 {  
     "installation_id":  //APP安装标识
-    "user_id":       // 会员号
+    "user_name":       // 会员名
     "shop_id":       // 商户号
     "products": [    // 商品详细清单
            {
