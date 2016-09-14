@@ -96,7 +96,8 @@ HTTP_200_ACCEPTED
     "data": {
            "token":           // 临时授权码
            "profile": {
-               "user_id":     // 会员号
+               "user_id":     // 会员ID
+               "user_name":   // 会员号
                "basic": {     // 基本信息
                            "legal_name":       // 真实姓名
                            "national_id":      // 身份证号
