@@ -246,8 +246,8 @@ Content-Type: application/json
            {
               "name":      // 商品名称
               "price":     // 商品单价
-              "quantity":  // 商品数量
-              "memo":      // 商品备注
+              "unit":      // 商品数量
+              "note":      // 商品备注
            }
            ...
      ]
