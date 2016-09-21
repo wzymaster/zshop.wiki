@@ -255,6 +255,9 @@ Content-Type: application/json
      "user_money":         // 余额支付 
      "order_sum":          // 交易总额 
      "pay_type":           // 营销模式
+                           // 1 - 10%, 2 - 20%, 3- 30%
+     "is_money":           // 现金交易
+                           // 1 - 选中， 0 - 未选
 }  
 
 回执：  
