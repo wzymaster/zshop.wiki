@@ -28,7 +28,7 @@ POST
 Content-Type: application/json 
 
 {  
-   "user_name":          // 会员名   
+   "username":          // 会员名   
 }  
 
 
