@@ -6,6 +6,7 @@
 此文档是众商汇商城应用服务器API接口说明文档，目前仅支持商户和代理商应用的手机APP服务。将来将会有更多模块加入. 
 
 ==H5登录接口==
+测试链接： http://bak.zjzshsc.com/mobile/app/app_login.php?user_name=xxxxx&password=yyyyy
 请求：
 
 POST  
