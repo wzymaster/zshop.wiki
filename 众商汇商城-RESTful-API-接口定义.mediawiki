@@ -18,6 +18,8 @@ Content-Type: application/json
 }  
 
 ==手机验证码API==
+测试链接：http://bak.zjzshsc.com/mobile/app/app_order.php
+
 请求：
 
 HTTP HEADER 
@@ -64,6 +66,8 @@ HTTP_404_NOT_FOUND
 
 HTTP_500_INTERNAL_SERVER_ERROR  
 
+
+=以下接口测试链接：http://139.196.155.84:9292=
 ==1. 用户登录==
 请求：
 
