@@ -85,9 +85,11 @@ HTTP 200 OK
 
 HTTP HEADER中包含   
 
-GET  /category/:id/products??limit=xxx&offset=yyy
+GET  /goods/category/:id/products??limit=xxx&offset=yyy
 
-limit 代表本次返回的产品数量，offset 代表起始产品偏移
+** ```:id``` 代表商品种类id
+** ```limit``` 代表本次返回的产品数量
+** ```offset``` 代表起始产品偏移
 
 回执：
 
