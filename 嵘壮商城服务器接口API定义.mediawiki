@@ -44,25 +44,20 @@ HTTP 200 OK
      }  
 }
 
+==2. 生活服务类型查询==
+查询目前所有1个商品分类，
 
-==10. 代理商-大订单查询==
 请求：
 
 HTTP HEADER中包含   
 
 'AUTH-TOKEN: {token}'
 
-POST  /agencies/:id/large_orders 
+GET  /metadata/services/categories
 
-{
-    "start_time":          //  查询起始时间 "YYYY-MM-DD"
-    "end_time":            //  查询结束时间 "YYYY-MM-DD"
-}
+回执：
 
-
-回执:
-
-HTTP 200 ACCEPTED  
+HTTP 200 OK  
 
 { 
    "status":  {
@@ -70,21 +65,21 @@ HTTP 200 ACCEPTED
        "message":     // "查询失败，请稍后重试！" 或者
                       // "查询成功！"
     },
-    "data": {
-        "agency_id":        // 代理商号
-        "orders_count":     // 大订单总数
-        "orders_sum":       // 大订单总额
-        "orders":  [
-            {
-                "series_no":          // 订单号
-                "add_time":           // 订单时间
-                "sum":                // 订单金额
-                "shop_name":          // 店铺名称
-                "state":              // 订单状态
-            }
-            ...
-         ]
-    }
+    "data": { 
+            "services_categories":  [
+                {
+                    "id":           // 服务种类号
+                    "name":         // 服务种类名称
+                    "parent_id":    // 服务父类号
+                                    // 如果为‘0’， 则为基础的根类产品，目前包括：
+                                    // "话费充值"
+                    "img_url":      // 服务种类的图标，
+                                    // 基础的根类产品为"矢量镂空图标"
+                                    // 其它商品种类均为"正常JPG图片"
+                }
+                ...
+             ]
+     }  
 }
 
 
