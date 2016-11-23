@@ -137,19 +137,12 @@ HTTP 200 OK
     "data": { 
             "goods":  [
                 {
-                    "id":              // 产品类号
-                    "sn":              // 产品序列号
+                    "id":              // 产品号
                     "name":            // 产品名称
-                    "numbers":         // 产品库存
                     "market_price ":   // 市场售价
                     "price":           // 售价
-                    "brand_name":      // 商品品牌名称
-                    "thumb": [
-                      { img_url:        // 缩略图1 }，
-                      { img_url:        // 缩略图2 }，
-                      ...
-                    ]
-                }
+                    "thumb_url":       // 缩略图
+                },
                 ...
              ]
      }  
@@ -180,19 +173,12 @@ HTTP 200 OK
     "data": { 
             "goods":  [
                 {
-                    "id":              // 产品类号
-                    "sn":              // 产品序列号
+                    "id":              // 产品号
                     "name":            // 产品名称
-                    "numbers":         // 产品库存
                     "market_price ":   // 市场售价
                     "price":           // 售价
-                    "brand_name":      // 商品品牌名称
-                    "thumb": [
-                      { img_url:        // 缩略图1 }，
-                      { img_url:        // 缩略图2 }，
-                      ...
-                    ]
-                }
+                    "thumb_url":       // 缩略图
+                },
                 ...
              ]
      }  
@@ -222,19 +208,12 @@ HTTP 200 OK
     "data": { 
             "goods":  [
                 {
-                    "id":              // 产品类号
-                    "sn":              // 产品序列号
+                    "id":              // 产品号
                     "name":            // 产品名称
-                    "numbers":         // 产品库存
                     "market_price ":   // 市场售价
                     "price":           // 售价
-                    "brand_name":      // 商品品牌名称
-                    "thumb": [
-                      { img_url:        // 缩略图1 }，
-                      { img_url:        // 缩略图2 }，
-                      ...
-                    ]
-                }
+                    "thumb_url":       // 缩略图
+                },
                 ...
              ]
      }  
@@ -260,6 +239,17 @@ HTTP 200 OK
                       // "查询成功！"
     },
     "data": { 
+             "sn":              // 产品序列号
+             "name":            // 产品名称
+             "numbers":         // 产品库存
+             "market_price ":   // 市场售价
+             "price":           // 售价
+             "brand_name":      // 商品品牌名称
+             "thumb": [
+             { img_url:        // 缩略图1 }，
+             { img_url:        // 缩略图2 }，
+             ...
+             ],
             "attrs": [         // ???以下内容待定
                       {
                          "id":         // 产品属性编号
@@ -271,7 +261,7 @@ HTTP 200 OK
                            ...
                          ]
                       }     
-                    ] 
+            ],
             "desc":            // 产品详情
                                // H5展示的源代码
                               // 需要装载到移动端webview的 <html> <body> ... </body></html>中
