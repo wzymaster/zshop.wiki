@@ -13,7 +13,7 @@
 
 HTTP HEADER中包含   
 
-GET  /metadata/goods/categories
+GET  /goods/categories
 
 回执：
 
@@ -28,7 +28,7 @@ HTTP 200 OK
     "data": { 
             "goods_categories":  [
                 {
-                    "id":           // 商品种类号
+                    "cat_id":       // 商品种类号
                     "name":         // 商品种类名称
                     "parent_id":    // 商品父类号
                                     // 如果为‘0’， 则为基础的根类产品，目前包括：
@@ -50,7 +50,7 @@ HTTP 200 OK
 
 HTTP HEADER中包含  
 
-GET  /metadata/services/categories
+GET  /services/categories
 
 回执：
 
@@ -65,7 +65,7 @@ HTTP 200 OK
     "data": { 
             "services_categories":  [
                 {
-                    "id":           // 服务种类号
+                    "cat_id":       // 服务种类号
                     "name":         // 服务种类名称
                     "parent_id":    // 服务父类号
                                     // 如果为‘0’， 则为基础的根类产品，目前包括：
@@ -79,15 +79,15 @@ HTTP 200 OK
      }  
 }
 
-==3. 商品子类中的产品查询==
+==3. 商品子类所属产品查询==
 
 请求：
 
 HTTP HEADER中包含   
 
-GET  /goods/category/:id/products?limit=xxx&offset=yyy
+GET  /goods/category/:id/goods?limit=xxx&offset=yyy
 
-** :id 代表商品种类id
+** :id 代表商品种类cat_id
 ** limit 代表本次返回的产品数量
 ** offset 代表起始产品偏移
 
@@ -102,17 +102,21 @@ HTTP 200 OK
                       // "查询成功！"
     },
     "data": { 
-            "products":  [
+            "goods":  [
                 {
-                    "id":           // 商品种类号
-                    "name":         // 商品种类名称
-                    "parent_id":    // 商品父类号
-                                    // 如果为‘0’， 则为基础的根类产品，目前包括：
-                                    // "手机数码", "家用电器",“服装鞋帽”， “箱包服饰”，
-                                    // “家居生活”，“母婴亲子”，“食品保健”，“运动健康” 
-                    "img_url":      // 商品种类的图标，
-                                    // 基础的根类产品为"矢量镂空图标"
-                                    // 其它商品种类均为"正常JPG图片"
+                    "id":              // 产品类号
+                    "sn":              // 产品序列号
+                    "name":            // 产品名称
+                    "numbers":         // 产品库存
+                    "market_price ":   // 市场售价
+                    "price":           // 售价
+                    "thumb": [
+                      { img_url:        // 缩略图1 }，
+                      { img_url:        // 缩略图2 }，
+                      ...
+                    ]                  
+                    "desc":            // 产品详情
+                                       // H5展示的源代码，需要装载到移动端webview的 <html> <body> ... </body></html>中
                 }
                 ...
              ]
