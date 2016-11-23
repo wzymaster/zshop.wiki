@@ -88,8 +88,8 @@ HTTP HEADER中包含
 GET  /goods/category/:id/goods?limit=xxx&offset=yyy
 
 ** :id 代表商品种类cat_id
-** limit 代表本次返回的产品数量
-** offset 代表起始产品偏移
+** limit 代表本次返回的产品数量,缺省值为100
+** offset 代表起始产品偏移，缺省值为0
 
 回执：
 
