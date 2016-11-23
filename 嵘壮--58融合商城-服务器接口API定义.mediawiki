@@ -149,10 +149,7 @@ HTTP 200 OK
                       { img_url:        // 缩略图2 }，
                       ...
                     ]，                
-                    "desc":            // 产品详情
-                                       // H5展示的源代码
-                                       // 需要装载到移动端webview的 <html> <body> ... </body></html>中
-                    "attrs": [         // ???以下内容待定
+                     "attrs": [         // ???以下内容待定
                       {
                          "id":         // 产品属性编号
                          "name":       // 产品属性名称
@@ -207,9 +204,6 @@ HTTP 200 OK
                       { img_url:        // 缩略图2 }，
                       ...
                     ]，                
-                    "desc":            // 产品详情
-                                       // H5展示的源代码
-                                       // 需要装载到移动端webview的 <html> <body> ... </body></html>中
                     "attrs": [         // ???以下内容待定
                       {
                          "id":         // 产品属性编号
@@ -264,9 +258,6 @@ HTTP 200 OK
                       { img_url:        // 缩略图2 }，
                       ...
                     ]，                
-                    "desc":            // 产品详情
-                                       // H5展示的源代码
-                                       // 需要装载到移动端webview的 <html> <body> ... </body></html>中
                     "attrs": [         // ???以下内容待定
                       {
                          "id":         // 产品属性编号
@@ -283,4 +274,30 @@ HTTP 200 OK
                 ...
              ]
      }  
+}
+
+
+==6.产品详情==
+
+请求：
+
+HTTP HEADER中包含   
+
+GET  /goods/:id/details
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+            "desc":            // 产品详情
+                               // H5展示的源代码
+                              // 需要装载到移动端webview的 <html> <body> ... </body></html>中
+    }
 }
