@@ -138,8 +138,9 @@ HTTP 200 OK
     "data": { 
             "goods":  [
                 {
-                    "id":              // 产品号
-                    "name":            // 产品名称
+                    "goods_id":              // 产品号
+                    "goods_name":            // 产品名称
+                    "goods_numbers":         // 产品库存
                     "market_price ":   // 市场售价
                     "price":           // 售价
                     "thumb_url":       // 缩略图
@@ -174,11 +175,12 @@ HTTP 200 OK
     "data": { 
             "goods":  [
                 {
-                    "id":              // 产品号
-                    "name":            // 产品名称
+                    "goods_id":              // 产品号
+                    "goods_name":            // 产品名称
+                    "goods_numbers":         // 产品库存
                     "market_price ":   // 市场售价
                     "price":           // 售价
-                    "thumb_url":       // 缩略图
+                    "goods_img":       // 缩略图
                 },
                 ...
              ]
@@ -198,7 +200,7 @@ GET  /goods/query?name=zzzz&from_price=xxx&to_price=xxx&limit=xxx&offset=yyy
 ** name 代表产品名称
 ** from_price 代表查询最低价格
 ** to_price 代表查询最高价格
-** limit 代表本次返回的产品数量,缺省值为50
+** limit 代表本次返回的产品数量,缺省值为50，最大100
 ** offset 代表起始产品偏移，缺省值为0
 
 回执：
@@ -214,11 +216,12 @@ HTTP 200 OK
     "data": { 
             "goods":  [
                 {
-                    "id":              // 产品号
-                    "name":            // 产品名称
+                    "goods_id":              // 产品号
+                    "goods_name":            // 产品名称
+                    "goods_numbers":         // 产品库存
                     "market_price ":   // 市场售价
                     "price":           // 售价
-                    "thumb_url":       // 缩略图
+                    "goods_img":       // 缩略图
                 },
                 ...
              ]
@@ -234,7 +237,7 @@ HTTP HEADER中包含
 
 GET  /goods/hot_sales?limit=xxx&offset=yyy
 
-** limit 代表本次返回的产品数量,缺省值为50
+** limit 代表本次返回的产品数量,缺省值为50,最大100
 ** offset 代表起始产品偏移，缺省值为0
 
 回执：
@@ -250,8 +253,8 @@ HTTP 200 OK
     "data": { 
             "goods":  [
                 {
-                    "id":              // 产品号
-                    "name":            // 产品名称
+                    "goods_id":              // 产品号
+                    "goods_name":            // 产品名称
                     "market_price ":   // 市场售价
                     "price":           // 售价
                     "thumb_url":       // 缩略图
@@ -283,9 +286,9 @@ HTTP 200 OK
                       // "查询成功！"
     },
     "data": { 
-             "sn":              // 产品序列号
-             "name":            // 产品名称
-             "numbers":         // 产品库存
+             "goods_sn":              // 产品序列号
+             "goods_name":            // 产品名称
+             "goods_numbers":         // 产品库存
              "market_price ":   // 市场售价
              "price":           // 售价
              "brand_name":      // 商品品牌名称
