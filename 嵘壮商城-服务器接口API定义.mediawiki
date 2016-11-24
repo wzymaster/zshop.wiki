@@ -156,7 +156,7 @@ HTTP 200 OK
 
 HTTP HEADER中包含   
 
-GET  /goods/timelimit_sales/goods?limit=xxx&offset=yyy
+GET  /goods/timelimit_sales?limit=xxx&offset=yyy
 
 ** limit 代表本次返回的产品数量,缺省值为50
 ** offset 代表起始产品偏移，缺省值为0
@@ -232,7 +232,7 @@ HTTP 200 OK
 
 HTTP HEADER中包含   
 
-GET  /goods/hot_sales/goods?limit=xxx&offset=yyy
+GET  /goods/hot_sales?limit=xxx&offset=yyy
 
 ** limit 代表本次返回的产品数量,缺省值为50
 ** offset 代表起始产品偏移，缺省值为0
@@ -269,6 +269,8 @@ HTTP 200 OK
 HTTP HEADER中包含   
 
 GET  /goods/:id/details
+
+** id 代表产品ID
 
 回执：
 
