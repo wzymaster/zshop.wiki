@@ -143,8 +143,7 @@ HTTP 200 OK
                     "goods_numbers":         // 产品库存
                     "market_price ":   // 市场售价
                     "price":           // 售价
-                    "brand_name":      // 商品品牌
-                    "thumb_url":       // 缩略图
+                    "img_url":       // 缩略图
                 },
                 ...
              ]
@@ -181,8 +180,7 @@ HTTP 200 OK
                     "goods_numbers":         // 产品库存
                     "market_price ":   // 市场售价
                     "price":           // 售价
-                    "brand_name":      // 商品品牌
-                    "goods_img":       // 缩略图
+                    "img_url":       // 缩略图
                 },
                 ...
              ]
@@ -219,8 +217,7 @@ HTTP 200 OK
                     "goods_name":            // 产品名称
                     "market_price ":   // 市场售价
                     "price":           // 售价
-                    "brand_name":      // 商品品牌
-                    "thumb_url":       // 缩略图
+                    "img_url":       // 缩略图
                 },
                 ...
              ]
@@ -261,8 +258,7 @@ HTTP 200 OK
                     "goods_numbers":         // 产品库存
                     "market_price ":   // 市场售价
                     "price":           // 售价
-                    "brand_name":      // 商品品牌
-                    "goods_img":       // 缩略图
+                    "img_url":       // 缩略图
                 },
                 ...
              ]
