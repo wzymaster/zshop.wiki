@@ -226,17 +226,15 @@ HTTP 200 OK
 
 
 ==6.产品模糊查询==
-注意：目前只支持简化的根据名字或价格区间进行查询。
-可以只提供名字，或只提供价格区间，如果同时一共，将会是“and”的关系
+注意：目前仅支持产名名字的模糊查询
+
 请求：
 
 HTTP HEADER中包含   
 
-GET  /goods/query?name=zzzz&from_price=xxx&to_price=xxx&limit=xxx&offset=yyy
+GET  /goods/query?name=zzzz&limit=xxx&offset=yyy
 
-** name 代表产品名称
-** from_price 代表查询最低价格
-** to_price 代表查询最高价格
+** name 代表搜索产品名字的关键字
 ** limit 代表本次返回的产品数量,缺省值为50，最大100
 ** offset 代表起始产品偏移，缺省值为0
 
