@@ -336,7 +336,7 @@ HTTP 200 OK
              "market_price ":   // 市场售价
              "price":           // 售价
              "brand_name":      // 商品品牌名称
-             "thumb": [
+             "thumbs": [
              { img_url:        // 缩略图1 }，
              { img_url:        // 缩略图2 }，
              ...
