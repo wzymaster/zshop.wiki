@@ -530,6 +530,8 @@ HTTP 200 OK
                 "province_id":     // 所属省份号
                 "city_id":         // 所属城市号
                 "county_id":       // 所属地区号
+                "address":         // 具体地址
+                "consignee":       // 收货人姓名
                 "tel":             // 联系电话
                 "mobile":          // 手机
                 "post_code":       // 邮政编码
@@ -542,3 +544,34 @@ HTTP 200 OK
          ]
     }
 }
+
+
+==14.会员收货地址添加==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/address
+
+** id 代表用户的会员ID(user_id)
+
+{ 
+                "province_id":     // 所属省份号（必填）
+                "city_id":         // 所属城市号（必填）
+                "county_id":       // 所属地区号（必填）
+                "address":         // 具体地址（必填）
+                "consignee":       // 收货人姓名（必填）
+                "tel":             // 联系电话 （必填）
+                "mobile":          // 手机 
+                "post_code":       // 邮政编码
+                "email":           // 电子邮箱
+                "sign_building":   // 标志建筑
+                "best_time":       // 最佳送货时间
+}
+
+回执：
+
+HTTP 201 OK  
