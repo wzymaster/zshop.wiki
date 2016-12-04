@@ -358,3 +358,47 @@ HTTP 200 OK
                               // 需要装载到移动端webview的 <html> <body> ... </body></html>中
     }
 }
+
+
+
+==9.最新商家查询==
+
+请求：
+
+HTTP HEADER中包含   
+
+GET  /shops/new_arrival?limit=xxx&offset=yyy
+
+** limit 代表本次返回的产品数量,缺省值为50,最大100
+** offset 代表起始产品偏移，缺省值为0
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+            "shops":  [
+                {
+                    "user_id":         // 商户会员号
+                    "shop_name":       // 商户名称
+                    "shop_admin":      // 商户联系人(只显示姓，如 郑**(先生/女士))
+                    "province":        // 所属省份号
+                    "city":            // 所属城市号
+                    "county":          // 所属地区号 
+                                       （客户端需转换成“浙江省--杭州市--富阳市"显示)
+                    "address":         // 商户地址
+                    "tel":             // 联系电话
+                    "category":        // 业务类型
+                },
+                ...
+             ]
+     }  
+}
+
+
