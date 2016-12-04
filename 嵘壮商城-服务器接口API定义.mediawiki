@@ -554,7 +554,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/address
+POST  /users/:id/addresses/new
 
 ** id 代表用户的会员ID(user_id)
 
@@ -585,10 +585,9 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-PATCH  /users/:id/addresses/:id
+PATCH  /users/addresses?id=xxx
 
-** 第一个id 代表用户的会员ID(user_id)
-** 第二个id 代表收货地址ID
+** id 代表收货地址ID
 
 { 
                 "province_id":     // 所属省份号（必填）
@@ -616,10 +615,9 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-DELETE  /users/:id/addresses/:id
+DELETE  /users/addresses?id=xxx
 
-** 第一个id 代表用户的会员ID(user_id)
-** 第二个id 代表收货地址ID
+** id 代表收货地址ID
 
 
 回执：
