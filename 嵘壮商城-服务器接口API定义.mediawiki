@@ -499,7 +499,8 @@ HTTP 200 OK
                                        （客户端需转换成“浙江省--杭州市--富阳市"显示)
                     "address":         // 商户地址
                     "tel":             // 联系电话
-                    "category_id":     // 业务类型
+                    "category_id":     // 所务商业类型ID
+                    "shop_scope":      // 商业经营范围
                     "images": [
                        { "img_url":    // 商家照片1 },
                        { "img_url":    // 商家照片2 },
