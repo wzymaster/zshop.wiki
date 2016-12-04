@@ -111,6 +111,8 @@ HTTP_200_ACCEPTED
                            "pay_points":       // 积分
                            "user_money":       // 余额
                            "sum_money":       // 积分点
+                           "share_qr_url":    // 分享二维码
+                           "pay_qr_url":      // 支付二维码
                            "region": {         // 所在区域
                                    "province": // 省份
                                    "city":     // 城市
