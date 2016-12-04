@@ -347,6 +347,11 @@ HTTP 200 OK
 
 请求：
 
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+
 GET  /shops/new_arrival?limit=xxx&offset=yyy
 
 ** limit 代表本次返回的产品数量,缺省值为50,最大100
@@ -381,6 +386,10 @@ HTTP 200 OK
 
 请求：
 
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
 GET  /shops/popular?limit=xxx&offset=yyy
 
 ** limit 代表本次返回的产品数量,缺省值为50,最大100
@@ -413,6 +422,10 @@ HTTP 200 OK
 ==11.商家查询==
 
 请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
 
 GET  /shops/query?province=xxx&city=xxx&county_id=xxx&category=yyy&name=xxx&limit=xxx&offset=yyy
 
@@ -449,6 +462,10 @@ HTTP 200 OK
 ==12.商家详情查询==
 
 请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
 
 GET  /shops/:id/details
 
