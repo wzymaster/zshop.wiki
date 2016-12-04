@@ -500,3 +500,45 @@ HTTP 200 OK
                     ]
      }  
 }
+
+==13.会员收货地址查询==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+GET  /users/:id/addresses
+
+** id 代表用户的会员ID(user_id)
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+         "addresses":  [
+            {
+                "address_id":      // 地址ID
+                "province_id":     // 所属省份号
+                "city_id":         // 所属城市号
+                "county_id":       // 所属地区号
+                "tel":             // 联系电话
+                "mobile":          // 手机
+                "post_code":       // 邮政编码
+                "email":           // 电子邮箱
+                "sign_building":   // 标志建筑
+                "best_time":       // 最佳送货时间
+            },
+            ...
+
+         ]
+    }
+}
