@@ -493,9 +493,9 @@ HTTP 200 OK
                     "user_id":         // 商户会员号
                     "shop_name":       // 商户名称
                     "shop_admin":      // 商户联系人(只显示姓，如 郑**(先生/女士))
-                    "province":        // 所属省份号
-                    "city":            // 所属城市号
-                    "county":          // 所属地区号 
+                    "province_id":     // 所属省份号
+                    "city_id":         // 所属城市号
+                    "county_id":       // 所属地区号 
                                        （客户端需转换成“浙江省--杭州市--富阳市"显示)
                     "address":         // 商户地址
                     "tel":             // 联系电话
