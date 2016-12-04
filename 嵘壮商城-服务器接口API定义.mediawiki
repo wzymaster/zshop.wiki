@@ -534,7 +534,7 @@ HTTP 200 OK
                 "consignee":       // 收货人姓名
                 "tel":             // 联系电话
                 "mobile":          // 手机
-                "post_code":       // 邮政编码
+                "zipcode":         // 邮政编码
                 "email":           // 电子邮箱
                 "sign_building":   // 标志建筑
                 "best_time":       // 最佳送货时间
@@ -566,7 +566,7 @@ POST  /users/:id/addresses/new
                 "consignee":       // 收货人姓名（必填）
                 "tel":             // 联系电话 （必填）
                 "mobile":          // 手机 
-                "post_code":       // 邮政编码
+                "zipcode":         // 邮政编码
                 "email":           // 电子邮箱
                 "sign_building":   // 标志建筑
                 "best_time":       // 最佳送货时间
@@ -597,7 +597,7 @@ PATCH  /users/addresses/:id
                 "consignee":       // 收货人姓名（必填）
                 "tel":             // 联系电话 （必填）
                 "mobile":          // 手机 
-                "post_code":       // 邮政编码
+                "zipcode":         // 邮政编码
                 "email":           // 电子邮箱
                 "sign_building":   // 标志建筑
                 "best_time":       // 最佳送货时间
