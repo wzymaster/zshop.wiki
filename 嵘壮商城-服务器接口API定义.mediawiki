@@ -585,7 +585,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-PATCH  /users/addresses?id=xxx
+PATCH  /users/addresses/:id
 
 ** id 代表收货地址ID
 
@@ -615,7 +615,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-DELETE  /users/addresses?id=xxx
+DELETE  /users/addresses/:id
 
 ** id 代表收货地址ID
 
