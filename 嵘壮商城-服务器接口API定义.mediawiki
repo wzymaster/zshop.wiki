@@ -387,19 +387,9 @@ HTTP 200 OK
                 {
                     "user_id":         // 商户会员号
                     "shop_name":       // 商户名称
-                    "shop_admin":      // 商户联系人(只显示姓，如 郑**(先生/女士))
-                    "province":        // 所属省份号
-                    "city":            // 所属城市号
-                    "county":          // 所属地区号 
-                                       （客户端需转换成“浙江省--杭州市--富阳市"显示)
                     "address":         // 商户地址
-                    "tel":             // 联系电话
                     "category":        // 业务类型
-                    "images": [
-                       { "img_url":    // 商家照片1 },
-                       { "img_url":    // 商家照片2 },
-                       ....
-                    ]
+                    "img_url":         // 商家门头照片
                 },
                 ...
              ]
@@ -433,19 +423,9 @@ HTTP 200 OK
                 {
                     "user_id":         // 商户会员号
                     "shop_name":       // 商户名称
-                    "shop_admin":      // 商户联系人(只显示姓，如 郑**(先生/女士))
-                    "province":        // 所属省份号
-                    "city":            // 所属城市号
-                    "county":          // 所属地区号 
-                                       （客户端需转换成“浙江省--杭州市--富阳市"显示)
                     "address":         // 商户地址
-                    "tel":             // 联系电话
                     "category":        // 业务类型
-                    "images": [
-                       { "img_url":    // 商家照片1 },
-                       { "img_url":    // 商家照片2 },
-                       ....
-                    ]
+                    "img_url":         // 商家门头照片
                 },
                 ...
              ]
@@ -465,6 +445,40 @@ GET  /shops/query?province=xxx&city=xxx&county_id=xxx&category=yyy&limit=xxx&off
 ** category 代表商户业务种类编号，如果和上述地址共同提供，将会是“AND”的查询操作
 ** limit 代表本次返回的产品数量,缺省值为50,最大100
 ** offset 代表起始产品偏移，缺省值为0
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+            "shops":  [
+                {
+                    "user_id":         // 商户会员号
+                    "shop_name":       // 商户名称
+                    "address":         // 商户地址
+                    "category":        // 业务类型
+                    "img_url":         // 商家门头照片
+                },
+                ...
+             ]
+     }  
+}
+
+==12.商家详情查询==
+
+请求：
+
+HTTP HEADER中包含   
+
+GET  /shops/:id/details
+
+** id 代表商家的会员信息(user_id)
+
 回执：
 
 HTTP 200 OK  
