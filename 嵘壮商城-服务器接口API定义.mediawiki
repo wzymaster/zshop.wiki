@@ -438,11 +438,12 @@ HTTP 200 OK
 
 HTTP HEADER中包含   
 
-GET  /shops/query?province=xxx&city=xxx&county_id=xxx&category=yyy&limit=xxx&offset=yyy
+GET  /shops/query?province=xxx&city=xxx&county_id=xxx&category=yyy&name=xxx&limit=xxx&offset=yyy
 
 ** province, city, county 分别代表查询的省份，城市，地区的ID，所以提供：
     省份ID/省份ID+城市ID/省份ID+城市ID+地区ID， 均可进行查询，但是需要保证数据的一致性
-** category 代表商户业务种类ID，如果和上述地址共同提供，将会是“AND”的查询操作
+** name 代表商户名称的，将进行模糊查询
+** category 代表商户业务种类ID，如果和上述地址，名称共同提供，将会是“AND”的查询操作
 ** limit 代表本次返回的产品数量,缺省值为50,最大100
 ** offset 代表起始产品偏移，缺省值为0
 回执：
