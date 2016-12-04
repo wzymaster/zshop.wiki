@@ -388,7 +388,7 @@ HTTP 200 OK
                     "user_id":         // 商户会员号
                     "shop_name":       // 商户名称
                     "address":         // 商户地址
-                    "category":        // 业务类型
+                    "category_id":     // 业务类型ID
                     "img_url":         // 商家门头照片
                 },
                 ...
@@ -424,7 +424,7 @@ HTTP 200 OK
                     "user_id":         // 商户会员号
                     "shop_name":       // 商户名称
                     "address":         // 商户地址
-                    "category":        // 业务类型
+                    "category_id":     // 业务类型ID
                     "img_url":         // 商家门头照片
                 },
                 ...
@@ -461,7 +461,7 @@ HTTP 200 OK
                     "user_id":         // 商户会员号
                     "shop_name":       // 商户名称
                     "address":         // 商户地址
-                    "category":        // 业务类型
+                    "category_id":     // 业务类型ID
                     "img_url":         // 商家门头照片
                 },
                 ...
