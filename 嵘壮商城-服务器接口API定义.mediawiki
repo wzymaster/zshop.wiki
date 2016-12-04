@@ -12,8 +12,6 @@
 
 请求：
 
-HTTP HEADER中包含   
-
 GET  /mainshows
 
 回执：
@@ -55,8 +53,6 @@ HTTP 200 OK
 
 请求：
 
-HTTP HEADER中包含   
-
 GET  /goods/categories
 
 回执：
@@ -92,8 +88,6 @@ HTTP 200 OK
 
 请求：
 
-HTTP HEADER中包含  
-
 GET  /services/categories
 
 回执：
@@ -126,8 +120,6 @@ HTTP 200 OK
 ==3.商品子类所属产品查询==
 
 请求：
-
-HTTP HEADER中包含   
 
 GET  /goods/category?id=zzz&limit=xxx&offset=yyy
 
@@ -165,8 +157,6 @@ HTTP 200 OK
 
 请求：
 
-HTTP HEADER中包含   
-
 GET  /goods/promote_sales?limit=xxx&offset=yyy
 
 ** limit 代表本次返回的产品数量,缺省值为50
@@ -203,8 +193,6 @@ HTTP 200 OK
 
 请求：
 
-HTTP HEADER中包含   
-
 GET  /goods/new_arrival_sales?limit=xxx&offset=yyy
 
 ** limit 代表本次返回的产品数量,缺省值为50,最大100
@@ -238,8 +226,6 @@ HTTP 200 OK
 
 请求：
 
-HTTP HEADER中包含   
-
 GET  /goods/hot_sales?limit=xxx&offset=yyy
 
 ** limit 代表本次返回的产品数量,缺省值为50,最大100
@@ -272,9 +258,7 @@ HTTP 200 OK
 ==7.产品模糊查询==
 注意：目前仅支持产名名字的模糊查询
 
-请求：
-
-HTTP HEADER中包含   
+请求： 
 
 GET  /goods/query?name=zzzz&limit=xxx&offset=yyy
 
@@ -312,8 +296,6 @@ HTTP 200 OK
 ==8.产品详情==
 
 请求：
-
-HTTP HEADER中包含   
 
 GET  /goods/:id/details
 
@@ -365,8 +347,6 @@ HTTP 200 OK
 
 请求：
 
-HTTP HEADER中包含   
-
 GET  /shops/new_arrival?limit=xxx&offset=yyy
 
 ** limit 代表本次返回的产品数量,缺省值为50,最大100
@@ -401,8 +381,6 @@ HTTP 200 OK
 
 请求：
 
-HTTP HEADER中包含   
-
 GET  /shops/popular?limit=xxx&offset=yyy
 
 ** limit 代表本次返回的产品数量,缺省值为50,最大100
@@ -435,8 +413,6 @@ HTTP 200 OK
 ==11.商家查询==
 
 请求：
-
-HTTP HEADER中包含   
 
 GET  /shops/query?province=xxx&city=xxx&county_id=xxx&category=yyy&name=xxx&limit=xxx&offset=yyy
 
@@ -473,8 +449,6 @@ HTTP 200 OK
 ==12.商家详情查询==
 
 请求：
-
-HTTP HEADER中包含   
 
 GET  /shops/:id/details
 
