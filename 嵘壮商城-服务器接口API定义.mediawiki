@@ -623,7 +623,41 @@ DELETE  /users/addresses/:id
 
 HTTP 200 OK 
 
-==17.商品收藏查询==
+
+==17.会员商品收藏查询==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+GET  /users/:id/collect_goods
+
+
+回执：
+
+HTTP 200 OK 
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": {
+       "collect_goods": [
+          {  
+              "goods_id":       // 商品ID  
+              "is_attention":    // 是否关注该收藏商品;1是;0否
+          }
+          ...
+       ]
+    }
+}
+
+
+==18.单个商品收藏查询==
 
 请求：
 
@@ -649,7 +683,7 @@ HTTP 200 OK
     }
 }
 
-==18.商品收藏更新==
+==19.商品收藏更新==
 
 请求：
 
