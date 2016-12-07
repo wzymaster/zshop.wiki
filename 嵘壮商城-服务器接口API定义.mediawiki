@@ -660,7 +660,7 @@ HTTP 200 OK
 }
 
 
-==18.单一商品收藏状态查询==
+==18.单一商品收藏状态查询(选用)==
 
 请求：
 
@@ -668,9 +668,10 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-GET  /users/:id/collect_goods?goods_id=xxx
+GET  /users/:id/collect_goods/:id
 
-
+** 第一个id 代表会员ID,即user_id
+** 第二个id 代表产品ID,即goods_id
 回执：
 
 HTTP 200 OK 
