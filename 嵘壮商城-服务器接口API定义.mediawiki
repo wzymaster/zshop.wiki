@@ -624,7 +624,7 @@ DELETE  /users/addresses/:id
 HTTP 200 OK 
 
 
-==17.商品收藏状态全查询==
+==17.已收藏商品全查询==
 
 请求：
 
@@ -649,7 +649,6 @@ HTTP 200 OK
        "collect_goods": [
           {  
               "goods_id":        // 商品ID
-              "is_attention":    // 是否关注该收藏商品;1是;0否
               "goods_name":      // 产品名称
               "market_price ":   // 市场售价
               "price":           // 售价
