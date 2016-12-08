@@ -719,3 +719,76 @@ HTTP 201 OK
     },
     "data": {}
 }
+
+==20.赠送积分记录查询==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+GET  /users/:id/points_history?limit=xxx&offset=yyy
+
+** limit 代表本次返回的产品数量,缺省值为50,最大100
+** offset 代表起始产品偏移，缺省值为0
+
+回执：
+
+HTTP 201 OK 
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {
+      "points_records": [
+         {
+             "change_time":     // 交易发生的时间 YYYY-MM-DD HH:MM:SSS
+             "pay_points":      // 赠送积分额
+             "change_desc":     // 备注
+         }，
+         ...
+      ]
+    }
+}
+
+==20.交易记录查询==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+GET  /users/:id/transactions_history?limit=xxx&offset=yyy
+
+** limit 代表本次返回的产品数量,缺省值为50,最大100
+** offset 代表起始产品偏移，缺省值为0
+
+
+回执：
+
+HTTP 201 OK 
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {
+      "transaction_records": [
+         {
+             "change_time":     // 交易发生的时间 YYYY-MM-DD HH:MM:SSS
+             "user_money":      // 余额
+             "pay_points":      // 积分
+             "change_type":     // 交易类型
+             "change_desc":     // 备注
+         }，
+         ...
+      ]
+    }
+}
