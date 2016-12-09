@@ -782,6 +782,7 @@ HTTP 201 OK
     "data": {
       "transaction_records": [
          {
+             "order_sn":        // 订单号，可能为空如果非订单
              "change_time":     // 交易发生的时间 YYYY-MM-DD HH:MM:SSS
              "user_money":      // 余额
              "pay_points":      // 积分
