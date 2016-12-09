@@ -763,8 +763,9 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-GET  /users/:id/transactions_history?limit=xxx&offset=yyy
+GET  /users/:id/transactions_history?change_type=xxx&limit=xxx&offset=yyy
 
+** change_type 代表交易类型，如果不设置，就是全部交易
 ** limit 代表本次返回的产品数量,缺省值为50,最大100
 ** offset 代表起始产品偏移，缺省值为0
 
