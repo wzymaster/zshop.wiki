@@ -683,7 +683,7 @@ HTTP 200 OK
                       // "查询成功！"
     },
     "data": { 
-       "is_attention":    // 是否关注该收藏商品;1是;0否
+       "is_attention":    // 是否关注该收藏商品;true是;false否
        "goods_name":      // 产品名称
        "market_price ":   // 市场售价
        "price":           // 售价
@@ -704,7 +704,7 @@ POST  /users/collect_goods
 {
    "user_id":         // 会员ID
    "goods_id":        // 商品ID
-   "is_attention":    // 是否关注该收藏商品;1是;0否
+   "is_attention":    // 是否关注该收藏商品;true是;false否
 }
 
 回执：
