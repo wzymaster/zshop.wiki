@@ -107,26 +107,27 @@ HTTP_200_ACCEPTED
                "basic": {     // 基本信息
                            "legal_name":       // 真实姓名
                            "national_id":      // 身份证号
-                           "member_type":        // 会员类型
-                           "pay_points":       // 积分
-                           "user_money":       // 余额
-                           "sum_money":       // 积分点
-                           "share_qr_url":    // 分享二维码
-                           "pay_qr_url":      // 支付二维码
+                           "member_type":      // 会员类型
+                                               // 1 - 普通会员，101 - 代理商会员， 102 - 商户会员
+                                               // 103 - 代理商+商户会员
+                           "pay_points":       // 积分余额
+                           "user_money":       // 账户余额
+                           "sum_money":       //  积分点
+                           "share_qr_url":    //  分享二维码
                            "region": {         // 所在区域
                                    "province": // 省份
                                    "city":     // 城市
                                    "district": // 地区
                             },
                             "address":         // 详细地址
-                            "mobile_phone":           // 手机号码
-                            "parent_user":        // 分享人
-                            'shop': {
-                                 "admin":   // 联系人
+                            "mobile_phone":    // 手机号码
+                            "parent_user":     // 分享人
+                            'shop': {          // 如果是商户会员，此项不为空
+                                 "admin":          // 联系人
                                  "region_id":      // 地区ID
                                  "phone":          // 商户联系方式
                             },
-                            'agency':  {
+                            'agency':  {       // 如果是代理商会员，此项不为空
                                  "region_id":      // 地区ID
                             }
                  }
