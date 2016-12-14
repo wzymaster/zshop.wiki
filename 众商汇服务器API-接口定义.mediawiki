@@ -112,7 +112,7 @@ Content-Type: application/json
   "enc_password":          // 登录密码MD5加密后的密文 (必填)
   "device": {     
               "app_ver":      // APP版本号 (必填)
-              "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS” (必填)
+              "installation_id": // APP安装标识(必填)规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS” (必填)
               "os_ver":       // iOS 或者 android版本号 (必填)
               "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
             }
