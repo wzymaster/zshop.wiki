@@ -19,7 +19,7 @@ Content-Type: application/json
    "enc_password":       // 用户输入的密码进行MD5加密后的密文  
 }  
 
-==手机验证码API==
+==会员手机验证码API==
 测试链接：http://bak.zjzshsc.com/mobile/app/app_order.php
 
 请求：
@@ -45,6 +45,36 @@ HTTP_200_ACCEPTED
     }
     "data": { 
          "user_id":  
+         "code": 
+         "send_time":
+    }  
+}
+
+==通用手机验证码API==
+测试链接：http://bak.zjzshsc.com/mobile/app/register_cell_order.php
+
+请求：
+
+HTTP HEADER 
+
+'AUTH-TOKEN: {token}'  
+
+POST   
+Content-Type: application/json 
+
+{  
+   "cellphone_no":          // 注册会员号
+}  
+
+
+HTTP_200_ACCEPTED  
+
+{  
+   "status":  {
+      "code":       // 如果成功，返回 0，-1
+      "message":    // 
+    }
+    "data": { 
          "code": 
          "send_time":
     }  
