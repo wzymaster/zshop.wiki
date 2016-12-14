@@ -178,7 +178,7 @@ POST   /admin/register
 Content-Type: application/json
 
 {
-  "cell_phone":               // 手机号 （必填)
+  "mobile_phone":               // 手机号 （必填)
   "enc_password":          // 登录密码MD5加密后的密文 (必填)
   "device": {     
               "app_ver":      // APP版本号
