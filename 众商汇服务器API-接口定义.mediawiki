@@ -63,7 +63,7 @@ POST
 Content-Type: application/json 
 
 {  
-   "cellphone_no":          // 注册会员号
+   "mobile_phone":          // 注册手机号
 }  
 
 
