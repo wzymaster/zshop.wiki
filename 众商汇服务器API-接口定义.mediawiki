@@ -109,7 +109,7 @@ Content-Type: application/json
 
 {
   "username":              // 会员号 (必填)
-  "enc_password":          // 登录密码MD5加密后的密文
+  "enc_password":          // 登录密码MD5加密后的密文 (必填)
   "device": {     
               "app_ver":      // APP版本号 (必填)
               "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS” (必填)
