@@ -51,7 +51,7 @@ HTTP_200_ACCEPTED
 }
 
 ==通用手机验证码API==
-测试链接：http://bak.zjzshsc.com/mobile/app/register_cell_order.php
+测试链接：http://bak.zjzshsc.com/mobile/app/app_smscode.php
 
 请求：
 
