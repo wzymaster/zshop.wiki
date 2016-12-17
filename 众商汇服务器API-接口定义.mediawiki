@@ -339,10 +339,6 @@ HTTP 202 ACCEPTED
 ==6. 商家类型查询==
 请求：
 
-HTTP HEADER中包含   
-
-'AUTH-TOKEN: {token}'
-
 GET  /metadata/categories
 
 回执：
@@ -368,10 +364,6 @@ HTTP 200 OK
 
 ==7. 地域查询==
 请求：
-
-HTTP HEADER中包含   
-
-'AUTH-TOKEN: {token}'
 
 GET  /metadata/regions
 
