@@ -797,3 +797,54 @@ HTTP 201 OK
       ]
     }
 }
+
+==21.会员购物车查询==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+GET  /users/:id/carts
+
+** id 代表用户的会员ID(user_id)
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+         "carts":  [
+            {
+                "session_id":         // 登录后获取的token
+                "goods_id":           // 商品ID
+                "goods_sn":           // 商品货号
+                "goods_name":         // 商品名称
+                "market_price":       // 商品市场价格
+                "goods_price":        // 商品售价
+                "goods_number":       // 商品数量
+                "goods_attrs": [        // 
+                      {
+                         "id":         // 属性编号
+                         "name":       // 属性名称
+                         "values": [
+                           {    "value":  // 候选属性名1 }，
+                           {    "value":  // 候选属性名2 }，
+                           {    "value":  // 候选属性名3 }，
+                           ...
+                         ]
+                      }     
+                 ],
+            
+            ...
+         ]
+    }
+}
+
