@@ -823,7 +823,7 @@ HTTP 200 OK
     "data": { 
          "carts":  [
             {
-                "session_id":         // 登录后获取的token
+                "rec_id":             // 购物车记录ID
                 "goods_id":           // 商品ID
                 "goods_sn":           // 商品货号
                 "goods_name":         // 商品名称
@@ -842,9 +842,51 @@ HTTP 200 OK
                          ]
                       }     
                  ],
-            
-            ...
+               }，
+               ...
          ]
     }
 }
 
+
+==22.会员添加购物车==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/cart
+
+** id 代表用户的会员ID(user_id)
+
+{
+    "session_id":         // 登录后获取的token
+    "goods_id":           // 商品ID
+    "goods_sn":           // 商品货号
+    "goods_name":         // 商品名称
+    "market_price":       // 商品市场价格
+    "goods_price":        // 商品售价
+    "goods_number":       // 商品数量
+    "goods_attrs": [        // 
+         {   "id":         // 属性1编号 }，
+         {   "id":         // 属性2编号 }，
+         ...
+     ]
+}
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": { 
+        "rec_id":   //购物车记录ID 
+    }
+}
