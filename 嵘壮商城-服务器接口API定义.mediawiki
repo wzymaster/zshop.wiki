@@ -849,7 +849,7 @@ HTTP 200 OK
 }
 
 
-==22.会员添加购物车==
+==22.会员添加商品到购物车==
 
 请求：
 
@@ -862,7 +862,6 @@ POST  /users/:id/cart
 ** id 代表用户的会员ID(user_id)
 
 {
-    "session_id":         // 登录后获取的token
     "goods_id":           // 商品ID
     "goods_sn":           // 商品货号
     "goods_name":         // 商品名称
@@ -889,4 +888,32 @@ HTTP 200 OK
     "data": { 
         "rec_id":   //购物车记录ID 
     }
+}
+
+
+==23.会员删除购物车中商品==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+DELETE  /users/:id/cart/:rec_id
+
+** id 代表用户的会员ID(user_id)
+** rec_id 代表购物车记录ID(user_id)
+
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {}
 }
