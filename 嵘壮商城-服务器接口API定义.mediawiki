@@ -1001,23 +1001,23 @@ HTTP 200 OK
           "order_status":     // 订单状态
           "shipping_status":  // 订单配送状态
           "pay_status":       // 订单支付状态
-          "consignee":        //
-          "province_id":
-          "city_id":
-          "district_id":
-          "address":
-          "zipcode":
-          "tel":
-          "mobile":
-          "email":
-          "shipping_name":
-          "shipping_fee":     
-          "goods_amount":
-          "money_paid":
-          "order_amount":
-          "confirm_time":
-          "pay_time":
-          "pay_note":             
+          "consignee":        // 收货人的姓名
+          "province_id":      // 收货人的省份
+          "city_id":          // 收货人的城市
+          "district_id":      // 收货人的地区
+          "address":          // 收货人的详细地址
+          "zipcode":          // 收货人的邮编
+          "tel":              // 收货人的电话
+          "mobile":           // 收货人的手机
+          "email":            // 收货人的Email
+          "shipping_name":    // 用户选择的配送方式的名称
+          "shipping_fee":     // 配送费用
+          "goods_amount":     // 商品的总金额
+          "money_paid":       // 已付款金额
+          "order_amount":     // 应付款金额
+          "integral_money":   // 使用积分金额
+          "confirm_time":     // 订单确认时间
+          "pay_time":         // 订单支付时间       
            "goods":  [
             {
                "goods_id":     // 商品ID
