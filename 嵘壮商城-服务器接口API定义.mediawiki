@@ -900,7 +900,7 @@ DELETE  /users/:id/carts
 ** id 代表用户的会员ID(user_id)
 
 {
-    "rec_ids":  [          // 代表购物车记录ID(user_id)
+    "rec_ids":  [          // 代表购物车记录ID
          {   "id":         // 记录ID编号1 }，
          {   "id":         // 记录ID编号2 }，
          ...
