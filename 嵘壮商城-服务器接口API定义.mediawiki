@@ -951,7 +951,6 @@ HTTP 200 OK
       "orders": [
         {
           "order_sn":         // 订单编号
-          "address_id":       // 用户选择的送货地址ID
           "order_status":     // 订单状态
           "shipping_status":  // 订单配送状态
           "pay_status":       // 订单支付状态
@@ -973,7 +972,69 @@ HTTP 200 OK
      }
 }
 
-==25.会员确认提交订单(草稿)==
+
+==25.会员订单详情查询==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+GET  /users/:id/order/:order_sn/details
+
+** id 代表用户的会员ID(user_id)
+**  order_sn 代表订单编号
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {
+          "order_sn":         // 订单编号
+          "order_status":     // 订单状态
+          "shipping_status":  // 订单配送状态
+          "pay_status":       // 订单支付状态
+          "consignee":        //
+          "province_id":
+          "city_id":
+          "district_id":
+          "address":
+          "zipcode":
+          "tel":
+          "mobile":
+          "email":
+          "shipping_name":
+          "shipping_fee":     
+          "goods_amount":
+          "money_paid":
+          "order_amount":
+          "confirm_time":
+          "pay_time":
+          "pay_note":             
+           "goods":  [
+            {
+               "goods_id":     // 商品ID
+               "goods_name":   //
+               "rec_id":       // 购物车记录ID
+               "goods_number": // 商品数量
+               "market_price":       // 市场价格
+               "goods_price":        // 本店销售价格
+               "goods_attr_id":      // 商品属性ID，用逗号间隔的字符串，如 "1172, 1178"
+            },
+            。。。
+          ]
+     }
+}
+
+
+==26.会员确认提交订单(草稿)==
 
 请求：
 
@@ -992,6 +1053,8 @@ POST  /users/:id/order/checkout
                         // 
     "postscript ":       // 订单附言,由用户提交订单前填写
     "referer":          // 订单的来源,请使用INSTALLATION_ID
+    "goods_amount":     // 商品总额
+    "shipping_fee":     // 配送费用
     "goods":  [
         {
            "goods_id":     // 商品ID
