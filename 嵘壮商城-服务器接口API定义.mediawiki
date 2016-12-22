@@ -921,5 +921,39 @@ HTTP 200 OK
     "data": {}
 }
 
+==24.会员确认提交订单==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/order/checkout
+
+** id 代表用户的会员ID(user_id)
+
+{
+    "order_status":     // 0 未确认,1 确认,2 已取消,3 无效,4 退货
+    "pay_status":       // 0 未付款;1付款中;2已付款
+    "address_id":       // 用户选择的送货地址ID
+    
+}
+
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": { 
+        "order_sn":   // 订单号
+    }
+}
 
 
