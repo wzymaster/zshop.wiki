@@ -863,10 +863,6 @@ POST  /users/:id/cart
 
 {
     "goods_id":           // 商品ID
-    "goods_sn":           // 商品货号
-    "goods_name":         // 商品名称
-    "market_price":       // 商品市场价格
-    "goods_price":        // 商品售价
     "goods_number":       // 商品数量
     "goods_attrs": [        // 
          {   "id":         // 属性1编号 }，
@@ -891,35 +887,7 @@ HTTP 200 OK
 }
 
 
-==23.会员删除购物车中单一商品==
-
-请求：
-
-HTTP Header 包含：
-
-'AUTH-TOKEN: {token}'
-
-DELETE  /users/:id/cart/:rec_id
-
-** id 代表用户的会员ID(user_id)
-** rec_id 代表购物车记录ID(user_id)
-
-
-回执：
-
-HTTP 200 OK  
-
-{ 
-   "status":  {
-       "code":        // 如果成功，返回 0，否则返回 -1 
-       "message":     // "操作失败，请稍后重试！" 或者
-                      // "操作成功！"
-    },
-    "data": {}
-}
-
-
-==24.会员删除购物车所有商品==
+==23.会员删除购物车中商品==
 
 请求：
 
@@ -931,6 +899,15 @@ DELETE  /users/:id/carts
 
 ** id 代表用户的会员ID(user_id)
 
+{
+    "rec_ids":  [          // 代表购物车记录ID(user_id)
+         {   "id":         // 记录ID编号1 }，
+         {   "id":         // 记录ID编号2 }，
+         ...
+     ]
+}
+
+
 回执：
 
 HTTP 200 OK  
@@ -943,3 +920,6 @@ HTTP 200 OK
     },
     "data": {}
 }
+
+
+
