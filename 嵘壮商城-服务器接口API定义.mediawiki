@@ -932,16 +932,25 @@ HTTP Header 包含：
 POST  /users/:id/order/checkout
 
 ** id 代表用户的会员ID(user_id)
-
+** 注意： 从购物车中结算，然后确认提交前，需要重新抓取一次商品详细信息，特别是市场价格和本店售价，供用户进行确认，即 ‘market_price’ 和 ‘goods_price’，因为可能物品在购物车中待着为确认前，价格已经发生了变化。
+                                     
 {
-    "order_status":     // 0 未确认,1 确认,2 已取消,3 无效,4 退货
-    "pay_status":       // 0 未付款;1付款中;2已付款
     "address_id":       // 用户选择的送货地址ID
     "shipping_id":      // 快递方式代码
                         // 
-    "pay_id":           // 1 - 余额支付， 4 - 支付宝，5 - 银联在线支付，7 - 微信支付， 8 - 农行支付
-                        // 目前只支持 “支付宝”和 “微信”
-
+    "postscript ":       // 订单附言,由用户提交订单前填写
+    "referer":          // 订单的来源,请使用INSTALLATION_ID
+    "goods":  [
+        {
+           "goods_id":     // 商品ID
+           "rec_id":       // 购物车记录ID
+           "goods_number": // 商品数量
+           "market_price":       // 市场价格
+           "goods_price":        // 本店销售价格
+           "goods_attr_id":      // 商品属性ID，用逗号间隔的字符串，如 "1172, 1178"
+         },
+         ...
+    ]
 }
 
 
