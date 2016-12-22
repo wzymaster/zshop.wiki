@@ -937,27 +937,6 @@ GET  /users/:id/order/query?order_status=xxx&shipping_status=xxx&pay_status=xxx&
 ** 如果未指明订单配送状态shipping_status,将返回所有订单。 商品配送情况;0未发货,1已发货,2已收货,4退货
 ** 如果未指明订单支付状态pay_status,将返回所有订单。 支付状态;0未付款;1付款中;2已付款
 
-{
-    "order_sn":         // 订单编号
-    "address_id":       // 用户选择的送货地址ID
-    "order_status":     // 订单状态
-    "shipping_status":  // 订单配送状态
-    "pay_status":       // 订单支付状态
-    "goods":  [
-        {
-           "goods_id":     // 商品ID
-           "goods_name":   //
-           "rec_id":       // 购物车记录ID
-           "goods_number": // 商品数量
-           "market_price":       // 市场价格
-           "goods_price":        // 本店销售价格
-           "goods_attr_id":      // 商品属性ID，用逗号间隔的字符串，如 "1172, 1178"
-         },
-         ...
-    ]
-}
-
-
 回执：
 
 HTTP 200 OK  
@@ -968,9 +947,30 @@ HTTP 200 OK
        "message":     // "操作失败，请稍后重试！" 或者
                       // "操作成功！"
     },
-    "data": { 
-        "order_sn":   // 订单号
-    }
+    "data": {
+      "orders": [
+        {
+          "order_sn":         // 订单编号
+          "address_id":       // 用户选择的送货地址ID
+          "order_status":     // 订单状态
+          "shipping_status":  // 订单配送状态
+          "pay_status":       // 订单支付状态
+          "goods":  [
+            {
+               "goods_id":     // 商品ID
+               "goods_name":   //
+               "rec_id":       // 购物车记录ID
+               "goods_number": // 商品数量
+               "market_price":       // 市场价格
+               "goods_price":        // 本店销售价格
+               "goods_attr_id":      // 商品属性ID，用逗号间隔的字符串，如 "1172, 1178"
+            },
+           ...
+           ]
+         }
+         ....
+       ]
+     }
 }
 
 ==25.会员确认提交订单(草稿)==
