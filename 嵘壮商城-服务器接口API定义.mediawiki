@@ -959,6 +959,9 @@ HTTP 200 OK
           "order_status":     // 订单状态
           "shipping_status":  // 订单配送状态
           "pay_status":       // 订单支付状态
+          "total_amount":     // 订单总额=商品总额+配送费用
+          "add_time":         // 订单生成时间
+          "confirm_time":     // 订单确认时间
           "goods":  [
             {
                "goods_id":     // 商品ID
@@ -967,7 +970,6 @@ HTTP 200 OK
                "goods_number": // 商品数量
                "market_price":       // 市场价格
                "goods_price":        // 本店销售价格
-               "goods_attr_id":      // 商品属性ID，用逗号间隔的字符串，如 "1172, 1178"
             },
            ...
            ]
