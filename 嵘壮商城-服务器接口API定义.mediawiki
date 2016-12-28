@@ -1027,12 +1027,13 @@ HTTP 200 OK
           "pay_time":         // 订单支付时间       
            "goods":  [
             {
-               "goods_id":     // 商品ID
-               "goods_name":   // 商品名称
-               "rec_id":       // 购物车记录ID
-               "goods_number": // 商品数量
+               "goods_id":           // 商品ID
+               "goods_name":         // 商品名称
+               "rec_id":             // 购物车记录ID
+               "goods_number":       // 商品数量
                "market_price":       // 市场价格
                "goods_price":        // 本店销售价格
+               "img_url":            // 商品缩略图一张
                "goods_attr":         // 购买该商品时所选择的属性字符串，取到后显示即可，如“尺寸:34 颜色:绿色”
                "goods_attr_id":      // 商品属性ID，用逗号间隔的字符串，如 "1172, 1178"
             },
