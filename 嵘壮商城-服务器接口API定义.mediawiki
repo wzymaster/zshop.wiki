@@ -1063,10 +1063,6 @@ POST  /users/:id/order/checkout
     "goods_amount":     // 商品总额
     "shipping_fee":     // 配送费用
     "rec_id": []        // 购物车记录ID数组
-    "pay_points_amount":       // 账户积分支付额
-    "user_money_amount":       // 账户余额支付额
-    "wechat_pay_amount":       // 微信支付额
-    "alipay_amount":           // 支付宝支付额
 }
 
 
@@ -1081,8 +1077,34 @@ HTTP 200 OK
                       // "操作成功！"
     },
     "data": { 
-        "order_sn":   // 订单号
+        "order_sn":      // 在线订单号
+        "pay_points":    // 账号积分余额
+        "user_money":    // 账户现金余额
     }
 }
 
+==27.会员提交支付==
 
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/order/pay
+
+{
+    "appid":                   // 公众账号ID
+    "mch_id":                  // 商户号
+    "nonce_str":               // 随机字符串
+    "sign":                    // 签名
+    "sign_type":               // 签名类型
+    "out_trade_no":            // 第三方支付商品订单号，比如微信， 对应 “商户订单号 out_trade_no"
+    "notify_url":              // 通知地址
+    "product_id":              // 商品ID
+    "limit_pay":               // 指定支付方式
+    "pay_points_amount":       // 账户积分支付额
+    "user_money_amount":       // 账户余额支付额
+    "wechat_pay_amount":       // 微信支付额
+    "alipay_amount":           // 支付宝支付额
+}
