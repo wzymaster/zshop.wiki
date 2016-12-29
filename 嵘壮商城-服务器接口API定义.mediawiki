@@ -1054,11 +1054,11 @@ HTTP Header 包含：
 POST  /users/:id/order/checkout
 
 ** id 代表用户的会员ID(user_id)
-** 注意： 从购物车中结算，然后确认提交前，需要重新抓取一次商品详细信息，特别是市场价格和本店售价，供用户进行确认，即 ‘market_price’ 和 ‘goods_price’，因为可能物品在购物车中待着为确认前，价格已经发生了变化。
+** 注意： 从购物车中结算，然后确认提交前，需要重新抓取一次商品详细信息，特别是市场价格和本店售价，供用户进行确认，即 ‘market_price’ 和 ‘goods_price’，因为可能物品价格在确认前已经发生了变化。
                                      
 {
     "address_id":       // 用户选择的送货地址ID
-    "postscript ":       // 订单附言,由用户提交订单前填写
+    "postscript ":      // 订单附言,由用户提交订单前填写
     "referer":          // 订单的来源,请使用INSTALLATION_ID
     "goods_amount":     // 商品总额
     "shipping_fee":     // 配送费用
