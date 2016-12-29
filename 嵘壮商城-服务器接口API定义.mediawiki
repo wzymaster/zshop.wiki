@@ -1058,23 +1058,15 @@ POST  /users/:id/order/checkout
                                      
 {
     "address_id":       // 用户选择的送货地址ID
-    "shipping_id":      // 快递方式代码
-                        // 
     "postscript ":       // 订单附言,由用户提交订单前填写
     "referer":          // 订单的来源,请使用INSTALLATION_ID
     "goods_amount":     // 商品总额
     "shipping_fee":     // 配送费用
-    "goods":  [
-        {
-           "goods_id":     // 商品ID
-           "rec_id":       // 购物车记录ID
-           "goods_number": // 商品数量
-           "market_price":       // 市场价格
-           "goods_price":        // 本店销售价格
-           "goods_attr_id":      // 商品属性ID，用逗号间隔的字符串，如 "1172, 1178"
-         },
-         ...
-    ]
+    "rec_id": []        // 购物车记录ID数组
+    "pay_points_amount":       // 账户积分支付额
+    "user_money_amount":       // 账户余额支付额
+    "wechat_pay_amount":       // 微信支付额
+    "alipay_amount":           // 支付宝支付额
 }
 
 
