@@ -1111,8 +1111,6 @@ POST  /users/:id/order/checkout
     "rec_id": []        // 购物车记录ID数组
     "pay_points_amount":    // 账号积分支付额
     "user_money_amount":    // 账户现金支付额
-    "wechat_pay_amount":    // 微信支付额
-    "alipay_amount":        // 支付宝支付额
 }
 
 
@@ -1128,7 +1126,6 @@ HTTP 200 OK
     },
     "data": { 
         "order_sn":      // 在线订单号
-    
     }
 }
 
