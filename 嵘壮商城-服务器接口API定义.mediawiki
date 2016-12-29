@@ -997,6 +997,7 @@ HTTP 200 OK
                       // "操作成功！"
     },
     "data": {
+      "orders_count":         // 订单总数
       "orders": [
         {
           "order_sn":         // 订单编号
@@ -1014,6 +1015,7 @@ HTTP 200 OK
                "goods_number": // 商品数量
                "market_price":       // 市场价格
                "goods_price":        // 本店销售价格
+               "img_url":          // 产品缩略图
             },
            ...
            ]
