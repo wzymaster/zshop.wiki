@@ -900,12 +900,12 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/cart
+POST  /users/:id/cart/:rec_id
 
 ** id 代表用户的会员ID(user_id)
+** rec_id 代表购物车记录ID
 
 {
-    "goods_id":           // 商品ID
     "goods_number":       // 商品数量
     "goods_attrs": [        // 
          {   
