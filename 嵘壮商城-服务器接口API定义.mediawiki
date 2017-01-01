@@ -903,6 +903,8 @@ POST  /users/:id/cart
 {
     "goods_id":           // 商品ID
     "goods_number":       // 商品数量
+    "market_price":       // 商品市场价格
+    "goods_price":        // 商品本店售价
     "goods_attrs": [        // 
          {   
             "id":         // 属性1编号 
