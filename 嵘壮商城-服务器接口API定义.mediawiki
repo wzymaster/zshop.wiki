@@ -6,6 +6,36 @@
 ** 此文档是嵘壮商城-服务器API接口说明文档，之前众商汇提供的API接口保持不变，如果有更新，请参考原链接
 ** 新增的接口主要以产品信息的抓取，用户购买以及交易为主。 
 
+==A.运费计算接口==
+注意：此接口与其它接口不同，将由后端的php服务器提供，URL稍后提供
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST   <url>
+
+{
+   "province_id":     // 邮寄目的地省份
+   "city_id":         // 邮寄目的地城市
+   "district_id":     // 邮寄目的地地区
+   "goods_id":        // 邮寄商品ID
+   "goods_attrs": [        // 商品属性选中的值
+         {   
+            "id":         // 属性1编号， 即 'goods_attrs_id'
+            "name":       // 属性1名称
+            "value":      // 属性1选中的值
+         }，
+         {   
+            "id":         // 属性2编号, 即 'goods_attrs_id' 
+            "name":       // 属性2名称
+            "value":      // 属性2选中的值
+         }，
+         ...
+     ]
+}
 
 ==0.大轮播查询==
 展示APP首页大轮播的图片
@@ -907,12 +937,12 @@ POST  /users/:id/cart
     "goods_price":        // 商品本店售价
     "goods_attrs": [        // 
          {   
-            "id":         // 属性1编号 
+            "id":         // 属性1编号,即 'goods_attr_id' 
             "name":       // 属性1名称
             "value":      // 属性1选中的值
          }，
          {   
-            "id":         // 属性2编号 
+            "id":         // 属性2编号, 即 'goods_attr_id' 
             "name":       // 属性2名称
             "value":      // 属性2选中的值
          }，
@@ -953,12 +983,12 @@ POST  /users/:id/cart/:rec_id
     "goods_number":       // 商品数量
     "goods_attrs": [        // 
          {   
-            "id":         // 属性1编号 
+            "id":         // 属性1编号, 即 'goods_attr_id' 
             "name":       // 属性1名称
             "value":      // 属性1选中的值
          }，
          {   
-            "id":         // 属性2编号 
+            "id":         // 属性2编号, 即 'goods_attr_id' 
             "name":       // 属性2名称
             "value":      // 属性2选中的值
          }，
