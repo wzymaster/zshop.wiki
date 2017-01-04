@@ -341,48 +341,8 @@ HTTP 200 OK
 }
 
 
-==27.会员确认提交线上订单==
 
-请求：
-
-HTTP Header 包含：
-
-'AUTH-TOKEN: {token}'
-
-POST  /users/:id/order/checkout
-
-** id 代表用户的会员ID(user_id)
-** 注意： 从购物车中结算，然后确认提交前，需要重新抓取一次商品详细信息，特别是市场价格和本店售价，供用户进行确认，即 ‘market_price’ 和 ‘goods_price’，因为可能物品价格在确认前已经发生了变化。
-                                     
-{
-    "address_id":       // 用户选择的送货地址ID
-    "postscript ":      // 订单附言,由用户提交订单前填写
-    "referer":          // 订单的来源,请使用INSTALLATION_ID
-    "goods_amount":     // 商品总额
-    "shipping_fee":     // 配送费用
-    "rec_id": []        // 购物车记录ID数组
-    "pay_points_amount":    // 账号积分支付额
-    "user_money_amount":    // 账户现金支付额
-}
-
-
-回执：
-
-HTTP 200 OK  
-
-{ 
-   "status":  {
-       "code":        // 如果成功，返回 0，否则返回 -1 
-       "message":     // "操作失败，请稍后重试！" 或者
-                      // "操作成功！"
-    },
-    "data": { 
-        "order_sn":      // 线上订单号
-    }
-}
-
-
-==28.会员线下订单查询==
+==27.会员线下订单查询==
 
 请求：
 
@@ -417,7 +377,7 @@ HTTP 200 OK
      }
 }
 
-==29.会员线下订单详情查询==
+==28.会员线下订单详情查询==
 
 请求：
 
@@ -462,3 +422,46 @@ HTTP 200 OK
         }
      }
 }
+
+
+
+==29.会员确认提交线上订单(草稿)==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/order/checkout
+
+** id 代表用户的会员ID(user_id)
+** 注意： 从购物车中结算，然后确认提交前，需要重新抓取一次商品详细信息，特别是市场价格和本店售价，供用户进行确认，即 ‘market_price’ 和 ‘goods_price’，因为可能物品价格在确认前已经发生了变化。
+                                     
+{
+    "address_id":       // 用户选择的送货地址ID
+    "postscript ":      // 订单附言,由用户提交订单前填写
+    "referer":          // 订单的来源,请使用INSTALLATION_ID
+    "goods_amount":     // 商品总额
+    "shipping_fee":     // 配送费用
+    "rec_id": []        // 购物车记录ID数组
+    "pay_points_amount":    // 账号积分支付额
+    "user_money_amount":    // 账户现金支付额
+}
+
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": { 
+        "order_sn":      // 线上订单号
+    }
+}
+
