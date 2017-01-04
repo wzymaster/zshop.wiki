@@ -1207,49 +1207,7 @@ HTTP 200 OK
 }
 
 
-==28.会员线下订单查询==
-
-请求：
-
-HTTP Header 包含：
-
-'AUTH-TOKEN: {token}'
-
-GET  /users/:id/orderline/query?limit=xxx&offset=yyy
-
-** id 代表用户的会员ID(user_id)
-
-回执：
-
-HTTP 200 OK  
-
-{ 
-   "status":  {
-       "code":        // 如果成功，返回 0，否则返回 -1 
-       "message":     // "操作失败，请稍后重试！" 或者
-                      // "操作成功！"
-    },
-    "data": {
-      "orders": [
-        {
-          "order_sn":         // 订单编号
-          "order_state":      // 订单状态, 1 - 完成， 0 - 未完成
-          "add_time":         // 订单生成时间
-          "order_cash":       // 账户余额支付额
-          "order_integral":   // 账户积分支付额
-          "order_sum":        // 订单总额
-          "order_charge":     // 订单服务费
-          "shop_id":          // 商铺ID
-          "shop_name":        // 商铺名称
-          "county_name":      // 归属区域名称
-        },
-        ...
-      ]
-   }
-}
-
-
-==29.会员线下订单详情==
+==28.会员线下订单详情==
 
 请求：
 
@@ -1279,7 +1237,6 @@ HTTP 200 OK
           "order_integral":   // 账户积分支付额
           "order_sum":        // 订单总额
           "order_charge":     // 订单服务费
-          "shop_id":          // 商铺ID
           "shop_name":        // 商铺名称
           "county_name":      // 归属区域名称
           "goods":  [
