@@ -1273,7 +1273,6 @@ HTTP 200 OK
                       // "操作成功！"
     },
     "data": {
-          "order_sn":         // 订单编号
           "order_state":      // 订单状态, 1 - 完成， 0 - 未完成
           "add_time":         // 订单生成时间
           "order_cash":       // 账户余额支付额
