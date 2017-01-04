@@ -212,7 +212,7 @@ Content-Type: application/json
 HTTP_202_ACCEPTED  
 
 
-==3. 商户-会员查询==
+==3. 商户-会员查询(旧)==
 请求：
 
 HTTP HEADER  
@@ -290,7 +290,7 @@ HTTP_202_ACCEPTED
 }
 
 
-==5. 商户-线下订单提交==
+==5. 商户-线下订单提交(旧)==
 请求：
 
 HTTP HEADER   
