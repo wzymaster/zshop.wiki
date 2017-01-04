@@ -1233,8 +1233,9 @@ HTTP 200 OK
     "data": {
           "order_state":      // 订单状态, 1 - 完成， 0 - 未完成
           "add_time":         // 订单生成时间
-          "order_cash":       // 账户余额支付额
-          "order_integral":   // 账户积分支付额
+          "order_cash":       // 账户余额支付
+          "order_integral":   // 账户积分支付
+          "cash_money":       // 现金支付
           "order_sum":        // 订单总额
           "order_charge":     // 订单服务费
           "shop_name":        // 商铺名称
