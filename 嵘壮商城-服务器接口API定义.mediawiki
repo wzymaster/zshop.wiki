@@ -1230,32 +1230,22 @@ HTTP 200 OK
                       // "操作成功！"
     },
     "data": {
-      "orders_count":         // 订单总数
       "orders": [
         {
           "order_sn":         // 订单编号
-          "order_status":     // 订单状态
-          "shipping_status":  // 订单配送状态
-          "pay_status":       // 订单支付状态
-          "total_amount":     // 订单总额=商品总额+配送费用
+          "order_state":      // 订单状态, 1 - 完成， 0 - 未完成
           "add_time":         // 订单生成时间
-          "confirm_time":     // 订单确认时间
-          "goods":  [
-            {
-               "goods_id":     // 商品ID
-               "goods_name":   //
-               "rec_id":       // 购物车记录ID
-               "goods_number": // 商品数量
-               "market_price":       // 市场价格
-               "goods_price":        // 本店销售价格
-               "img_url":          // 产品缩略图
-            },
-           ...
-           ]
-         }
-         ....
-       ]
-     }
+          "order_cash":       // 账户余额支付额
+          "order_integral":   // 账户积分支付额
+          "order_sum":        // 订单总额
+          "order_charge":     // 订单服务费
+          "shop_id":          // 商铺ID
+          "shop_name":        // 商铺名称
+          "county_name":      // 归属区域名称
+        },
+        ...
+      ]
+   }
 }
 
 
@@ -1284,40 +1274,25 @@ HTTP 200 OK
     },
     "data": {
           "order_sn":         // 订单编号
-          "order_status":     // 订单状态
-          "shipping_status":  // 订单配送状态
-          "pay_status":       // 订单支付状态
-          "consignee":        // 收货人的姓名
-          "province_id":      // 收货人的省份
-          "city_id":          // 收货人的城市
-          "district_id":      // 收货人的地区
-          "address":          // 收货人的详细地址
-          "zipcode":          // 收货人的邮编
-          "tel":              // 收货人的电话
-          "mobile":           // 收货人的手机
-          "email":            // 收货人的Email
-          "shipping_name":    // 用户选择的配送方式的名称
-          "shipping_fee":     // 配送费用
-          "goods_amount":     // 商品的总金额
-          "money_paid":       // 已付款金额
-          "order_amount":     // 应付款金额
-          "integral_money":   // 使用积分金额
-          "confirm_time":     // 订单确认时间
-          "pay_time":         // 订单支付时间       
-           "goods":  [
+          "order_state":      // 订单状态, 1 - 完成， 0 - 未完成
+          "add_time":         // 订单生成时间
+          "order_cash":       // 账户余额支付额
+          "order_integral":   // 账户积分支付额
+          "order_sum":        // 订单总额
+          "order_charge":     // 订单服务费
+          "shop_id":          // 商铺ID
+          "shop_name":        // 商铺名称
+          "county_name":      // 归属区域名称
+          "goods":  [
             {
-               "goods_id":           // 商品ID
-               "goods_name":         // 商品名称
-               "rec_id":             // 购物车记录ID
-               "goods_number":       // 商品数量
-               "market_price":       // 市场价格
-               "goods_price":        // 本店销售价格
-               "img_url":            // 商品缩略图一张
-               "goods_attr":         // 购买该商品时所选择的属性字符串，取到后显示即可，如“尺寸:34 颜色:绿色”
-               "goods_attr_id":      // 商品属性ID，用逗号间隔的字符串，如 "1172, 1178"
-            },
-            。。。
-          ]
+              "name":      // 商品名称
+              "price":     // 商品单价
+              "unit":      // 商品数量
+              "note":      // 商品备注
+            }
+            ...
+           ]
+        }
      }
 }
 
