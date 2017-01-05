@@ -474,7 +474,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /shops/:id/orderline/new
+POST  /users/:id/orderline/new
 
 Content-Type: application/json  
 
