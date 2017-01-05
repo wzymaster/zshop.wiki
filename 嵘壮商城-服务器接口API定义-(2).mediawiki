@@ -573,3 +573,49 @@ HTTP 202 ACCEPTED
     "data": {}
 } 
 
+==32. 运费结算 ==
+
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  http://www.zjzshsc.com/mobile/app/shipping_fee.php
+
+Content-Type: application/json  
+
+{  
+    "goods_id":         // 商品ID
+    "goods_number":     // 商品数量
+    "county_id":        // 目的地区域
+    "shipping_address": // 目的地详细地址（可选）    
+    "goods_attrs": [        // 商品属性
+         {   
+            "id":         // 属性1编号, 即 'goods_attr_id' 
+            "name":       // 属性1名称
+            "value":      // 属性1选中的值
+         }，
+         {   
+            "id":         // 属性2编号, 即 'goods_attr_id' 
+            "name":       // 属性2名称
+            "value":      // 属性2选中的值
+         }，
+         ...
+     ]
+} 
+
+回执：  
+
+HTTP 202 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "积分不足，请使用线下现金支付！" 或者
+                     // "提交成功！"
+    },
+    "data": {
+      "shipping_fee":  // 运费总额
+    }
+} 
