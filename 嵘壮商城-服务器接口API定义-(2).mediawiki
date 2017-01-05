@@ -616,6 +616,7 @@ HTTP 202 ACCEPTED
                      // "提交成功！"
     },
     "data": {
+      "shipping_name": // 快递名称
       "shipping_fee":  // 运费总额
     }
 } 
