@@ -104,7 +104,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/cart
+POST  /users/:id/carts
 
 ** id 代表用户的会员ID(user_id)
 
@@ -152,7 +152,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-PUT  /users/:id/cart/:rec_id
+PUT  /users/:id/carts/:rec_id
 
 ** id 代表用户的会员ID(user_id)
 ** rec_id 代表购物车记录ID
