@@ -433,7 +433,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/order/checkout
+POST  /users/:id/order/new
 
 ** id 代表用户的会员ID(user_id)
 ** 注意： 从购物车中结算，然后确认提交前，需要重新抓取一次商品详细信息，特别是市场价格和本店售价，供用户进行确认，即 ‘market_price’ 和 ‘goods_price’，因为可能物品价格在确认前已经发生了变化。
