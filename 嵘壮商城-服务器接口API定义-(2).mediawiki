@@ -702,7 +702,7 @@ HTTP 200 ACCEPTED
 
 ==36. 用户个人信息变更 ==
 
-** 本接口支持各种个人信息更新，包括银行账号等
+** 本接口支持各种个人信息更新，包括银行账号，身份证号，姓名，手机号，推荐人等
 
 请求：
 
@@ -719,7 +719,7 @@ Content-Type: application/json
            "legal_name":       // 真实姓名
            "national_id":      // 身份证号
            "mobile_phone":    // 手机号码
-           "parent_user":     // 分享人
+           "parent_user":     // 推荐人
       }，     
       "bank": {     // 银行信息
            "account":          // 银行账号
@@ -727,7 +727,6 @@ Content-Type: application/json
            "branch":           // 开会分行银行全称
       }
 }  
-
 
 
 回执：  
