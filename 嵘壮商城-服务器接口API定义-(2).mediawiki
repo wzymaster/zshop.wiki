@@ -740,3 +740,77 @@ HTTP 200 ACCEPTED
     },
     "data": {}
 } 
+
+
+==37. 用户注册 ==
+请求：
+
+POST   /admin/register
+
+Content-Type: application/json
+
+{
+  "mobile_phone":               // 手机号 （必填)
+  "enc_password":          // 登录密码MD5加密后的密文 (必填)
+  "device": {     
+              "app_ver":      // APP版本号
+              "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS”
+              "os_ver":       // iOS 或者 android版本号
+              "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
+            }
+  "referrer_user_name":       // 推荐人会员号 (可选）
+
+}
+
+回执：
+
+HTTP_200_ACCEPTED  
+
+
+
+==38. 用户登录注册(微信) ==
+
+** 微信号登录注册成功并回调后，调用此函数进行注册，之后再调用统一的“用户登录”接口
+
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST   /admin/register/wechat
+
+Content-Type: application/json  
+
+{  
+    "wxch_openid":            // 微信open ID
+    "wxch_parent_openid":     // 推荐人的微信Open ID，通过扫描推荐人二维码获取
+    "device": {     
+              "app_ver":      // APP版本号
+              "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS”
+              "os_ver":       // iOS 或者 android版本号
+              "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
+    } 
+    "nickname":               // 用户昵称
+    "sex":                    // 用户性别
+    "province":               // 省份
+    "city":                   // 城市
+    "headimgurl":             // 用户头像url
+}  
+
+
+回执：  
+
+HTTP 200 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {
+       "user_name":   // 创建的会员名
+       "user_id":     // 创建的会员ID
+    }
+} 
