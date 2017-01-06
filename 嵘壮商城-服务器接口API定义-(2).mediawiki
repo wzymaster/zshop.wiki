@@ -641,7 +641,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/password
+PUT  /users/:id/password
 
 Content-Type: application/json  
 
@@ -675,7 +675,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/pay/password
+PUT  /users/:id/pay/password
 
 Content-Type: application/json  
 
@@ -683,7 +683,6 @@ Content-Type: application/json
     "enc_current_password":   // MD5 现有密码
     "enc_new_password":       // MD5 新密码
 }  
-
 
 
 回执：  
@@ -710,7 +709,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-PUT  /users/:id
+PUT  /users/:id/profile
 
 Content-Type: application/json  
 
