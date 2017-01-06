@@ -424,8 +424,7 @@ HTTP 200 OK
 }
 
 
-
-==29.会员提交线上订单(草稿)==
+==29.会员提交线上订单==
 
 请求：
 
@@ -445,8 +444,8 @@ POST  /users/:id/order/new
     "goods_amount":     // 商品总额
     "shipping_fee":     // 配送费用
     "rec_id": []        // 购物车记录ID数组
-    "pay_points_amount":    // 账号积分支付额
-    "user_money_amount":    // 账户现金支付额
+    "pay_points":       // 账号积分支付
+    "cash":             // 账户现金支付(微信)
 }
 
 
@@ -462,6 +461,12 @@ HTTP 200 OK
     },
     "data": { 
         "order_sn":      // 线上订单号
+        "trade_type":    // 交易类型
+        "prepaid_id":    // 预支付交易会话标识
+        "appid":         // 公众账号ID    
+        "mch_id":        // 商户号
+        "nonce_str":     // 随机字符串
+        "sign":          // 签名
     }
 }
 
