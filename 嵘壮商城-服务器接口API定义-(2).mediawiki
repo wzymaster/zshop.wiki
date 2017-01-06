@@ -629,3 +629,109 @@ HTTP 200 ACCEPTED
       "shipping_fee":  // 运费总额
     }
 } 
+
+
+==34. 用户密码变更 ==
+
+* 请注意注释中有关数据的描述，服务接口将只做定义好的操作
+
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/password
+
+Content-Type: application/json  
+
+{  
+    "enc_current_password":   // MD5 现有密码
+    "enc_new_password":       // MD5 新密码
+}  
+
+
+
+回执：  
+
+HTTP 200 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {}
+} 
+
+==35. 用户支付密码变更 ==
+
+* 请注意注释中有关数据的描述，服务接口将只做定义好的操作
+
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/pay/password
+
+Content-Type: application/json  
+
+{  
+    "enc_current_password":   // MD5 现有密码
+    "enc_new_password":       // MD5 新密码
+}  
+
+
+
+回执：  
+
+HTTP 200 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {}
+} 
+
+
+==36. 用户银行账号变更 ==
+
+* 请注意注释中有关数据的描述，服务接口将只做定义好的操作
+
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+PUT  /users/:id
+
+Content-Type: application/json  
+
+{  
+    "bank":  {
+
+    }
+    
+}  
+
+
+
+回执：  
+
+HTTP 200 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {}
+} 
