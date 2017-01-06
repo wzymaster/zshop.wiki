@@ -616,7 +616,7 @@ Content-Type: application/json
 
 回执：  
 
-HTTP 202 ACCEPTED  
+HTTP 200 ACCEPTED  
 
 {  
   "status":  {
