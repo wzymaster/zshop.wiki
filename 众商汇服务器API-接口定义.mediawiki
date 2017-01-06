@@ -100,7 +100,7 @@ HTTP_500_INTERNAL_SERVER_ERROR
 
 
 =以下接口测试链接：http://139.196.155.84:9292=
-==1.1 用户登录==
+==1 用户登录==
 请求：
 
 POST   /admin/login
@@ -169,30 +169,6 @@ HTTP_200_ACCEPTED
            }
       }
 } 
-
-==1.2 用户APP上注册==
-请求：
-
-POST   /admin/register
-
-Content-Type: application/json
-
-{
-  "mobile_phone":               // 手机号 （必填)
-  "enc_password":          // 登录密码MD5加密后的密文 (必填)
-  "device": {     
-              "app_ver":      // APP版本号
-              "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS”
-              "os_ver":       // iOS 或者 android版本号
-              "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
-            }
-  "referrer_user_name":       // 推荐人会员号 (可选）
-
-}
-
-回执：
-
-HTTP_200_ACCEPTED  
 
 
 ==2. 用户退出==
