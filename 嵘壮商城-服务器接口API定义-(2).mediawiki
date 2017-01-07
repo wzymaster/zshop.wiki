@@ -412,6 +412,8 @@ HTTP 200 OK
           "county_name":      // 归属区域名称
           "goods":  [
             {
+              "category":   // 商品种类
+              "barcode":    // 商品条码
               "name":      // 商品名称
               "price":     // 商品单价
               "unit":      // 商品数量
