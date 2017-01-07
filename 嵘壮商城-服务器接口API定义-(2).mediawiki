@@ -571,7 +571,8 @@ PUT  /users/:id/orderline
 Content-Type: application/json  
 
 {  
-    "state":   // 支付完成状态， 0 - 完成，1 - 未完成
+    "order_sn":   // 线下订单号
+    "state":      // 支付完成状态， 0 - 完成，1 - 未完成
 }  
 
 回执：  
