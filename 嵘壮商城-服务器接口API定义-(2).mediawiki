@@ -489,10 +489,13 @@ Content-Type: application/json
     "installation_id":  //APP安装标识
     "products": [       // 商品详细清单
            {
-              "name":      // 商品名称
+              "category":  // 商品种类  
+              "barcode":   // 商品条码
+                           // （以上二选一）
+              "name":      // 商品名称 （可选）
               "price":     // 商品单价
               "unit":      // 商品数量
-              "note":      // 商品备注
+              "note":      // 商品备注  （可选）
            }
            ...
      ],
