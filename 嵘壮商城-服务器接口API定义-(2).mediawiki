@@ -617,12 +617,10 @@ Content-Type: application/json
          "goods_attrs": [        // 商品属性
             {   
                "id":         // 属性1编号, 即 'goods_attr_id' 
-               "name":       // 属性1名称
                "value":      // 属性1选中的值
             }，
             {   
                "id":         // 属性2编号, 即 'goods_attr_id' 
-               "name":       // 属性2名称
                "value":      // 属性2选中的值
             }，
             ...
@@ -639,12 +637,17 @@ HTTP 200 ACCEPTED
 {  
   "status":  {
       "code":        // 如果成功，返回 0，否则返回 -1 
-      "message":     // "积分不足，请使用线下现金支付！" 或者
+      "message":     // "操作失败！" 或者
                      // "提交成功！"
     },
     "data": {
-      "shipping_name": // 快递名称
-      "shipping_fee":  // 运费总额
+       "goods": [
+         {
+            "shipping_name": // 快递名称
+            "shipping_fee":  // 运费总额
+          },
+          ...
+       ]
     }
 } 
 
