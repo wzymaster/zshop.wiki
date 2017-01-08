@@ -358,7 +358,7 @@ HTTP 200 OK
             "regions":  [
                 {
                     "region_id":       // 地区号
-                    "parent_id":       // 从属地区号
+                    "parent_id":       // 上一级地区号（省，市)
                     "region_name":     // 地区名字
                     "region_type":     // 是否非国家地区类型
                                        // false if region_id = 1
