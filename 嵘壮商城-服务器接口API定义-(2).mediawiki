@@ -426,7 +426,7 @@ HTTP 200 OK
 }
 
 
-==29.会员提交线上订单==
+==29a.会员线上订单提交==
 
 请求：
 
@@ -470,15 +470,42 @@ HTTP 200 OK
        "message":     // "操作失败，请稍后重试！" 或者
                       // "操作成功！"
     },
-    "data": { 
+    "data": {            // 如果需要线上微信支付，则使用相应信息
         "order_sn":      // 线上订单号
-        "trade_type":    // 交易类型
-        "prepaid_id":    // 预支付交易会话标识
-        "appid":         // 公众账号ID    
-        "mch_id":        // 商户号
-        "nonce_str":     // 随机字符串
-        "sign":          // 签名
-    }
+        "wechat_pay": {
+            "trade_type":    // 交易类型
+            "prepaid_id":    // 预支付交易会话标识
+            "appid":         // 公众账号ID    
+            "mch_id":        // 商户号
+            "nonce_str":     // 随机字符串
+            "sign":          // 签名
+        }
+     }
+}
+
+
+==29b.会员线上订单取消==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+DELETE  /users/:id/order/:order_sn 
+
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {}
 }
 
 
