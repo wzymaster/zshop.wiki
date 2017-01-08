@@ -607,23 +607,29 @@ POST  http://www.zjzshsc.com/mobile/app/shipping_fee.php
 Content-Type: application/json  
 
 {  
-    "goods_id":         // 商品ID
-    "goods_number":     // 商品数量
-    "county_id":        // 目的地区域
-    "shipping_address": // 目的地详细地址（可选）    
-    "goods_attrs": [        // 商品属性
-         {   
-            "id":         // 属性1编号, 即 'goods_attr_id' 
-            "name":       // 属性1名称
-            "value":      // 属性1选中的值
-         }，
-         {   
-            "id":         // 属性2编号, 即 'goods_attr_id' 
-            "name":       // 属性2名称
-            "value":      // 属性2选中的值
-         }，
-         ...
-     ]
+    "goods": [
+       {
+         "goods_id":         // 商品ID
+         "goods_number":     // 商品数量
+         "province_id":      // 省份ID
+         "city_id":          // 城市ID
+         "county_id":        // 县区ID
+         "goods_attrs": [        // 商品属性
+            {   
+               "id":         // 属性1编号, 即 'goods_attr_id' 
+               "name":       // 属性1名称
+               "value":      // 属性1选中的值
+            }，
+            {   
+               "id":         // 属性2编号, 即 'goods_attr_id' 
+               "name":       // 属性2名称
+               "value":      // 属性2选中的值
+            }，
+            ...
+          ]
+       },
+       ....
+    ] 
 } 
 
 回执：  
