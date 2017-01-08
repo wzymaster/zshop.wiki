@@ -489,7 +489,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  <待定>
+POST  https://58ronghe.com/mobile/app/add_orderline.php
 
 Content-Type: application/json  
 
