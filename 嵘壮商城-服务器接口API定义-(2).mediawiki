@@ -602,7 +602,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  http://www.zjzshsc.com/mobile/app/shipping_fee.php
+POST  https://www.58ronghe.com/mobile/app/shipping_fee.php
 
 Content-Type: application/json  
 
