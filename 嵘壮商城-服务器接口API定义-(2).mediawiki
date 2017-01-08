@@ -492,8 +492,12 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-DELETE  /users/:id/order/:order_sn 
+POST  /users/:id/order/:order_sn
 
+{
+    "order_status":   // 订单的状态,2 - 已取消, 4 - 退货
+                      // 目前仅支持 "2 - 已取消"
+}
 
 回执：
 
