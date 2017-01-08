@@ -641,10 +641,13 @@ HTTP 200 ACCEPTED
                      // "提交成功！"
     },
     "data": {
+       "shipping_total_fee":  // 运费总额
        "goods": [
          {
+            "goods_id":      // 商品ID
+            "shipping_id":   // 快递ID
             "shipping_name": // 快递名称
-            "shipping_fee":  // 运费总额
+            "shipping_fee":  // 单个商品运费
           },
           ...
        ]
