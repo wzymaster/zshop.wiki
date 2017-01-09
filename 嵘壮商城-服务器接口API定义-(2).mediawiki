@@ -584,7 +584,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/pay/validate_password
+POST  /users/:id/paycode/validate
 
 {
    "enc_password":  // MD5 encrypted 密码
@@ -740,7 +740,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-PUT  /users/:id/pay/password
+PUT  /users/:id/paycode
 
 Content-Type: application/json  
 
