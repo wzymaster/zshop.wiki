@@ -783,7 +783,7 @@ Content-Type: application/json
            "legal_name":       // 真实姓名
            "national_id":      // 身份证号
            "mobile_phone":    // 手机号码
-           "parent_user":     // 推荐人
+           "parent_user":     // 推荐人会员号
       }，     
       "bank": {     // 银行信息
            "account":          // 银行账号
@@ -823,7 +823,7 @@ Content-Type: application/json
               "os_ver":       // iOS 或者 android版本号
               "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
             }
-  "referrer_user_name":       // 推荐人会员号 (可选）
+  "parent_user":              // 推荐人会员号 (可选）
 
 }
 
@@ -927,7 +927,7 @@ HTTP_200_ACCEPTED
                             },
                             "address":         // 详细地址
                             "mobile_phone":    // 手机号码
-                            "parent_user":     // 分享人
+                            "parent_user":     // 推荐人会员号
                             'shop': {          // 如果是商户会员，此项不为空
                                  "admin":          // 联系人
                                  "region_id":      // 地区ID
