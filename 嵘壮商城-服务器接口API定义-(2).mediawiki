@@ -587,7 +587,7 @@ HTTP HEADER
 POST  /users/:id/paycode/check
 
 {
-   "enc_password":  // MD5 encrypted 密码
+   "enc_paycode":  // MD5 encrypted 密码
 }
 
 Content-Type: application/json  
@@ -745,8 +745,8 @@ PUT  /users/:id/paycode
 Content-Type: application/json  
 
 {  
-    "enc_current_password":   // MD5 现有密码
-    "enc_new_password":       // MD5 新密码
+    "enc_current_paycode":   // MD5 现有密码
+    "enc_new_paycode":       // MD5 新密码
 }  
 
 
