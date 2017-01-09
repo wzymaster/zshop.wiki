@@ -584,7 +584,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/paycode/validate
+POST  /users/:id/paycode/check
 
 {
    "enc_password":  // MD5 encrypted 密码
@@ -597,7 +597,7 @@ HTTP 202 ACCEPTED
 {  
   "status":  {
       "code":        // 如果成功，返回 0，否则返回 -1 
-      "message":     // "操作失败！" 或者 "操作成功！"
+      "message":     // "校验失败！" 或者 "校验成功！"
     },
     "data": {}
 } 
