@@ -779,17 +779,14 @@ PUT  /users/:id/profile
 Content-Type: application/json  
 
 {  
-      "basic": {     // 基本信息
-           "legal_name":       // 真实姓名
-           "national_id":      // 身份证号
-           "mobile_phone":    // 手机号码
-           "parent_user":     // 推荐人会员号
-      }，     
-      "bank": {     // 银行信息
-           "account":          // 银行账号
-           "name":             // 开户银行 
-           "branch":           // 开会分行银行全称
-      }
+      "legal_name":       // 真实姓名
+      "national_id":      // 身份证号
+      "mobile_phone":    // 手机号码
+      "parent_user":     // 推荐人会员号
+      "account":          // 银行账号
+      "name":             // 开户银行 
+      "branch":           // 开会分行银行全称
+}
 }  
 
 
