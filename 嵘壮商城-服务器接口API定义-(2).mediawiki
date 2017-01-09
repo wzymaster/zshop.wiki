@@ -787,7 +787,6 @@ Content-Type: application/json
       "name":             // 开户银行 
       "branch":           // 开会分行银行全称
 }
-}  
 
 
 回执：  
@@ -858,7 +857,7 @@ Content-Type: application/json
     "sex":                    // 用户性别
     "province":               // 省份
     "city":                   // 城市
-    "headimgurl":             // 用户头像url
+    "head_img_url":           // 用户头像url
 }  
 
 
