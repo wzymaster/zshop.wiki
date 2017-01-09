@@ -784,7 +784,7 @@ Content-Type: application/json
       "mobile_phone":    // 手机号码
       "parent_user":     // 推荐人会员号
       "bank_account":    // 银行账号
-      "open_bank":       // 开户银行 
+      "open_bank":       // 开户银行 , 1 - 农行， 3 - 建行 ， 6 - 民生银行
       "bank_name":       // 开会分行银行全称
 }
 
