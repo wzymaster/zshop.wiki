@@ -783,9 +783,9 @@ Content-Type: application/json
       "national_id":      // 身份证号
       "mobile_phone":    // 手机号码
       "parent_user":     // 推荐人会员号
-      "account":          // 银行账号
-      "name":             // 开户银行 
-      "branch":           // 开会分行银行全称
+      "bank_account":    // 银行账号
+      "open_bank":       // 开户银行 
+      "bank_name":       // 开会分行银行全称
 }
 
 
