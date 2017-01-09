@@ -407,6 +407,7 @@ HTTP 200 OK
           "user_money":       // 账户余额支付
           "pay_points":       // 账户积分支付
           "cash":             // 现金支付
+          "is_money":         // 是否线下现金支付
           "order_sum":        // 订单总额
           "order_charge":     // 订单服务费
           "shop_name":        // 商铺名称
