@@ -945,8 +945,8 @@ Content-Type: application/json
 
 {  
     "wxid":                   // 微信open ID (必填）
-    "parent_id":              // 推荐人的user_id，通过扫描推荐人二维码获取,
-                              // 若无推荐人，缺省为'0' (必填）
+    "parent_user":            // 推荐人的会员号，通过扫描推荐人二维码获取或手工输入,
+                              // 若无推荐人，则留空 (必填）
     "device": {     
               "app_ver":      // APP版本号
               "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS” (必填）
