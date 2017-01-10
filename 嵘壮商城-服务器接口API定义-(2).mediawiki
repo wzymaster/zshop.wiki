@@ -944,7 +944,7 @@ POST   /users/register/wechat
 Content-Type: application/json  
 
 {  
-    "wxch_openid":            // 微信open ID
+    "wxid":                   // 微信open ID
     "parent_id":              // 推荐人的user_id，通过扫描推荐人二维码获取
     "enc_password":           // MD5 加密后的密码，以微信授权后产生的access_token作为密码，并密文保存在本地
     "device": {     
@@ -953,11 +953,11 @@ Content-Type: application/json
               "os_ver":       // iOS 或者 android版本号
               "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
     } 
-    "nickname":               // 用户昵称
-    "sex":                    // 用户性别
-    "province":               // 省份
-    "city":                   // 城市
-    "head_img_url":           // 用户头像url
+    "nickname":               // 用户昵称(来自微信)
+    "sex":                    // 用户性别(来自微信)
+    "province":               // 省份(来自微信)
+    "city":                   // 城市(来自微信)
+    "head_img_url":           // 用户头像url(来自微信)
 }  
 
 
