@@ -1006,6 +1006,7 @@ HTTP 201 ACCEPTED
                      // "操作成功！"
     },
     "data": {
+        "user_id":   // 会员ID
         "token":     // 临时授权码
     }
 } 
