@@ -976,4 +976,65 @@ HTTP 201 ACCEPTED
     }
 } 
 
+==41. 会员登录(新) ==
 
+请求：
+
+POST   /users/login
+
+Content-Type: application/json
+
+{
+  "mobile_phone":          // 手机号 （必填)
+  "enc_password":          // 登录密码MD5加密后的密文 (必填)
+  "device": {     
+              "app_ver":      // APP版本号
+              "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS”
+              "os_ver":       // iOS 或者 android版本号
+              "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
+            }
+  "parent_user":              // 推荐人会员号 (可选）
+
+}
+
+回执：
+
+HTTP 201 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {
+        "token":     // 临时授权码
+    }
+} 
+
+
+==42. 会员退出(新) ==
+
+请求：
+
+POST   /users/logout
+
+Content-Type: application/json
+
+{
+   "user_id":           // 会员号 
+   "token":             // 临时授权码
+}
+
+回执：
+
+HTTP 201 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {}
+} 
