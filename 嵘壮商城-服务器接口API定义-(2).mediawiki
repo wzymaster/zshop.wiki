@@ -931,7 +931,7 @@ HTTP 201 ACCEPTED
 
 ==40. 新会员登录注册(微信) ==
 
-** 微信号登录注册成功并回调后，调用此函数进行注册，之后再调用统一的“用户登录”接口
+** 根据提供的微信OpenID, 注册新会员或者返回已有的会员信息。本调用返回后，使用统一的“用户登录”接口获取token和user_id
 
 请求：
 
@@ -939,7 +939,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST   /users/register/wechat
+POST   /users/oauth/wechat
 
 Content-Type: application/json  
 
@@ -972,8 +972,8 @@ HTTP 201 ACCEPTED
                      // "操作成功！"
     },
     "data": {
-       "user_name":   // 创建的会员名
        "user_id":     // 创建的会员ID
+       "token":       // 临时授权码
     }
 } 
 
