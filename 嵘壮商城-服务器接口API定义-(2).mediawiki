@@ -899,7 +899,7 @@ POST   /users/register
 Content-Type: application/json
 
 {
-  "mobile_phone":          // 手机号 （必填)
+  "mobile_phone":          // 手机号即会员号 （必填)
   "enc_password":          // 登录密码MD5加密后的密文 (必填)
   "device": {     
               "app_ver":      // APP版本号
@@ -985,16 +985,14 @@ POST   /users/login
 Content-Type: application/json
 
 {
-  "mobile_phone":          // 手机号 （必填)
+  "user_name":             // 会员号（必填)
   "enc_password":          // 登录密码MD5加密后的密文 (必填)
   "device": {     
-              "app_ver":      // APP版本号
+              "app_ver":         // APP版本号
               "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS”
-              "os_ver":       // iOS 或者 android版本号
-              "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
+              "os_ver":          // iOS 或者 android版本号
+              "location":        // 登录时的经纬度， 比如 "90.091, -120.123"
             }
-  "parent_user":              // 推荐人会员号 (可选）
-
 }
 
 回执：
