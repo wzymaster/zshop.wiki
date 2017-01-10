@@ -891,7 +891,7 @@ HTTP_200_ACCEPTED
       }
 } 
 
-==39. 新会员注册 ==
+==39. 新会员注册（手机) ==
 请求：
 
 POST   /users/register
@@ -923,6 +923,7 @@ HTTP 201 ACCEPTED
     },
     "data": {
        "user_id":     // 创建的会员ID
+       "user_name"：  // 会员号
     }
 } 
 
