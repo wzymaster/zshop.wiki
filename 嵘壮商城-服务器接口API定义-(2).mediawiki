@@ -744,7 +744,7 @@ PUT  /users/:id/paycode
 Content-Type: application/json  
 
 {  
-    "enc_current_paycode":   // MD5 现有密码
+    "enc_current_paycode":   // MD5 现有密码, 注： 可为空如果尚未设置
     "enc_new_paycode":       // MD5 新密码
 }  
 
