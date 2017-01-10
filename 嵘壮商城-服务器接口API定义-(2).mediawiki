@@ -763,9 +763,7 @@ HTTP 200 ACCEPTED
 } 
 
 
-==36. 用户个人信息变更 ==
-
-** 本接口支持各种个人信息更新，包括银行账号，身份证号，姓名，手机号，推荐人等
+==36. 用户实名认证信息修改 ==
 
 请求：
 
@@ -773,18 +771,16 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-PUT  /users/:id/profile
+POST  /users/:id/profile/certification
 
 Content-Type: application/json  
 
 {  
       "legal_name":       // 真实姓名
       "national_id":      // 身份证号
-      "mobile_phone":    // 手机号码
-      "parent_user":     // 推荐人会员号
-      "bank_account":    // 银行账号
-      "open_bank":       // 开户银行 , 1 - 农行， 3 - 建行 ， 6 - 民生银行
-      "bank_name":       // 开会分行银行全称
+      "bank_account":     // 银行账号
+      "open_bank":        // 开户银行 , 1 - 农行， 3 - 建行 ， 6 - 民生银行
+      "bank_name":        // 开会分行全称
 }
 
 
@@ -802,7 +798,40 @@ HTTP 200 ACCEPTED
 } 
 
 
-==37. 用户注册 ==
+==37. 用户手机信息更改 ==
+
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/profile/mobile
+
+Content-Type: application/json  
+
+{  
+   "enc_password":   // MD5 登录密码 
+   "mobile_phone":   // 新手机号
+}
+
+
+回执：  
+
+HTTP 200 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {}
+} 
+
+
+
+==38. 用户注册 ==
 请求：
 
 POST   /admin/register
@@ -828,7 +857,7 @@ HTTP_200_ACCEPTED
 
 
 
-==38. 用户登录注册(微信) ==
+==39. 用户登录注册(微信) ==
 
 ** 微信号登录注册成功并回调后，调用此函数进行注册，之后再调用统一的“用户登录”接口
 
@@ -876,7 +905,7 @@ HTTP 200 ACCEPTED
     }
 } 
 
-==39. 用户个人信息查询 ==
+==40. 用户个人信息查询 ==
 
 请求：
 
