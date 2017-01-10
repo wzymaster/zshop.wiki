@@ -944,11 +944,12 @@ POST   /users/oauth/wechat
 Content-Type: application/json  
 
 {  
-    "wxid":                   // 微信open ID
-    "parent_id":              // 推荐人的user_id，通过扫描推荐人二维码获取
+    "wxid":                   // 微信open ID (必填）
+    "parent_id":              // 推荐人的user_id，通过扫描推荐人二维码获取,
+                              // 若无推荐人，缺省为'0' (必填）
     "device": {     
               "app_ver":      // APP版本号
-              "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS”
+              "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS” (必填）
               "os_ver":       // iOS 或者 android版本号
               "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
     } 
