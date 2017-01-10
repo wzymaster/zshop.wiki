@@ -1020,7 +1020,7 @@ POST   /users/logout
 Content-Type: application/json
 
 {
-   "user_id":           // 会员号 
+   "user_name":         // 会员号 
    "token":             // 临时授权码
 }
 
