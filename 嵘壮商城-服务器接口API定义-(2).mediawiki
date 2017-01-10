@@ -779,8 +779,7 @@ Content-Type: application/json
       "legal_name":       // 真实姓名
       "national_id":      // 身份证号
       "bank_account":     // 银行账号
-      "open_bank":        // 开户银行 , 1 - 农行， 3 - 建行 ， 6 - 民生银行
-      "bank_name":        // 开会分行全称
+      "bank_name":        // 开会分行全称(选填)
 }
 
 
