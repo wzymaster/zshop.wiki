@@ -946,7 +946,6 @@ Content-Type: application/json
 {  
     "wxid":                   // 微信open ID
     "parent_id":              // 推荐人的user_id，通过扫描推荐人二维码获取
-    "enc_password":           // MD5 加密后的密码，以微信授权后产生的access_token作为密码，并密文保存在本地
     "device": {     
               "app_ver":      // APP版本号
               "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS”
