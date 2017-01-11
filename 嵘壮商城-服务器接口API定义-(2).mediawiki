@@ -954,12 +954,11 @@ Content-Type: application/json
               "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
     } 
     "nickname":               // 用户昵称(来自微信)
-    "lang":                   // 语言(来自微信)
     "sex":                    // 用户性别(来自微信)
     "country":                // 国家(来自微信)
     "province":               // 省份(来自微信)
     "city":                   // 城市(来自微信)
-    "head_img_url":           // 用户头像url(来自微信)
+    "headimgurl":             // 用户头像url(来自微信)
 }  
 
 
@@ -975,6 +974,7 @@ HTTP 201 ACCEPTED
     },
     "data": {
        "user_id":     // 创建的会员ID
+       "user_name":   // 创建的会员号
        "token":       // 临时授权码
     }
 } 
