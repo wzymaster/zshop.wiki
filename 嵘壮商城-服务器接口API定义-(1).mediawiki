@@ -326,7 +326,7 @@ HTTP 200 OK
 
 
 
-==8.产品详情==
+==8a.单个产品详情==
 
 请求：
 
@@ -371,6 +371,66 @@ HTTP 200 OK
             "desc":            // 产品详情
                                // H5展示的源代码
                               // 需要装载到移动端webview的 <html> <body> ... </body></html>中
+    }
+}
+
+
+==8b.批量产品详情==
+
+请求：
+
+POST  /goods/bulk_details
+
+** id 代表产品ID
+
+{
+   "goods_ids":  [ ]  // 商品ID数组
+}
+
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+       goods_details: [
+         {
+             "goods_id":              // 产品ID   
+             "goods_sn":              // 产品序列号
+             "goods_name":            // 产品名称
+             "goods_numbers":         // 产品库存
+             "market_price ":   // 市场售价
+             "price":           // 售价
+             "brand_name":      // 商品品牌名称
+             "thumbs": [
+             { img_url:        // 缩略图1 }，
+             { img_url:        // 缩略图2 }，
+             ...
+             ],
+            "attrs": [         
+                      {
+                         "id":         // 属性编号
+                         "name":       // 属性名称
+                         "values": [
+                           {    "value":  // 候选属性名1 }，
+                           {    "value":  // 候选属性名2 }，
+                           {    "value":  // 候选属性名3 }，
+                           ...
+                         ]
+                      }     
+            ],
+            "desc":            // 产品详情
+                               // H5展示的源代码
+                              // 需要装载到移动端webview的 <html> <body> ... </body></html>中
+        }
+        ...
+      ]   
     }
 }
 
