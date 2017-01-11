@@ -309,7 +309,7 @@ HTTP 200 OK
           "consignee":        // 收货人的姓名
           "province_id":      // 收货人的省份
           "city_id":          // 收货人的城市
-          "district_id":      // 收货人的地区
+          "county_id":        // 收货人的地区
           "address":          // 收货人的详细地址
           "zipcode":          // 收货人的邮编
           "tel":              // 收货人的电话
