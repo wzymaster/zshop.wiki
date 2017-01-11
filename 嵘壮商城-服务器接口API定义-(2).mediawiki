@@ -461,8 +461,6 @@ POST  /users/:id/order/new
     ],
     "pay_points":       // 账号积分支付额
     "user_money":       // 账号余额支付额
-    "wechat_money":     // 微信APP支付额
-    "alipay_money":     // 支付宝支付额（目前总是0）
 }
 
 
