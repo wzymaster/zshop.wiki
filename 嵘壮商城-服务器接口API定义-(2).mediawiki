@@ -496,9 +496,10 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/order/:order_sn
+POST  /users/:id/order/status
 
 {
+    "order_sn":       // 订单号
     "order_status":   // 订单的状态,2 - 已取消, 4 - 退货
                       // 目前仅支持 "2 - 已取消"
 }
@@ -525,11 +526,12 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/order/:order_sn
+POST  /users/:id/order/shipping
 
 {
+    "order_sn":          // 订单号
     "shipping_status":   // 订单的状态,,2 - 已收货,4 - 退货
-                      // 目前仅支持 "2 - 已收货"
+                         // 目前仅支持 "2 - 已收货"
 }
 
 回执：
