@@ -1034,6 +1034,7 @@ HTTP 201 ACCEPTED
        "user_id":     // 创建的会员ID
        "user_name":   // 创建的会员号
        "token":       // 临时授权码
+       "input_parent_user":   // 是否需要提示输入推荐人， 0 - 无需， 1 - 需要
     }
 } 
 
