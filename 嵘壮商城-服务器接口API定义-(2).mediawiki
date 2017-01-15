@@ -520,7 +520,48 @@ HTTP 201 OK
     }
 }
 
-==29c.会员线上订单取消==
+
+==29c.会员APP中发起充值==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/order/recharge
+
+{
+   "pay_method":    // 支付方式， 1 - 微信APP支付， 2 - 支付宝APP支付， 3 - 银行卡支付
+   "pay_amount":    // 充值支付金额
+}
+
+回执：
+
+HTTP 201 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {
+       "wechat_payment": {
+            "trade_type":    // 交易类型
+            "prepaid_id":    // 预支付交易会话标识
+            "appid":         // 公众账号ID    
+            "mch_id":        // 商户号
+            "nonce_str":     // 随机字符串
+            "sign":          // 签名
+        },
+        "ali_payment": {},
+        "bank_payment": {],
+    }
+}
+
+
+==29d.会员线上订单取消==
 
 请求：
 
