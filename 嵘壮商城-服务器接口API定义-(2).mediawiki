@@ -856,7 +856,7 @@ HTTP 200 ACCEPTED
 
 
 
-==37. 会员手机信息更改 ==
+==37a. 会员手机信息更改 ==
 
 请求：
 
@@ -871,6 +871,42 @@ Content-Type: application/json
 {  
    "enc_password":   // MD5 登录密码 
    "mobile_phone":   // 新手机号
+}
+
+
+回执：  
+
+HTTP 200 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {}
+} 
+
+==37b. 会员基本信息更改 ==
+
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/profile
+
+Content-Type: application/json  
+
+{  
+       "region": {         // 所在区域 （选填）
+            "province_id": // 省份ID
+            "city_id":     // 城市ID
+            "county_id":   // 地区ID
+        },
+        "address":         // 详细地址 （选填）
+        "parent_user":     // 推荐人会员号 （仅限创建时修改一次）
 }
 
 
