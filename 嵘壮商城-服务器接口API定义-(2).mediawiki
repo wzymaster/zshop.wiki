@@ -521,7 +521,7 @@ HTTP 201 OK
 }
 
 
-==29c.会员APP中发起充值==
+==29c.会员APP中提交充值并发起支付==
 
 请求：
 
@@ -532,8 +532,8 @@ HTTP Header 包含：
 POST  /users/:id/order/recharge
 
 {
-   "pay_method":    // 支付方式， 1 - 微信APP支付， 2 - 支付宝APP支付， 3 - 银行卡支付
-   "pay_amount":    // 充值支付金额
+   "recharge_method":    // 支付方式， 1 - 微信APP支付， 2 - 支付宝APP支付， 3 - 银行卡支付
+   "recharge_amount":    // 充值支付金额
 }
 
 回执：
@@ -547,6 +547,7 @@ HTTP 201 OK
                       // "操作成功！"
     },
     "data": {
+       "order_sn":           // 充值订单号
        "wechat_payment": {
             "trade_type":    // 交易类型
             "prepaid_id":    // 预支付交易会话标识
