@@ -28,10 +28,9 @@ HTTP 200 OK
     "data": { 
             "slides":  [
                 {
-                    "id":       // 轮播编号
-                    "name":     // 轮播名称
-                    "img_url":  // 轮播图片url
-                    "url":      // 轮播图片对应的H5页面
+                    "id":         // 轮播编号
+                    "name":       // 轮播名称
+                    "image_url":  // 轮播图片url
                 },
                 ...
              ]
