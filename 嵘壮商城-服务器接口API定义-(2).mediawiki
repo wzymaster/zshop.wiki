@@ -370,9 +370,6 @@ HTTP 200 OK
           "order_sn":         // 订单号
           "state":            // 订单状态, 1 - 完成， 0 - 未完成
           "add_time":         // 订单生成时间
-          "user_money":       // 账户余额支付
-          "pay_points":       // 账户积分支付
-          "cash":             // 现金支付
           "is_money":         // 是否线下现金支付
           "order_sum":        // 订单总额
           "shop_name":        // 商铺名称
@@ -406,7 +403,7 @@ HTTP 200 OK
                       // "操作成功！"
     },
     "data": {
-          "order_state":      // 订单状态, 1 - 完成， 0 - 未完成
+          "state":      // 订单状态, 1 - 完成， 0 - 未完成
           "add_time":         // 订单生成时间
           "user_money":       // 账户余额支付
           "pay_points":       // 账户积分支付
@@ -420,10 +417,10 @@ HTTP 200 OK
             {
               "category":   // 商品种类
               "barcode":    // 商品条码
-              "name":      // 商品名称
-              "price":     // 商品单价
-              "unit":      // 商品数量
-              "note":      // 商品备注
+              "name":       // 商品名称
+              "price":      // 商品单价
+              "unit":       // 商品数量
+              "note":       // 商品备注
             }
             ...
            ]
