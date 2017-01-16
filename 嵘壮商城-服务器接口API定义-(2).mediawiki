@@ -414,7 +414,7 @@ HTTP 200 OK
           "order_charge":     // 订单服务费
           "shop_name":        // 商铺名称
           "county_name":      // 归属区域名称
-          "goods":  [
+          "products":  [
             {
               "category":   // 商品种类
               "barcode":    // 商品条码
