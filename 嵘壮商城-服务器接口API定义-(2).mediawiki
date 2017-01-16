@@ -1090,7 +1090,7 @@ Content-Type: application/json
               "location":     // 登录时的经纬度， 比如 "90.091, -120.123"
     } 
     "nickname":               // 用户昵称(来自微信)
-    "sex":                    // 用户性别(来自微信)
+    "sex":                    // 用户性别(来自微信)， 0 - 女性， 1 - 男性
     "country":                // 国家(来自微信)
     "province":               // 省份(来自微信)
     "city":                   // 城市(来自微信)
