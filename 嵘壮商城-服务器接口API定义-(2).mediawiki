@@ -622,10 +622,9 @@ HTTP 200 OK
 }
 
 
-==32. 线下订单(商户)创建提交(新)==
+==32. 线下订单(商户)创建提交(huluwa) ==   
 
-* 请注意注释中有关数据的描述，服务接口将只做定义好的操作
-
+* 请注意注释中有关数据的描述，于ecs_orderline_info表中创建新的记录，并初始化state的状态为0，__不__进行任何积分，积分点，帮扶等计算
 
 请求：
 
@@ -642,13 +641,13 @@ Content-Type: application/json
     "installation_id":  //APP安装标识
     "products": [       // 商品详细清单
            {
-              "category":  // 商品种类  
-              "barcode":   // 商品条码
-                           // （以上二选一）
-              "name":      // 商品名称 （可选）
+              "category":  // 商品种类 - 对应ecs_orderline_goods.goods_category
+              "barcode":   // 商品条码 - 对应ecs_orderline_goods.barcode
+                           // （商品种类 or 商品条码 二选一）
+              "name":      // 商品名称 - 对应ecs_orderline_goods.goods_name
               "price":     // 商品单价
               "unit":      // 商品数量
-              "note":      // 商品备注  （可选）
+              "note":      // 商品备注  （可选）- 对应ecs_orderline_goods.order_desc
            }
            ...
      ],
@@ -679,37 +678,9 @@ HTTP 202 ACCEPTED
    }
 } 
 
+==33. 线下订单用户完成支付(huluwa)==
 
-==33. 会员支付密码的校验 ==
-
-请求
-
-HTTP HEADER   
-
-'AUTH-TOKEN: {token}'
-
-POST  /users/:id/paycode/check
-
-{
-   "enc_paycode":  // MD5 encrypted 密码
-}
-
-Content-Type: application/json  
-
-HTTP 202 ACCEPTED  
-
-{  
-  "status":  {
-      "code":        // 如果成功，返回 0，否则返回 -1 
-      "message":     // "校验失败！" 或者 "校验成功！"
-    },
-    "data": {}
-} 
-
-
-==34. 线下订单用户完成支付(新)==
-
-* 请注意注释中有关数据的描述，服务接口将只做定义好的操作
+* 请注意注释中有关数据的描述，根据支付结果，设置ecs_orderline_info.state的状态，并进行相关的积分，帮扶等后台计算
 
 请求：
 
@@ -717,13 +688,15 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-PUT  /users/:id/orderline/:order_sn
+POST  https://58ronghe.com/mobile/app/complete_orderline.php
 
 Content-Type: application/json  
 
 {  
     "state":      // 支付完成状态， 0 - 未完成，1 - 完成支付， 2 - 支付失败
 }  
+
+
 
 回执：  
 
@@ -738,7 +711,8 @@ HTTP 200 ACCEPTED
     "data": {}
 } 
 
-==35. 运费结算 ==
+
+==34. 运费结算(huluwa)==
 
 请求：
 
@@ -797,6 +771,33 @@ HTTP 200 ACCEPTED
        ]
     }
 } 
+
+==35. 会员支付密码的校验 ==
+
+请求
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/paycode/check
+
+{
+   "enc_paycode":  // MD5 encrypted 密码
+}
+
+Content-Type: application/json  
+
+HTTP 202 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "校验失败！" 或者 "校验成功！"
+    },
+    "data": {}
+} 
+
 
 
 ==36. 会员密码变更 ==
