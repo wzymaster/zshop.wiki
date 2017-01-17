@@ -633,6 +633,7 @@ POST  https://58ronghe.com/mobile/app/add_orderline.php
 Content-Type: application/json  
 
 {  
+    "user_id":          // 商户ID
     "installation_id":  //APP安装标识
     "products": [       // 商品详细清单
            {
