@@ -4,5 +4,346 @@
 *最近更新: 2017年1月16日 
 
 
-** 此文档是嵘壮商城-服务器API接口说明文档(3)，是之前版本众商汇提供的API接口的升级和微调 
-   
+** 此文档是嵘壮商城-服务器API接口说明文档(3)，是之前版本众商汇提供的商家以及代理商API接口的升级和微调 
+
+==3. 商户-会员查询(旧)==
+请求：
+
+HTTP HEADER  
+  
+'AUTH-TOKEN: {token}'
+
+POST  /admin/user
+
+{
+   "request_user_id":    // 发起查询的会员号
+    "user_name":         // 需要查询的会员号
+}
+
+回执：
+
+HTTP_202_ACCEPTED  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，
+                      // 否则返回 -1, 未找到会员
+                      //         -2， 会员权限不够 
+       "message":     // 如果返回 '-1'， "会员未发现！"
+                      // 如果返回 '-2'， "会员权限不够！"
+    }，
+    "data": {
+             "user_name":      // 会员昵称
+             "name":     // 真实姓名
+             "user_money":   // 账户余额
+             "pay_points":    // 账户积分
+      }
+}
+
+==4. 商户-业绩查询==  
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /shops/:id/orders
+
+{
+    "start_time":          //  查询起始时间 "YYYY-MM-DD"
+    "end_time":            //  查询结束时间 "YYYY-MM-DD"
+}
+
+
+回执：
+
+HTTP_202_ACCEPTED  
+
+{ 
+   "status":  {
+        "code":        // 如果成功，返回 0，否则返回 -1 
+        "message":     // "提交失败" 或者
+                       // "提交成功！" 或者 其他信息
+    },
+    "data": {
+             "shop_id":      // 商户号
+             "orders_count":     // 订单数
+             "orders_sum":       // 订单总额
+             "orders": [
+                 { 
+                    "user_id":    // 会员号
+                    "order_sn":   // 订单编号
+                    "add_time":   // 下单时间
+                    "sum":        // 订单总额
+                    "pay_method": // 支付方式
+                    "status":     // 订单状态
+                  }
+               ...
+             ]
+      }
+}
+
+
+==5. 商户-线下订单提交(旧)==
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /shops/:id/order/new
+
+Content-Type: application/json  
+
+{  
+    "installation_id":  //APP安装标识
+    "user_name":       // 会员名
+    "shop_id":       // 商户号
+    "products": [    // 商品详细清单
+           {
+              "name":      // 商品名称
+              "price":     // 商品单价
+              "unit":      // 商品数量
+              "note":      // 商品备注
+           }
+           ...
+     ]
+     "pay_points":         // 积分支付
+     "user_money":         // 余额支付 
+     "order_sum":          // 交易总额 
+     "pay_type":           // 营销模式
+                           // 1 - 10%, 2 - 20%, 3- 30%
+     "is_money":           // 现金交易
+                           // 1 - 选中， 0 - 未选
+}  
+
+回执：  
+
+HTTP 202 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "余额不足，请充值后重试！" 或者
+                     // "提交成功！"
+    },
+    "data": {}
+} 
+
+
+==6. 商家类型查询==
+请求：
+
+GET  /metadata/categories
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+            "categories":  [
+                {
+                    "id":         // 商家种类号
+                    "name":       // 商家种类名称 
+                }
+                ...
+             ]
+     }  
+}
+
+==7. 地域查询==
+请求：
+
+GET  /metadata/regions
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+            "regions":  [
+                {
+                    "region_id":       // 地区号
+                    "parent_id":       // 上一级地区号（省，市)
+                    "region_name":     // 地区名字
+                    "region_type":     // 是否非国家地区类型
+                                       // false if region_id = 1
+                                       // true if others
+                    "agency_id":       
+                }
+                ...
+             ]
+     }  
+}
+
+==8. 代理商-商户列表查询==
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /agencies/:id/shops
+
+{
+    "start_time":          //  查询起始时间 "YYYY-MM-DD"
+    "end_time":            //  查询结束时间 "YYYY-MM-DD"
+}
+
+
+回执：
+
+HTTP 200 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": { 
+            "agency_id":       // 代理商号
+            "shops_count":     // 商户总数
+            "shops":  [
+                {
+                    "user_id":         // 会员号
+                    "shop_name":       // 商户名称 
+                    "apply_datetime":  // 申请时间
+                    "audit_datetime":  // 审核时间
+                    "audit_state":     // 审核状态
+                }
+                ...
+             ]
+     }  
+}
+
+
+==9. 代理商-业绩订单查询==
+请求：
+
+HTTP HEADER中包含   
+
+'AUTH-TOKEN: {token}'
+
+POST  /agencies/:id/orders 
+
+{
+    "start_time":          //  查询起始时间 "YYYY-MM-DD"
+    "end_time":            //  查询结束时间 "YYYY-MM-DD"
+}
+
+
+回执:
+
+HTTP 202 ACCEPTED  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": {
+        "agency_id":        // 代理商号
+        "orders_count":     // 订单总数
+        "orders_sum":       // 订单总额
+        "orders":  [
+            {
+                "series_no":          // 订单号
+                "add_time":           // 订单时间
+                "sum":                // 订单金额
+                "user_name":          // 购买会员
+                "shop_name":          // 店铺名称
+                "state":              // 订单状态
+            }
+            ...
+         ]
+    }
+}  
+
+==10. 代理商-大订单查询==
+请求：
+
+HTTP HEADER中包含   
+
+'AUTH-TOKEN: {token}'
+
+POST  /agencies/:id/large_orders 
+
+{
+    "start_time":          //  查询起始时间 "YYYY-MM-DD"
+    "end_time":            //  查询结束时间 "YYYY-MM-DD"
+}
+
+
+回执:
+
+HTTP 200 ACCEPTED  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": {
+        "agency_id":        // 代理商号
+        "orders_count":     // 大订单总数
+        "orders_sum":       // 大订单总额
+        "orders":  [
+            {
+                "series_no":          // 订单号
+                "add_time":           // 订单时间
+                "sum":                // 订单金额
+                "shop_name":          // 店铺名称
+                "state":              // 订单状态
+            }
+            ...
+         ]
+    }
+}
+
+==11. 代理商-大订单审核==
+请求：
+
+HTTP HEADER中包含   
+
+'AUTH-TOKEN: {token}'
+
+POST  /agencies/:id/large_order/audit 
+
+{
+    "installation_id":          // APP安装唯一标识           
+    "order": {
+                "series_no":          // 订单号
+                "state":              // 订单状态
+                                      // 0 - 交易取消， 1 - 交易成功
+                                      // 2 - 区域代理审核， 3 - 系统审核， 4 - 区域审核驳回， 5 - 系统审核驳回
+    }
+}
+
+
+回执:
+
+HTTP 200 ACCEPTED  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {}
+}  
