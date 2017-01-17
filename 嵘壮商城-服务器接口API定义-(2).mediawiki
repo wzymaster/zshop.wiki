@@ -322,7 +322,8 @@ HTTP 200 OK
           "order_amount":     // 应付款金额
           "integral_money":   // 使用积分金额
           "confirm_time":     // 订单确认时间
-          "pay_time":         // 订单支付时间       
+          "pay_time":         // 订单支付时间
+          "postscript":       // 买家留言       
            "goods":  [
             {
                "goods_id":           // 商品ID
