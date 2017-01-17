@@ -6,14 +6,14 @@
 
 ** 此文档是嵘壮商城-服务器API接口说明文档(3)，是之前版本众商汇提供的商家以及代理商API接口的升级和微调 
 
-==4. 商户线下订单业绩查询==  
+==1. 商户订单业绩查询(线下)==  
 请求：
 
 HTTP HEADER   
 
 'AUTH-TOKEN: {token}'
 
-POST  /shops/:id/orders
+POST  /shops/:id/orderlines
 
 {
     "start_time":          //  查询起始时间 "YYYY-MM-DD"
@@ -156,7 +156,7 @@ HTTP HEADER中包含
 
 'AUTH-TOKEN: {token}'
 
-POST  /agencies/:id/orders 
+POST  /agencies/:id/orderlines 
 
 {
     "start_time":          //  查询起始时间 "YYYY-MM-DD"
@@ -199,7 +199,7 @@ HTTP HEADER中包含
 
 'AUTH-TOKEN: {token}'
 
-POST  /agencies/:id/large_orders 
+POST  /agencies/:id/large_orderlines 
 
 {
     "start_time":          //  查询起始时间 "YYYY-MM-DD"
@@ -241,7 +241,7 @@ HTTP HEADER中包含
 
 'AUTH-TOKEN: {token}'
 
-POST  /agencies/:id/large_order/audit 
+POST  /agencies/:id/large_orderlines/audit 
 
 {
     "installation_id":          // APP安装唯一标识           
