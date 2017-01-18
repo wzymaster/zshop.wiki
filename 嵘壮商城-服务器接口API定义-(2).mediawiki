@@ -693,6 +693,7 @@ POST  https://58ronghe.com/mobile/app/complete_orderline.php
 Content-Type: application/json  
 
 {  
+    "order_sn":    // 线下订单号
     "state":      // 支付完成状态， 0 - 未完成，1 - 完成支付， 2 - 支付失败
 }  
 
