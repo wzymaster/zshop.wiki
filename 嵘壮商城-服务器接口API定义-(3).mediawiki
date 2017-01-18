@@ -42,7 +42,7 @@ HTTP_202_ACCEPTED
                     "add_time":   // 下单时间
                     "sum":        // 订单总额
                     "pay_method": // 支付方式
-                    "status":     // 订单状态
+                    "state":      // 订单状态, 0 - 未完成 ， 1 - 完成 
                   }
                ...
              ]
