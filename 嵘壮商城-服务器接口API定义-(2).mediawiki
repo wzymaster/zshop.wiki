@@ -1116,7 +1116,7 @@ HTTP 201 ACCEPTED
        "user_name":   // 创建的会员号
        "token":       // 临时授权码
        "input_parent_user":   // 是否需要提示输入推荐人， 0 - 无需， 1 - 需要
-       "qr_base64":           //  微信推广二维码base64字符串
+       "encoded_qr":           //  微信推广二维码base64字符串
 
     }
 } 
@@ -1153,7 +1153,7 @@ HTTP 201 ACCEPTED
     "data": {
         "user_id":   // 会员ID
         "token":     // 临时授权码
-        "qr_base64":       //  微信推广二维码base64字符串
+        "encoded_qr":       //  微信推广二维码base64字符串
     }
 } 
 
