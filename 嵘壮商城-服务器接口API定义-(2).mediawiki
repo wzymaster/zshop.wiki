@@ -1009,7 +1009,6 @@ HTTP_200_ACCEPTED
                "pay_points":       // 积分余额
                "user_money":       // 账户余额
                "sum_money":       //  积分点
-               "qr_base64":       //  微信推广二维码base64字符串
                "region": {         // 所在区域
                     "province_id": // 省份ID
                     "city_id":     // 城市ID
@@ -1117,6 +1116,8 @@ HTTP 201 ACCEPTED
        "user_name":   // 创建的会员号
        "token":       // 临时授权码
        "input_parent_user":   // 是否需要提示输入推荐人， 0 - 无需， 1 - 需要
+       "qr_base64":           //  微信推广二维码base64字符串
+
     }
 } 
 
@@ -1152,6 +1153,7 @@ HTTP 201 ACCEPTED
     "data": {
         "user_id":   // 会员ID
         "token":     // 临时授权码
+        "qr_base64":       //  微信推广二维码base64字符串
     }
 } 
 
