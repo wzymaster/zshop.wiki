@@ -180,7 +180,7 @@ HTTP 202 ACCEPTED
         "orders_sum":       // 订单总额
         "orderlines":  [
             {
-                "series_no":          // 订单号
+                "order_sn":           // 订单号
                 "add_time":           // 订单时间
                 "sum":                // 订单金额
                 "user_name":          // 购买会员
@@ -223,7 +223,7 @@ HTTP 200 ACCEPTED
         "orders_sum":       // 大订单总额
         "orderlines":  [
             {
-                "series_no":          // 订单号
+                "order_sn":           // 订单号
                 "add_time":           // 订单时间
                 "sum":                // 订单金额
                 "shop_name":          // 店铺名称
@@ -245,8 +245,8 @@ POST  /agencies/:id/large_orderlines/audit
 
 {
     "installation_id":          // APP安装唯一标识           
-    "order": {
-                "series_no":          // 订单号
+    "orderline": {
+                "order_sn":           // 订单号
                 "state":              // 订单状态
                                       // 0 - 交易取消， 1 - 交易成功
                                       // 2 - 区域代理审核， 3 - 系统审核， 4 - 区域审核驳回， 5 - 系统审核驳回
