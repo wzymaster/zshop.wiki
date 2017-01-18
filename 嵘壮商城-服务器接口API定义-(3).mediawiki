@@ -227,6 +227,7 @@ HTTP 200 ACCEPTED
                 "add_time":           // 订单时间
                 "sum":                // 订单金额
                 "shop_name":          // 店铺名称
+                "user_name":          // 会员号
                 "state":              // 订单状态
             }
             ...
