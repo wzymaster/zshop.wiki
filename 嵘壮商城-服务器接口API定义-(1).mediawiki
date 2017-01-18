@@ -434,7 +434,7 @@ HTTP 200 OK
                     "shop_name":       // 商户名称
                     "address":         // 商户地址
                     "category_id":     // 业务类型ID
-                    "img_url":         // 商家门头照片
+                    "img_url":       // 商家门头照片
                 },
                 ...
              ]
