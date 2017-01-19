@@ -675,6 +675,7 @@ HTTP 202 ACCEPTED
     },
     "data": {
       "order_sn":    // 生成线下订单号
+      "order_sum":   // 交易总金额
    }
 } 
 
