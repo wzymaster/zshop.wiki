@@ -15,8 +15,8 @@ HTTP HEADER
 
 POST  /shops/:id/orderlines?offset=xxx&limit=yyy
 
-** limit 代表本次返回的数量,缺省值为50,最大100
-** offset 代表起始偏移，缺省值为0
+** limit 代表本次返回的数量,缺省值为50,最大100 
+** offset 代表起始偏移，缺省值为0 
 
 {
     "start_time":          //  查询起始时间 "YYYY-MM-DD"
