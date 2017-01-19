@@ -29,6 +29,7 @@ HTTP 200 OK
             "slides":  [
                 {
                     "id":         // 轮播编号
+                    "seq_id"      // 轮播序号
                     "name":       // 轮播名称
                     "image_url":  // 轮播图片url
                 },
