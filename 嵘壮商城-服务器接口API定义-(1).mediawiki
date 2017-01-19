@@ -13,7 +13,7 @@
 
 请求：
 
-GET  /mainshows
+GET  /flashes
 
 回执：
 
@@ -26,7 +26,7 @@ HTTP 200 OK
                       // "查询成功！"
     },
     "data": { 
-            "slides":  [
+            "flashes":  [
                 {
                     "id":         // 轮播编号
                     "seq_id"      // 轮播序号
