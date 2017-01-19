@@ -15,7 +15,7 @@ HTTP HEADER
 
 POST  /shops/:id/orderlines?offset=xxx&limit=yyy
 
-** limit 代表本次返回的数量,缺省值为50,最大100 
+** limit 代表本次返回的数量,缺省值为30,最大60 
 ** offset 代表起始偏移，缺省值为0 
 
 {
@@ -211,7 +211,7 @@ HTTP HEADER中包含
 
 POST  /agencies/:id/orderlines?limit=xxx&offset=yyy
 
-** limit 代表本次返回的数量,缺省值为50,最大100
+** limit 代表本次返回的数量,缺省值为30,最大60
 ** offset 代表起始偏移，缺省值为0
 
 {
