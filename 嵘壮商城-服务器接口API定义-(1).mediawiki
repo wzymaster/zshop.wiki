@@ -31,7 +31,8 @@ HTTP 200 OK
                     "id":         // 轮播编号
                     "seq_id"      // 轮播序号
                     "name":       // 轮播名称
-                    "thum_url":  // 轮播图片url
+                    "thum_url":   // 轮播图片url
+                    "herf_url":   // 点击图片后的跳转链接 
                 },
                 ...
              ]
