@@ -722,7 +722,7 @@ Content-Type: application/json
     "user_id":     // 会员ID
     "order_sn":    // 线下订单号
     "order_sum":   // 交易总额
-    "state":       // 支付完成状态， 0 - 未完成，1 - 完成支付， 2 - 支付失败
+    "state":       // 更新状态， 1 - 交易成功
 }  
 
 
