@@ -13,7 +13,7 @@
 
 请求：
 
-GET  /flashes
+GET  /admin/flashes
 
 回执：
 
