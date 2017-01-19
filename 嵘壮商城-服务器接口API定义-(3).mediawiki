@@ -13,7 +13,10 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /shops/:id/orderlines
+POST  /shops/:id/orderlines?offset=xxx&limit=yyy
+
+** limit 代表本次返回的数量,缺省值为50,最大100
+** offset 代表起始偏移，缺省值为0
 
 {
     "start_time":          //  查询起始时间 "YYYY-MM-DD"
@@ -206,7 +209,10 @@ HTTP HEADER中包含
 
 'AUTH-TOKEN: {token}'
 
-POST  /agencies/:id/orderlines 
+POST  /agencies/:id/orderlines?limit=xxx&offset=yyy
+
+** limit 代表本次返回的数量,缺省值为50,最大100
+** offset 代表起始偏移，缺省值为0
 
 {
     "start_time":          //  查询起始时间 "YYYY-MM-DD"
