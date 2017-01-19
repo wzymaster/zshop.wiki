@@ -622,7 +622,7 @@ HTTP 200 OK
 }
 
 
-==32. 线下订单(商户)创建提交(huluwa) ==   
+==32a. 线下订单(商户)创建提交(huluwa) ==   
 
 * 请注意注释中有关数据的描述，于ecs_orderline_info表中创建新的记录，并初始化state的状态为0，__不__进行任何积分，积分点，帮扶等计算
 
@@ -678,6 +678,31 @@ HTTP 202 ACCEPTED
       "order_sum":   // 交易总金额
    }
 } 
+
+
+==32b. 线下订单(商户)线下订单取消 ==   
+
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+DELETE  /shop/:id/orderline/:order_sn
+
+回执：  
+
+HTTP 202 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "请求提交成功" 或者
+                     // "提交失败！"
+    },
+    "data": {}
+} 
+
 
 ==33. 线下订单用户完成支付(huluwa)==
 
