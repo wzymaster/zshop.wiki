@@ -40,8 +40,8 @@ HTTP_202_ACCEPTED
                     "user_name":  // 会员号
                     "order_sn":   // 订单编号
                     "add_time":   // 下单时间
-                    "sum":        // 订单总额
-                    "pay_method": // 支付方式
+                    "order_sum":   // 订单总额
+                    "pay_method":  // 支付方式, 0 - 积分支付， 1 - 现金支付
                     "state":      // 订单状态
                                   //  0 - 订单取消， 1 - 订单交易完成 ， 2 - 区域审核中
                                   //  3 - 总部审核中, 4 - 区域审核驳回， 5 - 总部审核驳回， 6 - 订单未支付
@@ -77,12 +77,12 @@ HTTP_202_ACCEPTED
                     "user_name":  // 会员号
                     "order_sn":   // 订单编号
                     "add_time":   // 下单时间
-                    "user_money":    // 账户余额支付
-                    "pay_points":    // 账户积分支付
-                    "cash":          // 现金支付
+                    "user_money":    // 账户余额支付额
+                    "pay_points":    // 账户积分支付额
+                    "cash":          // 现金支付额
                     "order_sum":     // 订单总额
                     "order_charge":     // 订单服务费
-                    "pay_method": // 支付方式
+                    "pay_method":  // 支付方式, 0 - 积分支付， 1 - 现金支付
                     "state":      // 订单状态
                                   //  0 - 订单取消， 1 - 订单交易完成 ， 2 - 区域审核中
                                   //  3 - 总部审核中, 4 - 区域审核驳回， 5 - 总部审核驳回， 6 - 订单未支付
@@ -199,7 +199,7 @@ HTTP 200 OK
 }
 
 
-==5. 代理商线下订单业绩查询==
+==5a. 代理商线下订单业绩查询==
 请求：
 
 HTTP HEADER中包含   
@@ -232,15 +232,71 @@ HTTP 202 ACCEPTED
             {
                 "order_sn":           // 订单号
                 "add_time":           // 订单时间
-                "sum":                // 订单金额
-                "user_name":          // 购买会员
+                "order_sum":          // 订单金额
+                "pay_method":         // 支付方式, 0 - 积分支付， 1 - 现金支付
+                "user_name":          // 消费会员号
+                "user_id":            // 消费会员ID
                 "shop_name":          // 店铺名称
+                "shop_id":            // 商铺ID
                 "state":              // 订单状态
+                                      //  0 - 订单取消， 1 - 订单交易完成 ， 2 - 区域审核中
+                                      //  3 - 总部审核中, 4 - 区域审核驳回， 5 - 总部审核驳回， 6 - 订单未支付
             }
             ...
          ]
     }
 }  
+
+
+==5b. 代理商订单详情查询(线下)==
+请求：
+
+HTTP HEADER中包含   
+
+'AUTH-TOKEN: {token}'
+
+GET  /agencies/:id/orderlines/:order_sn
+
+
+回执:
+
+HTTP 202 ACCEPTED  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "查询失败，请稍后重试！" 或者
+                      // "查询成功！"
+    },
+    "data": {
+                "order_sn":           // 订单号
+                "add_time":           // 订单时间
+                "order_sum":          // 订单金额
+                "user_money":         // 账户余额支付额
+                "pay_points":         // 账户积分支付额
+                "cash":               // 现金支付额
+                "pay_method":         // 支付方式, 0 - 积分支付， 1 - 现金支付
+                "user_name":          // 消费会员号
+                "user_id":            // 消费会员ID
+                "shop_name":          // 店铺名称
+                "shop_id":            // 商铺ID
+                "state":              // 订单状态
+                                      //  0 - 订单取消， 1 - 订单交易完成 ， 2 - 区域审核中
+                                      //  3 - 总部审核中, 4 - 区域审核驳回， 5 - 总部审核驳回， 6 - 订单未支付
+                "products": [
+                      {
+                          "category":   // 商品种类
+                          "barcode":    // 商品条码
+                          "name":       // 商品名称
+                          "price":      // 商品单价
+                          "unit":       // 商品数量
+                          "note":       // 商品备注
+                       }
+                        ...
+                 ]
+    }
+}  
+
 
 ==6. 代理商-大订单查询==
 请求：
@@ -275,7 +331,7 @@ HTTP 200 ACCEPTED
             {
                 "order_sn":           // 订单号
                 "add_time":           // 订单时间
-                "sum":                // 订单金额
+                "order_sum":          // 订单金额
                 "shop_name":          // 店铺名称
                 "user_name":          // 会员号
                 "state":              // 订单状态
