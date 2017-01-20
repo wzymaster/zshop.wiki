@@ -376,6 +376,7 @@ HTTP 200 OK
           "add_time":         // 订单生成时间
           "order_sum":        // 订单总额
           "order_charge":     // 订单服务费
+          "pay_method":       // 支付方式 ， "现金支付" 或 "积分支付"
           "shop_name":        // 商铺名称
         }
         ...
@@ -412,6 +413,7 @@ HTTP 200 OK
           "user_money":       // 账户余额支付
           "pay_points":       // 账户积分支付
           "cash":             // 现金支付
+          "pay_method":       // 支付方式 ， "现金支付" 或 "积分支付"
           "order_sum":        // 订单总额
           "order_charge":     // 订单服务费
           "shop_name":        // 商铺名称
