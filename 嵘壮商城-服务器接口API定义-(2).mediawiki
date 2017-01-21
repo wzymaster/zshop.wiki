@@ -417,6 +417,7 @@ HTTP 200 OK
           "order_sum":        // 订单总额
           "order_charge":     // 订单服务费
           "shop_name":        // 商铺名称
+          "shop_id":          // 商户会员ID
           "county_name":      // 归属区域名称
           "products":  [
             {
