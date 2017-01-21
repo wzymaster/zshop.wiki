@@ -602,7 +602,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/order/shipping
+POST  /users/:id/order/status
 
 {
     "order_sn":          // 订单号
