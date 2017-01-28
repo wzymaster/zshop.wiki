@@ -484,7 +484,7 @@ HTTP 201 OK
 }
 
 
-==29b.会员线上订单发起在线支付==
+==29b.会员线上订单发起在线支付(微信)==
 
 请求：
 
@@ -492,10 +492,10 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/order/payment
+POST  /users/:id/pay/wechchat/unifiedorder
 
 {
-   "pay_method":    // 支付方式， 1 - 微信APP支付， 2 - 支付宝APP支付， 3 - 银行卡支付
+   "order_sn":      // 订单号
    "pay_amount":    // 支付金额
 }
 
@@ -510,21 +510,17 @@ HTTP 201 OK
                       // "操作成功！"
     },
     "data": {
-       "wechat_payment": {
             "trade_type":    // 交易类型
             "prepaid_id":    // 预支付交易会话标识
             "appid":         // 公众账号ID    
             "mch_id":        // 商户号
             "nonce_str":     // 随机字符串
             "sign":          // 签名
-        },
-        "ali_payment": {},
-        "bank_payment": {],
     }
 }
 
 
-==29c.会员APP中提交充值并发起支付==
+==29c.会员线上订单发起在线支付(支付宝)==
 
 请求：
 
@@ -532,11 +528,82 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/order/recharge
+POST  /users/:id/pay/ali/unifiedorder
 
 {
-   "recharge_method":    // 支付方式， 1 - 微信APP支付， 2 - 支付宝APP支付， 3 - 银行卡支付
-   "recharge_amount":    // 充值支付金额
+   "order_sn":      // 订单号
+   "pay_amount":    // 支付金额
+}
+
+回执：
+
+HTTP 201 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {         // 
+            "trade_type":    // 交易类型 （暂定）
+            "prepaid_id":    // 预支付交易会话标识 （暂定）
+            "appid":         // 公众账号ID     （暂定）
+            "mch_id":        // 商户号 （暂定）
+            "nonce_str":     // 随机字符串 （暂定）
+            "sign":          // 签名 （暂定）
+    }
+}
+
+
+==29d.会员线上订单发起在线支付(银行卡)==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/pay/bank/unifiedorder
+
+{
+   "order_sn":      // 订单号
+   "pay_amount":    // 支付金额
+}
+
+回执：
+
+HTTP 201 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {         // 
+            "trade_type":    // 交易类型 （暂定）
+            "prepaid_id":    // 预支付交易会话标识 （暂定）
+            "appid":         // 公众账号ID     （暂定）
+            "mch_id":        // 商户号 （暂定）
+            "nonce_str":     // 随机字符串 （暂定）
+            "sign":          // 签名 （暂定）
+    }
+}
+
+
+==29e.会员APP中提交充值并发起支付(微信)==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/pay/wechat/recharge_order
+
+{
+   "pay_amount":    // 充值支付金额
 }
 
 回执：
@@ -550,17 +617,84 @@ HTTP 201 OK
                       // "操作成功！"
     },
     "data": {
-       "order_sn":           // 充值订单号
-       "wechat_payment": {
+            "order_sn":           // 充值订单号
             "trade_type":    // 交易类型
             "prepaid_id":    // 预支付交易会话标识
             "appid":         // 公众账号ID    
             "mch_id":        // 商户号
             "nonce_str":     // 随机字符串
             "sign":          // 签名
-        },
-        "ali_payment": {},
-        "bank_payment": {],
+    }
+}
+
+==29f.会员APP中提交充值并发起支付(支付宝)==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/pay/ali/recharge_order
+
+{
+   "pay_amount":    // 充值支付金额
+}
+
+回执：
+
+HTTP 201 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {
+        "order_sn":      // 充值订单号
+        "trade_type":    // 交易类型  (暂定)
+        "prepaid_id":    // 预支付交易会话标识 (暂定)
+        "appid":         // 公众账号ID  (暂定)
+        "mch_id":        // 商户号 (暂定)
+        "nonce_str":     // 随机字符串 (暂定)
+        "sign":          // 签名 (暂定)
+    }
+}
+
+
+==29g.会员APP中提交充值并发起支付(银行卡)==
+
+请求：
+
+HTTP Header 包含：
+
+'AUTH-TOKEN: {token}'
+
+POST  /users/:id/pay/bank/recharge_order
+
+{
+   "pay_amount":    // 充值支付金额
+}
+
+回执：
+
+HTTP 201 OK  
+
+{ 
+   "status":  {
+       "code":        // 如果成功，返回 0，否则返回 -1 
+       "message":     // "操作失败，请稍后重试！" 或者
+                      // "操作成功！"
+    },
+    "data": {
+        "order_sn":      // 充值订单号
+        "trade_type":    // 交易类型  (暂定)
+        "prepaid_id":    // 预支付交易会话标识 (暂定)
+        "appid":         // 公众账号ID  (暂定)
+        "mch_id":        // 商户号 (暂定)
+        "nonce_str":     // 随机字符串 (暂定)
+        "sign":          // 签名 (暂定)
     }
 }
 
