@@ -600,7 +600,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/pay/wechat/recharge_order
+POST  /users/:id/pay/wechat/recharge
 
 {
    "pay_amount":    // 充值支付金额
@@ -635,7 +635,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/pay/ali/recharge_order
+POST  /users/:id/pay/ali/recharge
 
 {
    "pay_amount":    // 充值支付金额
@@ -671,7 +671,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/pay/bank/recharge_order
+POST  /users/:id/pay/bank/recharge
 
 {
    "pay_amount":    // 充值支付金额
