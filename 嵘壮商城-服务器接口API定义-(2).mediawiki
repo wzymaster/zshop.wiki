@@ -492,7 +492,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/pay/wechchat/unifiedorder
+POST  /users/:id/pay/wechat/unifiedorder
 
 {
    "installation_id":  //APP安装标识
