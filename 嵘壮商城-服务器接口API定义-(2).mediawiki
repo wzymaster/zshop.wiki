@@ -514,7 +514,7 @@ HTTP 201 OK
             "trade_type":    // 交易类型
             "prepaid_id":    // 预支付交易会话标识
             "appid":         // 公众账号ID    
-            "mch_id":        // 商户号
+            "partnerid":     // 商户号
             "nonce_str":     // 随机字符串
             "sign":          // 签名
             "timestamp":     // 时间戳
@@ -553,7 +553,7 @@ HTTP 201 OK
             "trade_type":    // 交易类型  
             "prepaid_id":    // 预支付交易会话标识  
             "appid":         // 公众账号ID      
-            "mch_id":        // 商户号  
+            "partnerid":     // 商户号  
             "nonce_str":     // 随机字符串  
             "sign":          // 签名  
             "timestamp":     // 时间戳
@@ -629,7 +629,7 @@ HTTP 201 OK
             "trade_type":    // 交易类型
             "prepaid_id":    // 预支付交易会话标识
             "appid":         // 公众账号ID    
-            "mch_id":        // 商户号
+            "partnerid":     // 商户号
             "nonce_str":     // 随机字符串
             "sign":          // 签名
             "timestamp":     // 时间戳
