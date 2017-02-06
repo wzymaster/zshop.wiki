@@ -517,6 +517,8 @@ HTTP 201 OK
             "mch_id":        // 商户号
             "nonce_str":     // 随机字符串
             "sign":          // 签名
+            "timestamp":     // 时间戳
+            "package":       // 扩展字段
     }
 }
 
