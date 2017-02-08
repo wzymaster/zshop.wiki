@@ -512,10 +512,10 @@ HTTP 201 OK
     },
     "data": {
             "trade_type":    // 交易类型
-            "prepaid_id":    // 预支付交易会话标识
+            "prepayid":    // 预支付交易会话标识
             "appid":         // 公众账号ID    
             "partnerid":     // 商户号
-            "nonce_str":     // 随机字符串
+            "noncestr":     // 随机字符串
             "sign":          // 签名
             "timestamp":     // 时间戳
             "package":       // 扩展字段
@@ -590,7 +590,7 @@ HTTP 201 OK
     },
     "data": {         // 
             "trade_type":    // 交易类型 （暂定）
-            "prepaid_id":    // 预支付交易会话标识 （暂定）
+            "prepayid":    // 预支付交易会话标识 （暂定）
             "appid":         // 公众账号ID     （暂定）
             "mch_id":        // 商户号 （暂定）
             "nonce_str":     // 随机字符串 （暂定）
@@ -627,10 +627,10 @@ HTTP 201 OK
     "data": {
             "order_sn":           // 充值订单号
             "trade_type":    // 交易类型
-            "prepaid_id":    // 预支付交易会话标识
+            "prepayid":    // 预支付交易会话标识
             "appid":         // 公众账号ID    
             "partnerid":     // 商户号
-            "nonce_str":     // 随机字符串
+            "noncestr":     // 随机字符串
             "sign":          // 签名
             "timestamp":     // 时间戳
             "package":       // 扩展字段
