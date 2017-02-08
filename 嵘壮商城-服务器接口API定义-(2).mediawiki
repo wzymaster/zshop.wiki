@@ -495,7 +495,6 @@ HTTP Header 包含：
 POST  /users/:id/pay/wechat/unifiedorder
 
 {
-   "installation_id":  //APP安装标识
    "order_sn":          // 订单号
    "pay_amount":       // 支付金额 (元) - 比如 10.00 
 }
