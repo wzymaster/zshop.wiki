@@ -1260,6 +1260,7 @@ Content-Type: application/json
 
 {  
     "wxid":                   // 微信open ID (必填）
+    "unionid":                // 微信union ID (必填）
     "device": {     
               "app_ver":      // APP版本号
               "installation_id": // APP安装标识，规则参考“IPHONE-IID_YYYY-MM-DD_HH-MM-SS” (必填）
