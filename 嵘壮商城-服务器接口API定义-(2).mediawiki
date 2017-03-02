@@ -869,6 +869,7 @@ Content-Type: application/json
     "order_sn":    // 线下订单号
     "order_sum":   // 交易总额
     "state":       // 更新状态， 1 - 交易成功， 6 - 交易失败，仍是“未支付”状态
+    "installation_id":  // 
 }  
 
 
