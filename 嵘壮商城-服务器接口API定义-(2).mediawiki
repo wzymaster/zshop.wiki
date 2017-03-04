@@ -834,7 +834,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-DELETE  /shops/:id/orderlines/:order_sn
+DELETE  /users/:id/orderlines/:order_sn
 
 回执：  
 
