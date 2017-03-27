@@ -236,8 +236,8 @@ HTTP Header 包含：
 GET  /users/:id/order/query?order_status=xxx&shipping_status=xxx&pay_status=xxx&limit=xxx&offset=yyy
 
 ** id 代表用户的会员ID(user_id)
-** 如果未指明订单状态order_status,将返回所有订单。 订单的状态;0 未确认,1 确认,2 已取消,3 无效,4 退货
-** 如果未指明订单配送状态shipping_status,将返回所有订单。 商品配送情况;0未发货,1已发货,2已收货,4退货
+** 如果未指明订单状态order_status,将返回所有订单。 订单的状态;0 未确认,1 确认,2 已取消,3 无效,4 退货 
+** 如果未指明订单配送状态shipping_status,将返回所有订单。 商品配送情况;0未发货,1已发货,2已收货,4退货, 5 配货中
 ** 如果未指明订单支付状态pay_status,将返回所有订单。 支付状态;0未付款;1付款中;2已付款
 
 回执：
