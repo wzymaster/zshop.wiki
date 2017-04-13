@@ -14,7 +14,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /agent/shop/create
+POST  /shops/shop/create
 
 {
     "user_name":    //*商户会员号
@@ -60,7 +60,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /shops/:id/shop/create
+POST  /shops/:id/pic
 
 {
     "user_id":     //*商户会员ID
@@ -89,16 +89,16 @@ HTTP_202_ACCEPTED
              "shop_id":     //商户ID号
              "user_id":     //商户会员ID
              "pic_info": {
-		    "card1": 	//身份证正面URL
-		    "card2": 	//身份证反面URL
-		    "license"://营业执照URL
-		    "facade": //门店照URL
-		    "pic": {  //店内照
-		        URL1,
-		        URL2,
-			...
+	        "card1": 	//身份证正面URL
+		"card2": 	//身份证反面URL
+		"license"://营业执照URL
+		"facade": //门店照URL
+		"pic": {  //店内照
+		    URL1,
+		    URL2,
+                    ...
+	        }
 	    }
-	}
       }
 }
 
