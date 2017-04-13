@@ -5,3 +5,100 @@
 
 
 ** 此文档是嵘壮商城-服务器API接口说明文档(4)，APP2.0最新接口 
+
+
+==1.代理商创建商户（上传商户基础信息）==  
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /agent/shop/create
+
+{
+    "user_name":    //*商户会员号
+    "add_user":     //*代理会员ID  
+    "shop_name":    //*商户名称
+    "shop_admin":   //*商户负责人姓名
+		"add_user":			//*区域代理user_id
+		"province":			//*商户所在区域省级ID
+		"city":					//*商户所在区域市级ID
+		"county":				//*商户所在区域县级ID
+		"address":			//*商户详细地址
+		"tel":					//*商户联系方式
+		"category":			//*商户分类
+		"license_sn":		//*营业执照编号
+		"admin_card":		//商户负责人身份证
+		"mobile_phone": //*商户负责人联系方式
+		"shop_desc":		//备注
+}
+//以上有*的是必须提交的信息
+
+回执：
+
+HTTP_202_ACCEPTED  
+
+{ 
+   "status":  {
+        "code":        // 如果成功，返回 0，否则返回 -1 
+        "message":     // "提交失败" 或者
+                       // "提交成功！" 或者 其他信息
+    },
+    "data": {
+             "shop_id":     //商户ID号
+             "user_id":     //商户会员ID
+             "shop_status": //商户状态
+      }
+}
+
+
+==2.代理商创建商户（上传商户图片信息）==  
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /shops/:id/shop/create
+
+{
+    "user_id":     //*商户会员ID
+    "shop_id":     //*商户ID 
+    "pic_info": {
+    		"card1": 	//身份证正面,如果需要上传填写1,不需要上传填写:0
+        "card2": 	//身份证反面,如果需要上传填写1,不需要上传填写:0
+        "license"://*营业执照,如果需要上传填写1,不需要上传填写:0
+        "facade": //*门店照,如果需要上传填写1,不需要上传填写:0
+        "pic": 		//*店内照,如果需要上传填写上传张数,不需要上传填写:0
+    }
+}
+//以上有*的是必须提交的信息
+
+回执：
+
+HTTP_202_ACCEPTED  
+
+{ 
+   "status":  {
+        "code":        // 如果成功，返回 0，否则返回 -1 
+        "message":     // "提交失败" 或者
+                       // "提交成功！" 或者 其他信息
+    },
+    "data": {
+             "shop_id":     //商户ID号
+             "user_id":     //商户会员ID
+             "pic_info": {
+					    		"card1": 	//身份证正面URL
+					        "card2": 	//身份证反面URL
+					        "license"://营业执照URL
+					        "facade": //门店照URL
+					        "pic": {  //店内照
+					        		URL1,
+					        		URL2,
+					        		...
+					        }
+					    }
+      }
+}
+
