@@ -172,3 +172,45 @@ HTTP_202_ACCEPTED
          "cash":      // 线下现金支付
     }
 }
+
+==5.完善快速订单商品信息==  
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+POST  /shops/perfected
+
+{
+    "user_id":     //*商户会员ID
+    "order_sn":   //订单号
+    "installation_id":  //APP安装标识
+    "products": [       // 商品详细清单
+           {
+              "category":  // 商品种类 - 对应ecs_orderline_goods.goods_category
+              "barcode":   // 商品条码 - 对应ecs_orderline_goods.barcode
+                           // （商品种类 or 商品条码 二选一）
+              "name":      // 商品名称 - 对应ecs_orderline_goods.goods_name
+              "price":     // 商品单价
+              "unit":      // 商品数量
+              "note":      // 商品备注  （可选）- 对应ecs_orderline_goods.order_desc
+           }
+           ...
+     ],
+}
+
+回执：
+
+HTTP_202_ACCEPTED  
+
+{
+    "status": {
+        "code": 		// 如果成功，返回 0，否则返回 -1 
+        "message": 		// "提交失败" 或者// "提交成功！" 或者 其他信息
+    },
+    "data": {
+        "order_sn":   //订单编号
+        "order_sum":  //订单总金额
+    }
+}
