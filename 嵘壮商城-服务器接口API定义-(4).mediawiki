@@ -123,13 +123,12 @@ HTTP_202_ACCEPTED
 {
     "status": {
         "code": 		// 如果成功，返回 0，否则返回 -1 
-        "message": 		// "提交失败" 或者
-						// "提交成功！" 或者 其他信息
+        "message": 		// "提交失败" 或者// "提交成功！" 或者 其他信息
     },
     "data": {
-		"shop_id": //商户ID号
-		"user_id": //商户会员ID号
-		"shop_name"://商户名称
+	"shop_id": //商户ID号
+	"user_id": //商户会员ID号
+	"shop_name"://商户名称
     }
 }
 
