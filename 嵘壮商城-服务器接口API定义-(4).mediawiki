@@ -94,8 +94,8 @@ HTTP_202_ACCEPTED
 				"license":	//营业执照URL
 				"facade": 	//门店照URL
 				"pic": {  	//店内照
-					URL1,
-					URL2,
+					"0":URL1,
+					"1":URL2,
                     ...
 				}
 			}
