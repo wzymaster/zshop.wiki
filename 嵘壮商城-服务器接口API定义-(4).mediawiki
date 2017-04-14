@@ -86,19 +86,19 @@ HTTP_202_ACCEPTED
                        // "提交成功！" 或者 其他信息
     },
     "data": {
-             "shop_id":     //商户ID号
-             "user_id":     //商户会员ID
-             "pic_info": {
-				"card1": 	//身份证正面URL
-				"card2": 	//身份证反面URL
-				"license":	//营业执照URL
-				"facade": 	//门店照URL
-				"pic": {  	//店内照
-					"0":URL1,
-					"1":URL2,
-                    ...
-				}
+        "shop_id":     //商户ID号
+        "user_id":     //商户会员ID
+        "pic_info": {
+			"card1": 	//身份证正面URL
+			"card2": 	//身份证反面URL
+			"license":	//营业执照URL
+			"facade": 	//门店照URL
+			"pic": {  	//店内照
+				"0":	//URL1
+				"1":	//URL2
+                ...
 			}
+		}
     }
 }
 
