@@ -524,7 +524,7 @@ HTTP 201 OK
 }
 
 
-==29c.会员线上订单发起在线支付【支付宝】(暂不支持)==
+==29c.会员线上订单发起在线支付【支付宝】==
 
 请求：
 
@@ -550,18 +550,18 @@ HTTP 201 OK
                       // "操作成功！"
     },
     "data": {         // 
-            "trade_type":    // 交易类型  
-            "prepaid_id":    // 预支付交易会话标识  
-            "appid":         // 公众账号ID      
-            "partnerid":     // 商户号  
-            "nonce_str":     // 随机字符串  
-            "sign":          // 签名  
-            "timestamp":     // 时间戳
-            "package":       // 扩展字段
+            "app_id":    // 应用ID 
+            "method":    // 接口名称  
+            "format":         // 仅支持JSON      
+            "charset":     // 编码格式:utf-8,gbk,gb2312
+            "sign_type":     //商户生成签名字符串所使用的签名算法类型:目前支持RSA2和RSA，推荐使用RSA2
+            "sign":          // 请求参数的签名串
+            "timestamp":     // 时间戳:格式"yyyy-MM-dd HH:mm:ss"
+            "version":       // 调用的接口版本，固定为：1.0
+            "notify_url":       // 回调URL
+            "biz_content":       // 业务请求参数
     }
 }
-
-
 ==29d.会员线上订单发起在线支付【银行卡】(暂不支持)==
 
 请求：
