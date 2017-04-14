@@ -93,11 +93,10 @@ HTTP_202_ACCEPTED
             "license": "1",
             "facade": "1",
             "pic": {
-				"url",
-                "url"
+                "0": "url1",
+                "1": "url2"
             }
         }
     }
 }
-
 
