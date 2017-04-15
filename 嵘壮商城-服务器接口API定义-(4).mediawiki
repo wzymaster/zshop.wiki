@@ -86,6 +86,10 @@ HTTP_202_ACCEPTED
 						// "提交成功！" 或者 其他信息
     },
     "data": {
+        "Endpoint": 		//OSS区域地址
+        "accessKeyId": 		//OSSKEY
+        "accessKeySecret":       //OSS密钥
+        "Bucket_name": 		//Bucket名称
         "shop_id": 		//商户ID号
         "user_id": 		//商户会员ID号
         "pic_info": {
