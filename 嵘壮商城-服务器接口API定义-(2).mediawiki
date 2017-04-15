@@ -549,17 +549,8 @@ HTTP 201 OK
        "message":     // "操作失败，请稍后重试！" 或者
                       // "操作成功！"
     },
-    "data": {         // 
-            "app_id":    // 应用ID 
-            "method":    // 接口名称  
-            "format":         // 仅支持JSON      
-            "charset":     // 编码格式:utf-8,gbk,gb2312
-            "sign_type":     //商户生成签名字符串所使用的签名算法类型:目前支持RSA2和RSA，推荐使用RSA2
-            "sign":          // 请求参数的签名串
-            "timestamp":     // 时间戳:格式"yyyy-MM-dd HH:mm:ss"
-            "version":       // 调用的接口版本，固定为：1.0
-            "notify_url":       // 回调URL
-            "biz_content":       // 业务请求参数
+    "data": {         
+            "parameter":    // 业务请求及公共请求参数 
     }
 }
 ==29d.会员线上订单发起在线支付【银行卡】(暂不支持)==
