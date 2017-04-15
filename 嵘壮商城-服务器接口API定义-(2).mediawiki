@@ -653,13 +653,7 @@ HTTP 201 OK
                       // "操作成功！"
     },
     "data": {
-        "order_sn":      // 充值订单号
-        "trade_type":    // 交易类型  (暂定)
-        "prepaid_id":    // 预支付交易会话标识 (暂定)
-        "appid":         // 公众账号ID  (暂定)
-        "mch_id":        // 商户号 (暂定)
-        "nonce_str":     // 随机字符串 (暂定)
-        "sign":          // 签名 (暂定)
+        "parameter":    //业务参数及公共参数
     }
 }
 
