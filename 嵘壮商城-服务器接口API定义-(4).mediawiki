@@ -21,7 +21,6 @@ POST  /shops/shop/create
     "add_user":     //*代理会员ID  
     "shop_name":    //*商户名称
     "shop_admin":   //*商户负责人姓名
-    "add_user":	    //*区域代理user_id
     "province":	    //*商户所在区域省级ID
     "city":	    //*商户所在区域市级ID
     "county":	    //*商户所在区域县级ID
