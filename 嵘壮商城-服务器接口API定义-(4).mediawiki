@@ -91,7 +91,7 @@ HTTP_202_ACCEPTED
         "Bucket_name": 		//Bucket名称
         "shop_id": 		//商户ID号
         "user_id": 		//商户会员ID号
-        "pic_info":             //OSS目录
+        "pic_info":             //OSS目录  2017/04/6233/
     }
 }
 
