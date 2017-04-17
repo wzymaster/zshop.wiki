@@ -91,16 +91,7 @@ HTTP_202_ACCEPTED
         "Bucket_name": 		//Bucket名称
         "shop_id": 		//商户ID号
         "user_id": 		//商户会员ID号
-        "pic_info": {
-            "card1": 	//上传身份证正面照，提交：1，不提交：0
-            "card2": 	//上传身份证反面照，提交：1，不提交：0
-            "license":  //上传营业执照，提交：1，不提交：0
-            "facade": 	//上传门店照，提交：1，不提交：0
-            "pic": {	//上传店内照，提交：2(上传数量)，不提交：0
-                "0": "url1",  //第一张URL
-                "1": "url2"	  //第二张URL
-            }
-        }
+        "pic_info":             //OSS目录
     }
 }
 
