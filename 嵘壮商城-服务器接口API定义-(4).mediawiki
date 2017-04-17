@@ -99,6 +99,13 @@ POST  /shops/:id/status
 
 {
     "user_id":     //*商户会员ID
+        "pic_info": {
+    	      "card1":      //身份证正面,URL
+              "card2":      //身份证反面,URL
+              "license":    //*营业执照,URL
+              "facade":     //*门店照,URL
+              "pic": 	      //*店内照,URL;URL;
+        }
 }
 //以上有*的是必须提交的信息
 
@@ -115,13 +122,6 @@ HTTP_202_ACCEPTED
         "shop_id":   //商户ID号
         "user_id":   //商户会员ID号
         "shop_name":  //商户名称
-        "pic_info": {
-    	      "card1":      //身份证正面,URL
-              "card2":      //身份证反面,URL
-              "license":    //*营业执照,URL
-              "facade":     //*门店照,URL
-              "pic": 	      //*店内照,URL;URL;
-        }
     }
 }
 
