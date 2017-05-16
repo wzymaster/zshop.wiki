@@ -147,6 +147,7 @@ POST  /shops/order_quick
                            // 目前只支持“全积分”或者“全现金支付”
                            // - 如果是现金支付，服务接口读取"pay_type" 和 "cash"
                            // - 如果是全积分支付，服务接口忽略"pay_type" 并仅读取 "pay_points" 
+      "comments":           // 备注
 }
 
 回执：
