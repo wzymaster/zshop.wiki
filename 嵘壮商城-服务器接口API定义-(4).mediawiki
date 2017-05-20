@@ -64,6 +64,7 @@ POST  /shops/:id/pic
 {
     "user_id":     //*商户会员ID
     "shop_id":     //*商户ID 
+    "add_user":     //*代理会员ID
 }
 //以上有*的是必须提交的信息
 
