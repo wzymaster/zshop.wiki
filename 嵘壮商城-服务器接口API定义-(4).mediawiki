@@ -100,6 +100,8 @@ POST  /shops/:id/status
 
 {
     "user_id":     //*商户会员ID
+    "add_user":     //*代理会员ID
+     "shop_id":    //*商户ID
         "pic_info": {
     	      "card1":      //身份证正面,URL
               "card2":      //身份证反面,URL
