@@ -262,12 +262,13 @@ HTTP 200 OK
 
 请求： 
 
-GET  /goods/query?name=zzzz&limit=xxx&offset=yyy
+GET  /goods/query?name=zzzz&popularity=mmm&limit=xxx&offset=yyy
 
 ** name 代表搜索产品名字的关键字
+** popularity 代表搜索产品的人气
 ** limit 代表本次返回的产品数量,缺省值为50，最大100
 ** offset 代表起始产品偏移，缺省值为0
-
+** 当 name 和 popularity 都存在的话，以name 为准
 回执：
 
 HTTP 200 OK  
