@@ -261,7 +261,7 @@ HTTP 200 OK
 
 请求： 
 
-GET  /goods/query?name=zzzz&limit=xxx&offset=yyy
+GET  /goods/query_by_name?name=zzzz&limit=xxx&offset=yyy
 
 ** name 代表搜索产品名字的关键字
 ** limit 代表本次返回的产品数量,缺省值为50，最大100
@@ -296,7 +296,7 @@ HTTP 200 OK
 
 请求： 
 
-GET  /goods/query?low_price=xxx&high_price=xxx&price_sort=asc&limit=xxx&offset=yyy
+GET  /goods/query_by_price?low_price=xxx&high_price=xxx&price_sort=asc&limit=xxx&offset=yyy
 
 ** low_price 代表搜索产品的最低价格，缺省为0
 ** high_price 代表搜索产品的最高价格，缺省为999999
@@ -333,7 +333,7 @@ HTTP 200 OK
 
 请求： 
 
-GET  /goods/query?pop_sort=asc&limit=xxx&offset=yyy
+GET  /goods/query_by_pop?pop_sort=asc&limit=xxx&offset=yyy
 
 ** pop_sort 代表排序方法，关键字“desc"代表降序，“asc"代表升序
 ** limit 代表本次返回的产品数量,缺省值为50，最大100
