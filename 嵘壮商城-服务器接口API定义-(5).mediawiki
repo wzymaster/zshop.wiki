@@ -46,7 +46,6 @@ HTTP HEADER
 
 GET  /users/:id/payid
 
-//以上有*的是必须提交的信息
 
 回执：
 
