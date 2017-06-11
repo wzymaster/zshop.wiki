@@ -49,7 +49,7 @@ POST  /users/:id/payid
 {
     "user_name":     //*会员号
     "noncestr":      //*随机字符 
-    "sign":          //*生成签名 = MD5(会员号+随机字符+会员ID)
+    "sign":          //*生成签名 = DES(会员号+随机字符+会员ID)
 }
 
 //以上有*的是必须提交的信息
