@@ -44,13 +44,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/payid
-
-{
-    "user_name":     //*会员号
-    "noncestr":      //*随机字符 
-    "sign":          //*生成签名 = DES(会员号+随机字符+会员ID)
-}
+GET  /users/:id/payid
 
 //以上有*的是必须提交的信息
 
@@ -65,7 +59,7 @@ HTTP_202_ACCEPTED
                        // "提交成功！" 或者 其他信息
     },
     "data": {
-       "payid":        // 生成的付款码(32位字符串)
+       "payid":        // 生成的付款码(32位字符串) = DES(会员号+随机字符+会员ID)
        "expiry_date":  // 付款码失效时间
     }
 }
