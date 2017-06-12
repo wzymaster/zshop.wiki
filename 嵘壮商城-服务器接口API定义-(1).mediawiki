@@ -506,6 +506,7 @@ HTTP 200 OK
                     "address":         // 商户地址
                     "category_id":     // 业务类型ID
                     "img_url":       // 商家门头照片
+                    "tel":             // 联系电话
                 },
                 ...
              ]
@@ -544,6 +545,7 @@ HTTP 200 OK
                     "address":         // 商户地址
                     "category_id":     // 业务类型ID
                     "img_url":         // 商家门头照片
+                    "tel":             // 联系电话
                 },
                 ...
              ]
@@ -584,6 +586,7 @@ HTTP 200 OK
                     "address":         // 商户地址
                     "category_id":     // 业务类型ID
                     "img_url":         // 商家门头照片
+                    "tel":             // 联系电话
                 },
                 ...
              ]
