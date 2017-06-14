@@ -1183,6 +1183,7 @@ HTTP_200_ACCEPTED
                     "admin":          // 联系人
                     "region_id":      // 地区ID
                     "phone":          // 商户联系方式
+                    "name":           // 商家名称
                 },
                 'agency':  {       // 如果是代理商会员，此项不为空
                      "region_id":      // 地区ID
