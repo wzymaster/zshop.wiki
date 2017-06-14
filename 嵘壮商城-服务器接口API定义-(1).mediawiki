@@ -296,11 +296,12 @@ HTTP 200 OK
 
 请求： 
 
-GET  /goods/query_by_price?low_price=xxx&high_price=xxx&price_sort=asc&limit=xxx&offset=yyy
+GET  /goods/query_by_price?low_price=xxx&high_price=xxx&price_sort=asc&cat_id=xxx&limit=xxx&offset=yyy
 
 ** low_price 代表搜索产品的最低价格，缺省为0
 ** high_price 代表搜索产品的最高价格，缺省为999999
 ** price_sort 代表排序方法，“desc"代表降序，“asc"代表升序
+** cat_id 代表一个二级分类的 ID
 ** limit 代表本次返回的产品数量,缺省值为50，最大100
 ** offset 代表起始产品偏移，缺省值为0
 
@@ -333,9 +334,10 @@ HTTP 200 OK
 
 请求： 
 
-GET  /goods/query_by_pop?pop_sort=asc&limit=xxx&offset=yyy
+GET  /goods/query_by_pop?pop_sort=asc&cat_id=xxx&limit=xxx&offset=yyy
 
 ** pop_sort 代表排序方法，关键字“desc"代表降序，“asc"代表升序
+** cat_id 代表一个二级分类的 ID
 ** limit 代表本次返回的产品数量,缺省值为50，最大100
 ** offset 代表起始产品偏移，缺省值为0
 
