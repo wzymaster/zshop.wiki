@@ -123,9 +123,11 @@ HTTP 200 OK
 
 请求：
 
-GET  /goods/category?id=zzz&limit=xxx&offset=yyy
+GET  /goods/category?id=zzz&sort_by=xxx&sort_order=xxx&limit=xxx&offset=yyy
 
 ** :id 代表商品种类cat_id
+** sort_by 提供查询的条件，仅支持关键字 "price" 和 "pop"
+** sort_order 提供查询的排序条件，仅支持关键字 "asc"(升序) 和 "desc"(降序)
 ** limit 代表本次返回的产品数量,缺省值为50
 ** offset 代表起始产品偏移，缺省值为0
 
