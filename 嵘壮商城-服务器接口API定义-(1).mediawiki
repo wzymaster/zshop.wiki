@@ -261,9 +261,10 @@ HTTP 200 OK
 
 请求： 
 
-GET  /goods/query_by_name?name=zzzz&limit=xxx&offset=yyy
+GET  /goods/query_by_name?name=zzzz&cat_id=xxx&limit=xxx&offset=yyy
 
 ** name 代表搜索产品名字的关键字
+** cat_id 代表商品分类 ID
 ** limit 代表本次返回的产品数量,缺省值为50，最大100
 ** offset 代表起始产品偏移，缺省值为0
 
