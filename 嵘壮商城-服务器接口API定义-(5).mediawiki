@@ -62,3 +62,29 @@ HTTP_202_ACCEPTED
        "expiry_date":  // 付款码失效时间
     }
 }
+
+==3.实名认证二元素==  
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+GET  /users/:id/payid
+
+
+回执：
+
+HTTP_202_ACCEPTED  
+
+{ 
+   "status":  {
+        "code":        // 如果成功，返回 0，否则返回 -1 
+        "message":     // "提交失败" 或者
+                       // "提交成功！" 或者 其他信息
+    },
+    "data": {
+       "payid":        // DES加密后的付款码(32位字符串)
+       "expiry_date":  // 付款码失效时间
+    }
+}
