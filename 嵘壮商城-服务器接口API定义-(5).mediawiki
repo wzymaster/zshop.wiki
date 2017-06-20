@@ -18,6 +18,7 @@ POST  /users/apply_partner
 {
     "user_name":    //*申请人姓名
     "mobile_phone": //*申请人联系方式
+    "gender":       // 0, 代表女士，1，代表男士
     "application_type: //*申请类型 1, 商家， 2， 代理商
     "application_note": // 申请说明
 }
