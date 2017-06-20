@@ -13,7 +13,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/apply_partner
+POST  /admin/apply_partner
 
 {
     "user_name":    //*申请人姓名
