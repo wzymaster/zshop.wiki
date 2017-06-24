@@ -71,7 +71,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/profile/simple_certification
+POST  /users/:id/profile/base_certification
 
 Content-Type: application/json  
 
