@@ -48,9 +48,7 @@ HTTP HEADER
 POST  /users/:id/payid
 
 {
-   "action_code":    // 操作码， 
-                     // 1 - 读取会员信息（会员专属码）
-                     // 2 - 积分支付
+    "installation_id":  // 安装 ID
 }
 
 回执：
@@ -64,7 +62,6 @@ HTTP_202_ACCEPTED
                        // "提交成功！" 或者 其他信息
     },
     "data": {
-       "installation_id":  // 安装 ID
        "payid":        // AES256 加密后的会员专属码，或者付款码(18位数字串)
        "expiry_date":  // 失效时间
     }
