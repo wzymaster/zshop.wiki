@@ -41,10 +41,6 @@ HTTP_202_ACCEPTED
 ==2.获取会员专属码和付款码==  
 请求：
 
-HTTP HEADER   
-
-'AUTH-TOKEN: {token}'
-
 POST  /users/:id/payid
 
 {
