@@ -9,10 +9,6 @@
 ==1.申请成为代理商或商家的请求==  
 请求：
 
-HTTP HEADER   
-
-'AUTH-TOKEN: {token}'
-
 POST  /admin/apply_partner
 
 {
@@ -40,6 +36,10 @@ HTTP_202_ACCEPTED
 
 ==2.获取会员专属码和付款码==  
 请求：
+
+HTTP HEADER
+
+'AUTH-TOKEN: {token}'
 
 POST  /users/:id/payid
 
