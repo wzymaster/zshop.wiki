@@ -63,7 +63,6 @@ HTTP_202_ACCEPTED
     },
     "data": {
        "payid":           // 会员专属码，或者付款码(16位数字串)
-       "countdown_time":  // 失效倒数时间(秒)
     }
 }
 
