@@ -239,6 +239,7 @@ HTTP 202 ACCEPTED
                 "add_time":           // 订单时间
                 "order_sum":          // 订单金额
                 "pay_method":         // 支付方式, 0 - 积分支付， 1 - 现金支付
+                "sale_mode":          // 营销模式： 1 - 10%, 2 - 20%, 3 - 30%
                 "user_name":          // 消费会员号
                 "user_id":            // 消费会员ID
                 "shop_name":          // 店铺名称
