@@ -665,7 +665,7 @@ HTTP 201 OK
     }
 }
 
-==29f.会员APP中提交充值并发起支付【微信】==
+==29g.商家APP中提交充值并发起支付【微信】==
 
 请求：
 
@@ -673,7 +673,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/pay/wechat/recharge
+POST  /shops/:id/pay/wechat/recharge
 
 {
    "pay_amount":    // 充值支付金额 (元) - 比如 10.00 
@@ -703,7 +703,7 @@ HTTP 201 OK
 }
 
 
-==29g.会员APP中提交充值并发起支付【支付宝】==
+==29h.商家/会员APP中提交充值并发起支付【支付宝】==
 
 请求：
 
@@ -711,7 +711,7 @@ HTTP Header 包含：
 
 'AUTH-TOKEN: {token}'
 
-POST  /shops/:id/pay/ali/recharge
+POST  /users/:id/pay/ali/recharge
 
 {
    "installation_id":  //APP安装标识
