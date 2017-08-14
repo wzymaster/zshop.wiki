@@ -1240,6 +1240,7 @@ HTTP_200_ACCEPTED
                "sum_money":        // 嵘壮积分点
                "server_money":     // 服务费余额
                "zsh_points":       // 众商汇积分点
+               "e_points":         // e 积分
                "region": {         // 所在区域
                     "province_id": // 省份ID
                     "city_id":     // 城市ID
