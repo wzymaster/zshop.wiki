@@ -1235,9 +1235,11 @@ HTTP_200_ACCEPTED
                "member_type":      // 会员类型
                                    // 1 - 普通会员，101 - 代理商会员， 102 - 商户会员
                                    // 103 - 代理商+商户会员
-               "pay_points":       // 积分余额
-               "user_money":       // 账户余额
-               "sum_money":       //  积分点
+               "pay_points":       // 账户积分
+               "user_money":       // 提现余额
+               "sum_money":        // 嵘壮积分点
+               "server_money":     // 服务费余额
+               "zsh_points":       // 众商汇积分点
                "region": {         // 所在区域
                     "province_id": // 省份ID
                     "city_id":     // 城市ID
