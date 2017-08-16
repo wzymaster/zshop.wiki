@@ -466,7 +466,7 @@ POST  /users/:id/order/new
          ...
     ],
     "pay_points":       // 积分支付额
-    "user_money":       // 账户余额支付额
+    "e_points":         // e积分支付额
 }
 
 
