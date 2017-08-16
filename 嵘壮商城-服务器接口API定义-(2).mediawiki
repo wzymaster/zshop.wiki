@@ -323,7 +323,7 @@ HTTP 200 OK
           "money_paid":       // 已付款金额
           "order_amount":     // 应付款金额
           "pay_points":       // 使用积分金额
-          "user_money":       // 使用账户余额的额度
+          "e_points":         // 使用e积分金额
           "confirm_time":     // 订单确认时间
           "pay_time":         // 订单支付时间
           "postscript":       // 买家留言       
@@ -412,7 +412,6 @@ HTTP 200 OK
           "state":      // 订单状态, 0 - 订单取消， 1 - 订单交易完成 ， 2 - 区域审核中
                         //  3 - 总部审核中, 4 - 区域审核驳回， 5 - 总部审核驳回， 6 - 订单未支付
           "add_time":         // 订单生成时间
-          "user_money":       // 账户余额支付
           "pay_points":       // 账户积分支付
           "cash":             // 现金支付
           "pay_method":       // 支付方式 ， "现金支付" 或 "积分支付"
