@@ -80,7 +80,6 @@ HTTP_202_ACCEPTED
                     "user_name":  // 会员号
                     "order_sn":   // 订单编号
                     "add_time":   // 下单时间
-                    "user_money":    // 账户余额支付额
                     "pay_points":    // 账户积分支付额
                     "cash":          // 现金支付额
                     "order_sum":     // 订单总额
