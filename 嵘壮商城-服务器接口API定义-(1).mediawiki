@@ -888,6 +888,7 @@ HTTP 201 OK
          {
              "change_time":     // 交易发生的时间 YYYY-MM-DD HH:MM:SSS
              "pay_points":      // 赠送积分额
+             "e_points":      // 赠送e积分额
              "change_desc":     // 备注
          }，
          ...
