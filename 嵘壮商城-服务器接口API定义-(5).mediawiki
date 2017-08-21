@@ -36,15 +36,15 @@ HTTP_202_ACCEPTED
 
 ==2.获取会员专属码和付款码==  
 请求：
-
+测试域名：apitest.zjzshsc.com
+正式域名：api.zjzshsc.com
 HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/:id/payid
+POST  /users/payid
 
 {
-    "installation_id":  // 安装 ID
 }
 
 回执：
@@ -59,7 +59,6 @@ HTTP_202_ACCEPTED
     },
     "data": {
        "payid":           // 会员专属码，或者付款码(16位数字串)
-       "elapse_time":     // 倒数时间（秒）
     }
 }
 
