@@ -3,7 +3,7 @@
 *最近更新: 2017年6月4日 
 
 
-** 此文档是嵘壮商城-服务器API接口说明文档(5)，APP 3.0 新增接口 
+** 此文档是嵘壮商城-服务器API接口说明文档(5)，APP 3.0/3.5 新增接口 
 
 
 ==1.申请成为代理商或商家的请求==  
@@ -93,4 +93,53 @@ HTTP 200 ACCEPTED
                      // "操作成功！"
     },
     "data": {}
+} 
+
+==4.获取最新会员版APP版本号==  
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+GET  /admin/member_app/latest_version
+
+回执：  
+
+HTTP 200 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {
+       "version":    // 最新版本号
+    }
+} 
+
+
+==5.获取最新商家版APP版本号==  
+请求：
+
+HTTP HEADER   
+
+'AUTH-TOKEN: {token}'
+
+GET  /admin/merchant_app/latest_version
+
+回执：  
+
+HTTP 200 ACCEPTED  
+
+{  
+  "status":  {
+      "code":        // 如果成功，返回 0，否则返回 -1 
+      "message":     // "操作失败！" 或者
+                     // "操作成功！"
+    },
+    "data": {
+       "version":    // 最新版本号
+    }
 } 
