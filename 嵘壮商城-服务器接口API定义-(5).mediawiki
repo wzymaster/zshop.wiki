@@ -45,7 +45,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  /users/payid
+POST  /app/users/payid
 
 {
 }
