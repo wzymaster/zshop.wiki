@@ -34,7 +34,7 @@ HTTP_202_ACCEPTED
     "data": {}
 }
 
-==2.获取会员专属码和付款码（作废）==  
+==2.获取会员专属码和付款码==  
 请求：
 
 测试域名：apitest.zjzshsc.com
