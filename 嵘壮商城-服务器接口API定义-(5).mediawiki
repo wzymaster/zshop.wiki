@@ -39,7 +39,7 @@ HTTP_202_ACCEPTED
 
 测试域名：apitest.zjzshsc.com
 
-正式域名：api.58ronghe.com
+正式域名：https://api.58ronghe.com:443
 
 HTTP HEADER
 
