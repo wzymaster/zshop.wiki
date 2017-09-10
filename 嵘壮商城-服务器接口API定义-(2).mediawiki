@@ -322,8 +322,9 @@ HTTP 200 OK
           "goods_amount":     // 商品的总金额
           "money_paid":       // 已付款金额
           "order_amount":     // 应付款金额
-          "pay_points":       // 使用积分金额
+          "pay_points":       // 使用账户积分金额
           "e_points":         // 使用e积分金额
+          "r_points":         // 使用r积分金额
           "confirm_time":     // 订单确认时间
           "pay_time":         // 订单支付时间
           "postscript":       // 买家留言       
@@ -466,6 +467,8 @@ POST  /users/:id/order/new
     ],
     "pay_points":       // 积分支付额
     "e_points":         // e积分支付额
+    "r_points":         // r积分支付额
+
 }
 
 
@@ -852,6 +855,7 @@ Content-Type: application/json
      ],
      "order_sum":          // 交易总额 
      "pay_points":         // 积分支付
+     "r_points":           // R积分支付
      "cash":               // 线下现金支付
      "pay_type":           // 营销模式
                            // 1 - 10%, 2 - 20%, 3- 30%
