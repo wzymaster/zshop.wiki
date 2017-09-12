@@ -80,7 +80,8 @@ HTTP_202_ACCEPTED
                     "user_name":  // 会员号
                     "order_sn":   // 订单编号
                     "add_time":   // 下单时间
-                    "pay_points":    // 账户积分支付额
+                    "pay_points":  // 账户积分支付额
+                    "r_points":    // R 积分支付额
                     "cash":          // 现金支付额
                     "order_sum":     // 订单总额
                     "order_charge":     // 订单服务费
@@ -280,6 +281,7 @@ HTTP 202 ACCEPTED
                 "order_sum":          // 订单金额
                 "user_money":         // 账户余额支付额
                 "pay_points":         // 账户积分支付额
+                "r_points":           // R积分支付额
                 "cash":               // 现金支付额
                 "pay_method":         // 支付方式, 0 - 积分支付， 1 - 现金支付
                 "user_name":          // 消费会员号
