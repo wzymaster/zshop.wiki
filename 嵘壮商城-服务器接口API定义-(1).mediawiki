@@ -889,6 +889,7 @@ HTTP 201 OK
              "change_time":     // 交易发生的时间 YYYY-MM-DD HH:MM:SSS
              "pay_points":      // 赠送积分额
              "e_points":      // 赠送e积分额
+             "r_points":      // 赠送e积分额
              "change_desc":     // 备注
          }，
          ...
@@ -929,6 +930,7 @@ HTTP 201 OK
              "user_money":      // 余额
              "pay_points":      // 积分
              "e_points""        // e积分
+             "r_points""        // r积分
              "change_type":     // 交易类型
                                 // 0 - 充值，1 - 提现， 2 - 系统操作， 3 - 积分赠送， 4 - 线下订单
                                 // 60 - 订单消费(线上)，66 - 推荐奖励， 76 - 推广奖励，77 - 投票赠送
