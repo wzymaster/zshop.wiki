@@ -128,7 +128,7 @@ HTTP_202_ACCEPTED
     }
 }
 
-==4.快速订单创建==  
+==4.快速订单创建(huluwa)==  
 请求：
 
 HTTP HEADER   
@@ -141,7 +141,8 @@ POST  /shops/order_quick
     "user_id":     //*商户会员ID
     "order_sum":   //订单总金额
     "installation_id":  //APP安装标识
-    "pay_points":         // 积分支付
+    "pay_points":         // 账户积分支付
+    "r_points":           // R积分支付
     "cash":               // 线下现金支付
     "pay_type":           // 营销模式
                            // 1 - 10%, 2 - 20%, 3- 30%
@@ -167,6 +168,7 @@ HTTP_202_ACCEPTED
         "order_sn":   //订单编号
         "order_sum":  //订单总金额
         "pay_points": // 积分支付
+        "r_points": // 积分支付
          "cash":      // 线下现金支付
     }
 }
