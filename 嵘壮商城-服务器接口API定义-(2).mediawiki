@@ -958,13 +958,17 @@ POST  https://www.58ronghe.com/mobile/app/shipping_fee.php
 Content-Type: application/json  
 
 {  
-    "goods": [
+    "region":[
        {
-         "goods_id":         // 商品ID
-         "goods_number":     // 商品数量
          "province_id":      // 省份ID
          "city_id":          // 城市ID
          "county_id":        // 县区ID
+       }
+             ]
+    "goods_info": [
+       {
+         "goods_id":         // 商品ID
+         "goods_number":     // 商品数量
          "goods_attrs": [        // 商品属性
             {   
                "id":         // 属性1编号, 即 'goods_attr_id' 
@@ -977,7 +981,6 @@ Content-Type: application/json
             ...
           ]
        },
-       ....
     ] 
 } 
 
@@ -993,7 +996,7 @@ HTTP 200 ACCEPTED
     },
     "data": {
        "shipping_total_fee":  // 运费总额
-       "goods": [
+       "goods_info": [
          {
             "goods_id":      // 商品ID
             "shipping_id":   // 快递ID
