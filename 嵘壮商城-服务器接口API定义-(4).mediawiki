@@ -128,7 +128,7 @@ HTTP_202_ACCEPTED
     }
 }
 
-==4.快速订单创建(huluwa)==  
+==4.快速订单创建==  
 请求：
 
 HTTP HEADER   
@@ -144,13 +144,14 @@ POST  /shops/order_quick
     "pay_points":         // 账户积分支付
     "r_points":           // R积分支付
     "cash":               // 线下现金支付
+                          // 不支持混合支付，仅支持一种
     "pay_type":           // 营销模式
                            // 1 - 10%, 2 - 20%, 3- 30%
     "is_money":           // 现金交易
                            // 1 - 选中，即全现金支付， 0 - 未选，即全积分支付
                            // 目前只支持“全积分”或者“全现金支付”
                            // - 如果是现金支付，服务接口读取"pay_type" 和 "cash"
-                           // - 如果是全积分支付，服务接口忽略"pay_type" 并仅读取 "pay_points" 
+                           // - 如果是全积分支付，服务接口忽略"pay_type" 并仅读取 "pay_points" 或者 "r_points"
       "comments":           // 备注
 }
 
