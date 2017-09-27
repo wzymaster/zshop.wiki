@@ -1244,6 +1244,7 @@ HTTP_200_ACCEPTED
                "pay_points":       // 账户积分
                "user_money":       // 提现余额
                "sum_money":        // 账户积分点
+               "r_money":          // R分点
                "server_money":     // 服务费余额
                "e_points":         // e 积分
                "r_points":         // R 积分
