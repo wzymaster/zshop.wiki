@@ -1249,6 +1249,7 @@ HTTP_200_ACCEPTED
                "server_money":     // 服务费余额
                "e_points":         // e 积分
                "r_points":         // R 积分
+               "r_points_threshold": // 可收取 R 积分额度
                "region": {         // 所在区域
                     "province_id": // 省份ID
                     "city_id":     // 城市ID
