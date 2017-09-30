@@ -38,6 +38,7 @@ HTTP 200 OK
                 "market_price":       // 商品市场价格
                 "goods_price":        // 商品售价
                 "goods_number":       // 商品数量
+                "goods_points_max":   // 积分最高可抵扣
                 "goods_image_url":    // 商品缩略图
                 "goods_attrs": [        // 
                       {
@@ -84,6 +85,7 @@ HTTP 200 OK
                 "market_price":       // 商品市场价格
                 "goods_price":        // 商品售价
                 "goods_number":       // 商品数量
+                "goods_points_max":   // 积分最高可抵扣
                 "goods_image_url":    // 商品缩略图
                 "goods_attrs": [        // 
                       {
