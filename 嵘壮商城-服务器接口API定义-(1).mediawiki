@@ -396,6 +396,8 @@ HTTP 200 OK
              "price":           // 售价
              "goods_points_max": // 积分最高可抵扣额
              "promote_num":      // 限购数量
+             "promote_start_date": //限购开始时间
+             "promote_end_date":   //限购结束时间
              "brand_name":      // 商品品牌名称
              "thumbs": [
              { img_url:        // 缩略图1 }，
@@ -453,6 +455,9 @@ HTTP 200 OK
              "goods_numbers":         // 产品库存
              "market_price ":   // 市场售价
              "goods_points_max": // 积分最高可抵扣额
+             "promote_num":      // 限购数量
+             "promote_start_date": //限购开始时间
+             "promote_end_date":   //限购结束时间
              "price":           // 售价
              "brand_name":      // 商品品牌名称
              "thumbs": [
