@@ -86,6 +86,9 @@ HTTP 200 OK
                 "goods_price":        // 商品售价
                 "goods_number":       // 商品数量
                 "goods_points_max":   // 积分最高可抵扣
+                "promote_num":        // 限购数量, 如果为-1， 表明不限购
+                "promote_start_date": //限购开始时间， 如果为“”， 表明不限购
+                "promote_end_date":   //限购结束时间， 如果为“”， 表明不限购
                 "goods_image_url":    // 商品缩略图
                 "goods_attrs": [        // 
                       {
