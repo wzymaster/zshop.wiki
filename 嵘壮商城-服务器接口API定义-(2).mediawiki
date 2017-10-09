@@ -1268,6 +1268,7 @@ HTTP_200_ACCEPTED
                     "region_id":      // 地区ID
                     "phone":          // 商户联系方式
                     "name":           // 商家名称
+                    "is_r_integral":   // 商家是否可以收取R积分， 0 为否，1位可以
                 },
                 'agency':  {       // 如果是代理商会员，此项不为空
                      "region_id":      // 地区ID
