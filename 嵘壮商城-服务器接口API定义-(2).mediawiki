@@ -840,7 +840,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  https://58ronghe.com/mobile/app/add_orderline.php
+POST  https://www.gzzshsc.com/mobile/app/add_orderline.php
 
 Content-Type: application/json  
 
@@ -923,7 +923,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  https://58ronghe.com/mobile/app/complete_orderline.php
+POST  https://www.gzzshsc.com/mobile/app/complete_orderline.php
 
 Content-Type: application/json  
 
@@ -959,7 +959,7 @@ HTTP HEADER
 
 'AUTH-TOKEN: {token}'
 
-POST  https://www.58ronghe.com/mobile/app/shipping_fee.php
+POST  https://www.gzzshsc.com/mobile/app/shipping_fee.php
 
 Content-Type: application/json  
 
